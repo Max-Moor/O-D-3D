@@ -606,7 +606,7 @@ def gen_home():
              + htile("FDM", "services/impression-3d-fdm", "Impression 3D filament", "machines-materiaux/bambu-lab-h2c")
              + htile("SLA", "services/impression-3d-resine", "Impression 3D résine", "machines-materiaux/anycubic-photon-m7-max")
              + htile("SLM", "services/impression-3d-metal", "Impression 3D métal", "machines-materiaux/snowx-snowpod")
-             + htile("CNC", "services/usinage-cnc", "Usinage CNC métal &amp; plastique", "machines-materiaux/tooldance-x1-cnc"))
+             + htile("CNC", "services/usinage-cnc", "Usinage CNC", "machines-materiaux/tooldance-x1-cnc"))
     hero = f'''<section class="hero hv" data-vid><video class="hv-bg" id="atelierVid" muted loop playsinline autoplay preload="auto" poster="static/video/atelier-od3d-poster.jpg" aria-label="Vidéo de l'atelier O&amp;D Impression 3D"><source src="static/video/atelier-od3d.mp4" type="video/mp4"></video><div class="hv-shade"></div>
 <div class="wrap"><div class="hv-txt"><div class="hud eyebrow">Atelier de fabrication · Welkenraedt, Belgique</div>
 <h1><span class="ln">Impression 3D</span><span class="ln">&amp; usinage CNC</span></h1>

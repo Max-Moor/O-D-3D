@@ -291,7 +291,7 @@ a.tcard:hover{background:var(--bg1)}
 .hero.hv .lead{color:#E3EBEF;margin:1.2rem 0 1.6rem}
 .hero.hv .lead strong{color:#fff}
 .htiles{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:rgba(255,255,255,.25)}
-@media(min-width:900px){.htiles{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.htiles{grid-template-columns:repeat(5,1fr)}}
 .htile{position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;min-height:112px;padding:1rem 1.1rem;background:rgba(10,15,20,.86);color:#fff}
 .htile:hover{background:var(--c);color:var(--blk)}
 .ht-code{font:800 clamp(1.7rem,3vw,2.4rem)/1 var(--fh);font-stretch:78%}
@@ -664,3 +664,7 @@ html{color-scheme:light}
 .scan .cap b{color:var(--ink)}
 .f-photo picture{width:100%}
 .f-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+
+.htiles>.htile:last-child:nth-child(odd){grid-column:1/-1}
+@media(min-width:900px){.htiles>.htile:last-child:nth-child(odd){grid-column:auto}}
+.htile{grid-template-rows:auto 1fr}.htile .ht-code{align-self:start}.htile .ht-kind{align-self:end}
