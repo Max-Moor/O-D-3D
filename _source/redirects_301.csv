@@ -292,6 +292,9 @@ from,to
 /en/services/scan-3d,/en/services/3d-scanning
 /en/services/usinage-cnc,/en/services/cnc-machining
 /en/technologies-materiaux-impression-3d,/en/3d-printing-materials-technologies
+/en/services/impression-3d-metal,/en/services/metal-3d-printing
+/en/machines-materiaux/snowx-snowpod,/en/machines-materials/snowx-snowpod
+/en/machines-materiaux/metal-inox-316l,/en/machines-materials/316l-stainless-steel
 /en/impression-3d-spa,/en/about/3d-printing-spa
 /en/coffrets-electriques-ville-de-spa,/en/projects/electrical-enclosures-city-of-spa
 /en/impression-3d-seraing,/en/about/3d-printing-seraing

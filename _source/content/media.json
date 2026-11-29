@@ -286,6 +286,20 @@
     600,
     448
    ]
+  ],
+  "machines-materiaux/snowx-snowpod": [
+   "static/img/machines/snowx-snowpod",
+   [
+    560,
+    800
+   ]
+  ],
+  "machines-materiaux/metal-inox-316l": [
+   "static/img/matieres/metal-inox-316l",
+   [
+    519,
+    620
+   ]
   ]
  },
  "logos": [

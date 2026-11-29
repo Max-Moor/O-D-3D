@@ -23,7 +23,7 @@ def pic(depth, path, alt, cls="", lazy=True):
             + (' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"') + '></picture>')
 
 MACHINES = ["supermaker-sls1518", "supermaker-sls3540-pro", "bambu-lab-h2c", "bambu-lab-x1c", "modix-big-meter", "prusa-core-one",
-            "intamsys-funmat-ht", "anycubic-photon-m7-max", "tooldance-x1-cnc", "xtool-f1", "scanner-3devok-mt"]
+            "intamsys-funmat-ht", "anycubic-photon-m7-max", "snowx-snowpod", "tooldance-x1-cnc", "xtool-f1", "scanner-3devok-mt"]
 def kids(prefix): return [p for p in P if p["path"].startswith(prefix + "/")]
 SERVICES = kids("services")
 MACH = [BY["machines-materiaux/" + m] for m in MACHINES if "machines-materiaux/" + m in BY]
@@ -71,7 +71,7 @@ def head(p, depth, title, desc, extra_ld=()):
            "description": "Atelier de fabrication à Welkenraedt (Liège) : impression 3D SLS, FDM et SLA, usinage CNC, scan 3D et modélisation. Prototypes, pièces techniques et petites séries.",
            "founder": [{"@type": "Person", "name": "Owen Schimmenti", "jobTitle": "Co-fondateur"}, {"@type": "Person", "name": "Donovan Waucomont", "jobTitle": "Co-fondateur"}],
            "areaServed": [{"@type": "AdministrativeArea", "name": "Province de Liège"}] + [{"@type": "City", "name": c} for c in ("Liège", "Verviers", "Eupen", "Spa", "Huy", "Seraing", "Welkenraedt")] + [{"@type": "Country", "name": "Belgique"}],
-           "knowsAbout": ["Impression 3D", "Frittage laser sélectif (SLS)", "Dépôt de fil fondu (FDM)", "Stéréolithographie (SLA)", "Usinage CNC", "Scan 3D", "Rétro-conception", "Modélisation 3D", "Gravure laser", "Prototypage rapide", "Production en petite série", "Nylon PA12", "PA11", "TPU", "PEEK", "PEKK", "ULTEM", "ASA", "Aluminium", "Laiton"],
+           "knowsAbout": ["Impression 3D", "Frittage laser sélectif (SLS)", "Dépôt de fil fondu (FDM)", "Stéréolithographie (SLA)", "Impression 3D métal (SLM)", "Inox 316L", "Usinage CNC", "Scan 3D", "Rétro-conception", "Modélisation 3D", "Gravure laser", "Prototypage rapide", "Production en petite série", "Nylon PA12", "PA11", "TPU", "PEEK", "PEKK", "ULTEM", "ASA", "Aluminium", "Laiton"],
            "address": {"@type": "PostalAddress", "streetAddress": "Rue Trois Bourdons 52E", "postalCode": "4840", "addressLocality": "Welkenraedt", "addressRegion": "Liège", "addressCountry": "BE"}}]
     if p:
         parts = p.split("/"); items = [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": SITE + "/"}]
@@ -537,7 +537,7 @@ def cloud(shape, obj, proc, color="#00C1EA", extra="Glisser pour tourner", cls="
     return (f'<div class="scan {cls}" {f' style="--c:{color}"' if color != "ink" else ""}><canvas data-shape="{shape}" data-color="{color}"{f' data-tilt="{tilt}"' if tilt is not None else ""} role="img" aria-label="{E(obj)} : modèle 3D à faire pivoter"></canvas>'
             f'<p class="cap"><b>{E(obj)}</b><span>Glisser pour faire pivoter</span></p></div>')
 
-ECO_C = {"sls": "#00A6CC", "fdm": "#F07328", "resine": "#35A874", "cnc": "#8795A1"}
+ECO_C = {"sls": "#00A6CC", "fdm": "#F07328", "resine": "#35A874", "metal": "#B9853A", "cnc": "#8795A1"}
 def mat_ring(d):
     """Bibliothèque de matières : filtre par technologie + grille de fiches (tous les liens restent accessibles)."""
     cards = []
@@ -558,7 +558,7 @@ def mat_ring(d):
     for k, t in TECH.items():
         cs = [c for c in cards if f'data-t="{k}"' in c]
         if not cs: continue
-        groups.append(f'<div class="mgroup" data-t="{k}" style="--eco:{ECO_C[k]}"><div class="mg-head"><b>{E(t["name"])}</b><span>{E(t["long"])}</span><em>{len(cs)} matières</em><a href="{rel(d, t["url"])}">Écosystème {E(t["name"])} →</a></div><div class="mgrid">{"".join(cs)}</div></div>')
+        groups.append(f'<div class="mgroup" data-t="{k}" style="--eco:{ECO_C[k]}"><div class="mg-head"><b>{E(t["name"])}</b><span>{E(t["long"])}</span><em>{len(cs)} matière{"s" if len(cs) > 1 else ""}</em><a href="{rel(d, t["url"])}">Écosystème {E(t["name"])} →</a></div><div class="mgrid">{"".join(cs)}</div></div>')
     return (f'<div class="mring" id="mring"><div class="mr-filters" role="group" aria-label="Filtrer par technologie">{chips}</div>'
             + "".join(groups) + '</div>')
 
@@ -567,9 +567,9 @@ def brief_facts():
     return [
      ("Qui sommes-nous ?", "O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Schimmenti et Donovan Waucomont."),
      ("Où se trouve notre atelier ?", "Rue Trois Bourdons 52E, 4840 Welkenraedt, en province de Liège. Nous travaillons pour Liège, Verviers, Eupen, Spa, Huy, Seraing et toute la Belgique."),
-     ("Que fabriquons-nous ?", "Impression 3D SLS, FDM et SLA, usinage CNC, scan 3D, modélisation 3D et gravure laser : prototypes, pièces techniques, pièces de remplacement et petites séries."),
+     ("Que fabriquons-nous ?", "Impression 3D SLS, FDM, SLA et métal (SLM), usinage CNC, scan 3D, modélisation 3D et gravure laser : prototypes, pièces techniques, pièces de remplacement et petites séries."),
      ("Avec quelles machines travaillons-nous ?", f"{len(MACH)} machines dans notre atelier : {mnames}."),
-     ("Quelles matières utilisons-nous ?", f"{len(MATS)} matières documentées : nylon PA12 et PA11, TPU, PLA, PETG, ABS, ASA, PEEK, PEKK, ULTEM, aluminium, laiton, cuivre, bronze, titane et plastiques techniques."),
+     ("Quelles matières utilisons-nous ?", f"{len(MATS)} matières documentées : nylon PA12 et PA11, TPU, PLA, PETG, ABS, ASA, PEEK, PEKK, ULTEM, inox 316L en impression 3D métal, aluminium, laiton, cuivre, bronze, titane et plastiques techniques."),
      ("Comment obtenir un devis ?", "Devis instantané en ligne à partir d'un fichier 3D (STL, STEP, 3MF), ou devis personnalisé sous 24 h."),
      ("Pour qui travaillons-nous ?", "Entreprises, collectivités et créateurs : par exemple Walibi, Infrabel, la Ville de Spa ou Lx Cars."),
      ("Comment nous contacter ?", "Par téléphone au 0471 68 66 53, par e-mail à o.d3dindustrie@gmail.com ou via le formulaire de contact."),
@@ -588,6 +588,7 @@ def gen_home():
     tech = [("SLS", "services/impression-3d-sls", "Frittage laser", "Pièces fonctionnelles robustes en nylon, sans supports. Formes complexes et séries."),
             ("FDM", "services/impression-3d-fdm", "Dépôt de filament", "Prototypes, outillages, grandes pièces et multicolore. Du PLA au PEEK et à l'ULTEM."),
             ("SLA", "services/impression-3d-resine", "Stéréolithographie", "Très haute définition, surfaces lisses, petits détails : maquettes et pièces d'aspect."),
+            ("SLM", "services/impression-3d-metal", "Impression 3D métal", "Pièces en inox 316L par fusion laser : formes complexes en métal plein, impossibles à usiner."),
             ("CNC", "services/usinage-cnc", "Fraisage", "Pièces usinées précises dans la masse : aluminium, laiton, bronze, titane, plastiques techniques."),
             ("Scan 3D", "services/scan-3d", "Numérisation", "Rétro-conception, reproduction de pièces introuvables, contrôle de forme."),
             ("Laser", "machines-materiaux/xtool-f1", "Gravure laser", "Personnalisation, marquage, numérotation, découpe et signalétique.")]
@@ -604,11 +605,12 @@ def gen_home():
     tiles = (htile("SLS", "services/impression-3d-sls", "Impression 3D nylon", "machines-materiaux/supermaker-sls3540-pro")
              + htile("FDM", "services/impression-3d-fdm", "Impression 3D filament", "machines-materiaux/bambu-lab-h2c")
              + htile("SLA", "services/impression-3d-resine", "Impression 3D résine", "machines-materiaux/anycubic-photon-m7-max")
+             + htile("SLM", "services/impression-3d-metal", "Impression 3D métal", "machines-materiaux/snowx-snowpod")
              + htile("CNC", "services/usinage-cnc", "Usinage CNC métal &amp; plastique", "machines-materiaux/tooldance-x1-cnc"))
     hero = f'''<section class="hero hv" data-vid><video class="hv-bg" id="atelierVid" muted loop playsinline autoplay preload="auto" poster="static/video/atelier-od3d-poster.jpg" aria-label="Vidéo de l'atelier O&amp;D Impression 3D"><source src="static/video/atelier-od3d.mp4" type="video/mp4"></video><div class="hv-shade"></div>
 <div class="wrap"><div class="hv-txt"><div class="hud eyebrow">Atelier de fabrication · Welkenraedt, Belgique</div>
 <h1><span class="ln">Impression 3D</span><span class="ln">&amp; usinage CNC</span></h1>
-<p class="lead">Prototypes, pièces techniques et petites séries, de la pièce unique à la production. Impression 3D <strong>SLS, FDM et SLA</strong>, <strong>fraisage CNC</strong>, scan 3D et modélisation : tout est fait dans notre atelier. Devis sous 24 h.</p>
+<p class="lead">Prototypes, pièces techniques et petites séries, de la pièce unique à la production. Impression 3D <strong>SLS, FDM, SLA et métal</strong>, <strong>fraisage CNC</strong>, scan 3D et modélisation : tout est fait dans notre atelier. Devis sous 24 h.</p>
 <div class="cta-row"><a class="btn btn-p" href="devis-instantane/">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="contact/">Envoyer un fichier</a></div></div>
 <div class="htiles">{tiles}</div>
 <div class="hv-ctl"><button type="button" class="vbtn" data-act="play" aria-label="Lecture / pause"><span class="ic-pause">❚❚</span><span class="ic-play">▶</span></button><button type="button" class="vbtn" data-act="sound" aria-label="Activer / couper le son"><span class="ic-mute">Son coupé</span><span class="ic-snd">Son activé</span></button><a class="vyt" href="https://youtu.be/kWaspuGcDJc" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>

@@ -64,6 +64,14 @@ TECH = {
    "ideal": ["Détails très fins", "Surfaces lisses dès la sortie de machine", "Maquettes, figurines, prototypes d'aspect", "Masters pour moulage"],
    "limits": ["Plus fragile que le nylon ou les filaments techniques", "Sensible aux UV sur la durée", "Volume max. 298 × 300 × 164 mm"],
    "comp": ["comparateur-materiaux/fdm-sls-resine"]},
+ "metal": {"name": "SLM", "long": "Impression 3D métal", "url": "services/impression-3d-metal",
+   "machines": ["snowx-snowpod"], "mats": ["metal-inox-316l"],
+   "steps": [("Une couche de poudre", "Une couche de poudre d'inox de quelques centièmes de millimètre est étalée sous azote."),
+             ("Le laser fond le métal", "Un laser de 200 W fait fondre la poudre uniquement là où la pièce doit exister."),
+             ("Une pièce en métal plein", "Couche après couche, on obtient une pièce en inox massif, ensuite détachée de ses supports et finie.")],
+   "ideal": ["Petites pièces en vrai métal", "Formes impossibles à usiner : canaux, treillis, pièces allégées", "Pièces uniques et petites séries sans moule", "Bijoux, objets et prototypes métalliques"],
+   "limits": ["Volume max. 80 × 80 × 100 mm", "Une matière pour l'instant : inox 316L", "Supports métalliques à retirer, finition à prévoir"],
+   "comp": []},
  "cnc": {"name": "CNC", "long": "Usinage à commande numérique", "url": "services/usinage-cnc",
    "machines": ["tooldance-x1-cnc"],
    "mats": ["cnc-aluminium", "cnc-laiton", "cnc-cuivre", "cnc-bronze", "cnc-titane", "cnc-pom", "cnc-ertalon"],
@@ -116,9 +124,15 @@ for slug, (name, tag, intro, *_r) in CNC_MATS.items():
               "desc": f"{name} usiné en CNC à Welkenraedt (Liège) : {intro[0].lower() + intro[1:]}", "native": [], "embed": [], "new": True})
 P.append({"path": "services/impression-3d-fdm", "title": "Impression 3D FDM en Belgique | O&D Impression 3D",
           "desc": "Impression 3D FDM à Welkenraedt (Liège) : prototypes, pièces techniques et grandes pièces, du PLA au PEEK et à l'ULTEM. Devis sous 24 h.", "native": [], "embed": [], "new": True})
+P.append({"path": "services/impression-3d-metal", "title": "Impression 3D métal SLM en Belgique | O&D Impression 3D",
+          "desc": "Impression 3D métal à Welkenraedt (Liège) : pièces en inox 316L par fusion laser (SLM), formes complexes, pièces uniques et petites séries. Devis sous 24 h.", "native": [], "embed": [], "new": True})
+P.append({"path": "machines-materiaux/snowx-snowpod", "title": "SnowX SnowPod – Imprimante 3D métal SLM | O&D Impression 3D",
+          "desc": "SnowPod : imprimante 3D métal SLM, laser 200 W, inox 316L, volume 80 × 80 × 100 mm. Disponible chez O&D Impression 3D à Welkenraedt (Liège).", "native": [], "embed": [], "new": True})
+P.append({"path": "machines-materiaux/metal-inox-316l", "title": "Impression 3D inox 316L (SLM) | O&D Impression 3D",
+          "desc": "Pièces en inox 316L imprimées en 3D par fusion laser (SLM) à Welkenraedt (Liège) : métal plein, résistant à la corrosion, formes complexes.", "native": [], "embed": [], "new": True})
 P.append({"path": "services/usinage-cnc", "title": "Usinage CNC aluminium, laiton & plastiques | O&D Impression 3D",
           "desc": "Usinage CNC à Welkenraedt (Liège) : aluminium, laiton, cuivre, bronze, titane, POM, Ertalon. Pièces précises à l'unité ou en petite série.", "native": [], "embed": [], "new": True})
-for p in P[-9:]: BY[p["path"]] = p
+for p in P[-12:]: BY[p["path"]] = p
 for _p in P:
     BY[_p["path"]] = _p
 SERVICES[:] = [p for p in P if p["path"].startswith("services/")]
@@ -138,7 +152,7 @@ NICE = {"comparateur-materiaux/fdm-sls-resine": "FDM vs SLS vs SLA", "supermaker
         "pla": "PLA", "petg": "PETG", "abs": "ABS", "asa": "ASA", "tpu": "TPU", "pp": "PP", "bambu-lab-h2c": "Bambu Lab H2C", "bambu-lab-x1c": "Bambu Lab X1C",
         "prusa-core-one": "Prusa Core One", "modix-big-meter": "Modix Big Meter", "intamsys-funmat-ht": "INTAMSYS Funmat HT", "anycubic-photon-m7-max": "Anycubic Photon M7 Max",
         "makera-carvera": "Makera Carvera", "tooldance-x1-cnc": "ToolDance X1", "scanner-3devok-mt": "Scanner 3DeVOK MT", "xtool-f1": "xTool F1",
-        "services/impression-3d-sls": "Impression 3D SLS", "services/impression-3d-fdm": "Impression 3D FDM", "services/impression-3d-resine": "Impression 3D SLA", "services/usinage-cnc": "Usinage CNC"}
+        "services/impression-3d-sls": "Impression 3D SLS", "services/impression-3d-fdm": "Impression 3D FDM", "services/impression-3d-resine": "Impression 3D SLA", "services/impression-3d-metal": "Impression 3D métal", "services/usinage-cnc": "Usinage CNC", "snowx-snowpod": "SnowX SnowPod", "metal-inox-316l": "Inox 316L"}
 _old_label = label
 def label(p):
     s = p["path"].split("/", 1)[-1]
@@ -255,7 +269,7 @@ def gen_machine(p):
     write(p["path"], head(p["path"], d, p["title"], p["desc"]) + chrome(p["path"], d) + out + footer(d))
 
 MATX = {}
-for _f in ("matx_sls.py", "matx_fdm.py", "matx_cnc.py"):
+for _f in ("matx_sls.py", "matx_fdm.py", "matx_cnc.py", "matx_metal.py"):
     exec(open(ROOT / "content" / _f, encoding="utf-8").read())
 
 def mx_link(d, s):
@@ -278,9 +292,13 @@ def gen_material_rich(p, s, X):
         nonlocal n
         r = sec(f"{n:02d}", title, body, tag, right=right); n += 1; return r
     out += S(f"{E(name)} en bref", '<div class="rspecs">' + "".join(f'<div class="rspec panel"><span class="hud">{E(k)}</span><b>{E(v)}</b></div>' for k, v in X["quick"]) + "</div>", "Fiche express")
-    out += S(f"Qu'est-ce que le {E(name)} ?", '<div class="prose rbody">' + "".join(f"<p>{E(x)}</p>" for x in X["what"]) + "</div>", "Le matériau")
+    _v = name[:1].lower() in "aeiouyéèêiîô"
+    _nm = (name[:1].lower() + name[1:]) if name[1:2].islower() and "®" not in name else name
+    _le = ("l'" + _nm) if _v else "le " + name
+    _du = ("de l'" + _nm) if _v else "du " + name
+    out += S(f"Qu'est-ce que {E(_le)} ?", '<div class="prose rbody">' + "".join(f"<p>{E(x)}</p>" for x in X["what"]) + "</div>", "Le matériau")
     out += S("Points forts &amp; limites", pros_cons(X["strong"], X["limits"]).replace(">Avantages<", ">Points forts<"), "Pour / contre")
-    out += S(f"Applications du {E(name)}", '<div class="grid g3">' + "".join(f'<div class="panel rv appc"><span class="hud">Secteur</span><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in X["apps"]) + "</div>", "Usages")
+    out += S(f"Applications {E(_du)}", '<div class="grid g3">' + "".join(f'<div class="panel rv appc"><span class="hud">Secteur</span><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in X["apps"]) + "</div>", "Usages")
     rows = []
     if s in CNC_MATS: rows = CNC_MATS[s][3]
     else:
@@ -297,7 +315,7 @@ def gen_material_rich(p, s, X):
     if X.get("vs"):
         out += S(f"{E(name)} ou autre chose ?", '<div class="vsl">' + "".join(f'<div class="panel rv vsi"><span class="hud">Alternative</span><h3>{mx_link(d, a)}</h3><p>{E(b[0].upper() + b[1:])}</p></div>' for a, b in X["vs"]) + "</div>", "Comparer")
     if X.get("faq"):
-        out += '<div id="faq"></div>' + S(f"Questions fréquentes sur le {E(name)}", '<div class="faq">' + "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in X["faq"]) + "</div>", "FAQ")
+        out += '<div id="faq"></div>' + S(f"Questions fréquentes sur {E(_le)}", '<div class="faq">' + "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in X["faq"]) + "</div>", "FAQ")
         ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in X["faq"]]}
         out += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     if tk:
@@ -339,7 +357,7 @@ def gen_material(p):
     write(p["path"], head(p["path"], d, p["title"], p["desc"]) + chrome(p["path"], d) + out + footer(d))
 
 def reals_for(tk):
-    keys = {"fdm": r"PLA|ASA|PAHT|polypropyl|bicolore|FDM|PETG|TPU|semelle|hachoir|coffret|Infrabel|rails", "sls": r"SLS|PA12|nylon", "resine": r"résine", "cnc": r"CNC|usin"}[tk]
+    keys = {"fdm": r"PLA|ASA|PAHT|polypropyl|bicolore|FDM|PETG|TPU|semelle|hachoir|coffret|Infrabel|rails", "sls": r"SLS|PA12|nylon", "resine": r"résine", "metal": r"SLM|inox 316", "cnc": r"CNC|usin"}[tk]
     return [x for x in REAL if re.search(keys, x["title"] + " " + x["desc"], re.I)]
 
 def art(t, cap=False):
@@ -348,11 +366,12 @@ def art(t, cap=False):
 
 def gen_eco(tk):
     t = TECH[tk]; p = BY[t["url"]]; d = depth_of(t["url"])
-    hero_img = {"sls": "machines-materiaux/supermaker-sls3540-pro", "fdm": "machines-materiaux/bambu-lab-h2c", "resine": "machines-materiaux/anycubic-photon-m7-max", "cnc": "machines-materiaux/tooldance-x1-cnc"}[tk]
-    title = {"sls": "Impression 3D SLS", "fdm": "Impression 3D FDM", "resine": "Impression 3D SLA", "cnc": "Usinage CNC"}[tk]
+    hero_img = {"sls": "machines-materiaux/supermaker-sls3540-pro", "fdm": "machines-materiaux/bambu-lab-h2c", "resine": "machines-materiaux/anycubic-photon-m7-max", "metal": "machines-materiaux/snowx-snowpod", "cnc": "machines-materiaux/tooldance-x1-cnc"}[tk]
+    title = {"sls": "Impression 3D SLS", "fdm": "Impression 3D FDM", "resine": "Impression 3D SLA", "metal": "Impression 3D métal", "cnc": "Usinage CNC"}[tk]
     lead = {"sls": "Le frittage laser transforme de la poudre de nylon en pièces solides et fonctionnelles, sans aucun support. C'est la technologie des pièces techniques et des petites séries.",
             "fdm": "La technologie d'impression 3D la plus répandue : un fil de plastique fondu, déposé couche par couche. Du prototype en PLA à la pièce aéronautique en PEEK.",
             "resine": "Une résine liquide durcie par la lumière, pour des pièces d'une finesse et d'un état de surface inégalés.",
+            "metal": "Un laser fait fondre de la poudre d'inox, couche par couche : des pièces en métal plein, aux formes impossibles à usiner. Notre nouvelle technologie, en SLM.",
             "cnc": "Quand la pièce doit être en métal ou d'une grande précision, on l'usine dans la masse. Complément idéal de l'impression 3D."}[tk]
     img = pic(d, hero_img, title, "pimg", lazy=False)
     nav = "".join(f'<a class="chip{" on" if k == tk else ""}" href="{rel(d, v["url"])}">{v["name"]}</a>' for k, v in TECH.items())
@@ -362,8 +381,8 @@ def gen_eco(tk):
             f'<div class="pvis"><div class="halo"></div>{img}</div></div></div></section>')
     steps = '<div class="steps">' + "".join(f'<div class="panel rv n"><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in t["steps"]) + '<div class="panel hot rv"><h3>Votre pièce</h3><p>Envoyez votre fichier : nous confirmons que ' + art(t) + " est le bon choix, ou nous vous orientons vers une autre technologie.</p></div></div>"
     out = hero + sec("01", f'{art(t, True)} en 3 étapes', steps, "En clair")
-    _sh, _ob, _pr = {"sls": ("lattice", "Structure en treillis", "PA12 · SLS"), "fdm": ("bracket", "Équerre de fixation", "PA12-CF · FDM"), "resine": ("ring", "Bague sertie", "Résine · SLA"), "cnc": ("impeller", "Roue de turbine", "Aluminium · CNC")}[tk]
-    out += sec("02", "Quand le choisir ?", '<div class="eco-split"><div class="eco-cloud">' + cloud(_sh, _ob, _pr, "ink", tilt={"sls": -.5, "fdm": -.6, "resine": -.2, "cnc": -.55}[tk]) + '</div><div>' + pros_cons(t["ideal"], t["limits"]).replace(">Avantages<", ">Idéal pour<").replace(">Limites<", ">À savoir<").replace('class="grid g2"', 'class="grid"') + '</div></div>')
+    _sh, _ob, _pr = {"sls": ("lattice", "Structure en treillis", "PA12 · SLS"), "fdm": ("bracket", "Équerre de fixation", "PA12-CF · FDM"), "resine": ("ring", "Bague sertie", "Résine · SLA"), "metal": ("gear", "Engrenage", "Inox 316L · SLM"), "cnc": ("impeller", "Roue de turbine", "Aluminium · CNC")}[tk]
+    out += sec("02", "Quand le choisir ?", '<div class="eco-split"><div class="eco-cloud">' + cloud(_sh, _ob, _pr, "ink", tilt={"sls": -.5, "fdm": -.6, "resine": -.2, "metal": -.5, "cnc": -.55}[tk]) + '</div><div>' + pros_cons(t["ideal"], t["limits"]).replace(">Avantages<", ">Idéal pour<").replace(">Limites<", ">À savoir<").replace('class="grid g2"', 'class="grid"') + '</div></div>')
     out += f'<div id="machines"></div>' + sec("03", f'Nos machines {t["name"]}', mini_cards(d, t["machines"], "Machine " + t["name"]))
     if t["mats"]: out += sec("04", f'Nos matières {t["name"]}', mini_cards(d, t["mats"], "Matériau " + t["name"]))
     comps = [BY[c] for c in t["comp"] if c in BY]
@@ -381,22 +400,24 @@ def gen_eco(tk):
 def tech_picker(depth):
     cards = []
     for k, t in TECH.items():
-        im = {"sls": "machines-materiaux/supermaker-sls3540-pro", "fdm": "machines-materiaux/bambu-lab-h2c", "resine": "machines-materiaux/anycubic-photon-m7-max", "cnc": "machines-materiaux/tooldance-x1-cnc"}[k]
+        im = {"sls": "machines-materiaux/supermaker-sls3540-pro", "fdm": "machines-materiaux/bambu-lab-h2c", "resine": "machines-materiaux/anycubic-photon-m7-max", "metal": "machines-materiaux/snowx-snowpod", "cnc": "machines-materiaux/tooldance-x1-cnc"}[k]
         cards.append(f'<a class="panel spot lcard rv with-img" href="{rel(depth, t["url"])}">{pic(depth, im, t["name"], "thumb")}<span class="k">{t["long"]}</span><h3 style="font-size:2rem">{t["name"]}</h3>'
-                     f'<p>{E(t["ideal"][0])} · {E(t["ideal"][1])}</p><span class="go">{len(t["machines"])} machine{"s" if len(t["machines"])>1 else ""}{(" · " + str(len(t["mats"])) + " matières") if t["mats"] else ""} →</span></a>')
+                     f'<p>{E(t["ideal"][0])} · {E(t["ideal"][1])}</p><span class="go">{len(t["machines"])} machine{"s" if len(t["machines"])>1 else ""}{(" · " + str(len(t["mats"])) + (" matières" if len(t["mats"]) > 1 else " matière")) if t["mats"] else ""} →</span></a>')
     return '<div class="grid g4">' + "".join(cards) + "</div>"
 
-ECO_COL = {"sls": "#00A6CC", "fdm": "#F07328", "resine": "#35A874", "cnc": "#8795A1"}
+ECO_COL = {"sls": "#00A6CC", "fdm": "#F07328", "resine": "#35A874", "metal": "#B9853A", "cnc": "#8795A1"}
 ECO_TXT = {
  "sls": ("Un laser fait fondre de la poudre de nylon, couche après couche. La poudre autour soutient la pièce : aucun support.", "Pièce en nylon solide, grain fin, formes libres", "jusqu'à 350 × 350 × 430 mm"),
  "fdm": ("Une buse dépose un fil de plastique fondu, ligne par ligne, comme un stylo 3D piloté par ordinateur.", "Du PLA multicolore au PEEK haute performance", "jusqu'à 1 m (Modix Big Meter)"),
  "resine": ("Une résine liquide durcit sous la lumière UV, couche par couche, pour une finesse de détail maximale.", "Pièce lisse, ultra-détaillée", "jusqu'à 298 × 300 × 164 mm"),
+ "metal": ("Un laser fait fondre une poudre d'inox, couche par couche, sous azote : la pièce est en métal plein.", "Pièce en inox 316L, formes libres", "jusqu'à 80 × 80 × 100 mm"),
  "cnc": ("Une fraise retire la matière d'un bloc plein : la pièce est usinée dans la masse, en métal ou en plastique technique.", "Pièce pleine, cotes précises, bel état de surface", "métaux & plastiques techniques")}
 ECO_NEED = [("sls", "Une pièce fonctionnelle en nylon, des formes complexes ou une petite série"),
             ("fdm", "Un prototype rapide, une grande pièce, du multicolore ou une matière haute température"),
             ("resine", "Des détails très fins et une surface lisse : maquette, figurine, pièce d'aspect"),
+            ("metal", "Une petite pièce en métal aux formes complexes"),
             ("cnc", "Une pièce en métal ou des ajustements très précis")]
-ECO_IMG = {"sls": "machines-materiaux/supermaker-sls3540-pro", "fdm": "machines-materiaux/bambu-lab-h2c", "resine": "machines-materiaux/anycubic-photon-m7-max", "cnc": "machines-materiaux/tooldance-x1-cnc"}
+ECO_IMG = {"sls": "machines-materiaux/supermaker-sls3540-pro", "fdm": "machines-materiaux/bambu-lab-h2c", "resine": "machines-materiaux/anycubic-photon-m7-max", "metal": "machines-materiaux/snowx-snowpod", "cnc": "machines-materiaux/tooldance-x1-cnc"}
 
 def mat_tiles(d, slugs):
     out = []
@@ -412,7 +433,7 @@ def gen_parc():
     p = BY["machines-materiaux"]; d = 1
     nm = sum(len(t["machines"]) for t in TECH.values()) + len(OTHER_MACH); nt = sum(len(t["mats"]) for t in TECH.values())
     tiles = "".join(f'<a class="ecot" style="--eco:{ECO_COL[k]}" href="#{k}"><span class="hud">{E(t["long"])}</span><b>{E(t["name"])}</b><p>{E(ECO_TXT[k][1])}</p>'
-                    f'<span class="cnt">{len(t["machines"])} machine{"s" if len(t["machines"]) > 1 else ""}{" · " + str(len(t["mats"])) + " matières" if t["mats"] else ""}</span><i class="arr">↓</i></a>' for k, t in TECH.items())
+                    f'<span class="cnt">{len(t["machines"])} machine{"s" if len(t["machines"]) > 1 else ""}{" · " + str(len(t["mats"])) + (" matières" if len(t["mats"]) > 1 else " matière") if t["mats"] else ""}</span><i class="arr">↓</i></a>' for k, t in TECH.items())
     hero = (f'<section class="phero eco-hero"><div class="wrap">{crumbs("machines-materiaux", d)}<div class="hud eyebrow">Parc machines &amp; matières</div>'
             f'<h1>Nos 4 technologies, un seul atelier</h1>'
             f'<p class="lead">Chaque technologie est un écosystème complet : un procédé, ses machines, ses matières. {nm} machines et {nt} matières, rangées pour que vous trouviez la bonne combinaison en un coup d\'œil.</p>'

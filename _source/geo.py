@@ -15,7 +15,7 @@ LANGS = ("en", "de", "nl")
 INLANG = {"fr": "fr-BE", "en": "en", "de": "de-BE", "nl": "nl-BE"}
 AREA = [{"@type": "AdministrativeArea", "name": "Province de Liège"}, {"@type": "Country", "name": "Belgique"}]
 TECHS = {"impression-3d-sls": "Impression 3D SLS", "impression-3d-fdm": "Impression 3D FDM", "impression-3d-resine": "Impression 3D SLA",
-         "usinage-cnc": "Usinage CNC", "scan-3d": "Scan 3D"}
+         "impression-3d-metal": "Impression 3D métal", "usinage-cnc": "Usinage CNC", "scan-3d": "Scan 3D"}
 
 def un(s): return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 def grab(h, pat):

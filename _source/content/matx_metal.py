@@ -1,0 +1,23 @@
+# Fiche matière métal (SLM) — sources : données SnowX (SnowPod) et propriétés usuelles de l'inox 316L.
+MATX["metal-inox-316l"] = dict(
+ h1="Impression 3D métal en inox 316L",
+ lead="Un acier inoxydable austénitique, résistant à la corrosion, imprimé en fusion laser (SLM) à partir de poudre. Des pièces en vrai métal, aux formes impossibles à usiner, sur notre SnowPod.",
+ quick=[("Famille", "Acier inoxydable austénitique"), ("Procédé", "SLM (fusion laser sur poudre)"), ("Corrosion", "Très bonne résistance"), ("Densité", "≈ 8 g/cm³"), ("Finition", "Brut, microbillé ou poli miroir")],
+ what=["L'inox 316L est un acier inoxydable au chrome, au nickel et au molybdène. Le « L » signifie bas carbone, ce qui améliore sa résistance à la corrosion après fusion. C'est l'inox des milieux humides, marins, alimentaires et médicaux.",
+   "En SLM, un laser fait fondre la poudre de 316L couche par couche. La pièce obtenue est en métal plein : elle se taraude, se polit et se travaille comme une pièce en inox classique.",
+   "Chez O&D Impression 3D, c'est notre matière d'entrée pour l'impression 3D métal : petites pièces techniques, pièces de précision, bijoux et objets en inox."],
+ strong=["Vrai métal : solide, rigide, durable", "Très bonne résistance à la corrosion", "Formes internes, treillis et filetages impossibles à usiner", "Polissable jusqu'au poli miroir", "Pas de moule ni d'outillage"],
+ limits=["Pièces limitées à 80 × 80 × 100 mm", "Supports métalliques à retirer après impression", "Surface brute légèrement granuleuse : finition à prévoir selon l'usage", "Contient du nickel (à signaler pour un contact prolongé avec la peau)"],
+ typ=[("Alliage", "Fe-Cr-Ni-Mo, bas carbone"), ("Densité", "≈ 8 g/cm³"), ("Épaisseur de couche", "30 à 60 µm"), ("Précision", "≈ ± 0,05 mm (selon la géométrie)")],
+ apps=[("Mécanique", "Petites pièces techniques, engrenages, filetages, corps de vanne."),
+   ("Bijouterie & objets", "Bagues, pendentifs, objets personnalisés."),
+   ("Prototypes", "Prototype métallique avant usinage ou fonderie."),
+   ("Robotique & outillage", "Pièces légères optimisées, treillis, petits outils.")],
+ design=["Pièce de 80 × 80 × 100 mm maximum.", "Éviter les grands surplombs : les supports sont en métal et doivent être retirés.", "Prévoir une surépaisseur sur les surfaces à reprendre ou à polir."],
+ finish=["Retrait des supports", "Microbillage", "Polissage, jusqu'au poli miroir", "Taraudage et reprise d'usinage"],
+ vs=[("cnc-aluminium", "pièce usinée plus légère, pour des formes simples"), ("pa12-cf", "pièce imprimée en composite, si le métal n'est pas indispensable")],
+ faq=[("Une pièce imprimée en 316L est-elle du vrai métal ?", "Oui. La poudre est entièrement fondue par le laser : la pièce est en inox plein, pas en plastique chargé de métal."),
+   ("Quelle taille de pièce peut-on imprimer ?", "Jusqu'à 80 × 80 × 100 mm. Pour une pièce métallique plus grande, l'usinage CNC est souvent la meilleure solution."),
+   ("Peut-on polir les pièces ?", "Oui, jusqu'au poli miroir. Le microbillage donne un aspect mat uniforme.")],
+ seo=["Impression 3D métal Belgique", "Impression 3D inox 316L", "Impression 3D SLM Liège", "Pièce inox imprimée en 3D"],
+ machines=["snowx-snowpod"])

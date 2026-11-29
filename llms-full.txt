@@ -156,7 +156,7 @@ URL : https://www.od3d.be/services/impression-3d-fdm
 
 ## Impression 3D FDM
 La technologie d'impression 3D la plus répandue : un fil de plastique fondu, déposé couche par couche. Du prototype en PLA à la pièce aéronautique en PEEK.
-SLS FDM SLA CNC
+SLS FDM SLA SLM CNC
 Devis instantané → Machines & matières
 
 En clair
@@ -783,6 +783,73 @@ Devis instantané → Demande personnalisée →
 
 ---
 
+# Impression 3D métal
+URL : https://www.od3d.be/services/impression-3d-metal
+
+Écosystème SLM : Impression 3D métal
+
+## Impression 3D métal
+Un laser fait fondre de la poudre d'inox, couche par couche : des pièces en métal plein, aux formes impossibles à usiner. Notre nouvelle technologie, en SLM.
+SLS FDM SLA SLM CNC
+Devis instantané → Machines & matières
+
+En clair
+
+### Le SLM en 3 étapes
+
+#### Une couche de poudre
+Une couche de poudre d'inox de quelques centièmes de millimètre est étalée sous azote.
+
+#### Le laser fond le métal
+Un laser de 200 W fait fondre la poudre uniquement là où la pièce doit exister.
+
+#### Une pièce en métal plein
+Couche après couche, on obtient une pièce en inox massif, ensuite détachée de ses supports et finie.
+
+#### Votre pièce
+Envoyez votre fichier : nous confirmons que le SLM est le bon choix, ou nous vous orientons vers une autre technologie.
+
+### Quand le choisir ?
+
+EngrenageGlisser pour faire pivoter
+
+Idéal pour
+
+- Petites pièces en vrai métal
+- Formes impossibles à usiner : canaux, treillis, pièces allégées
+- Pièces uniques et petites séries sans moule
+- Bijoux, objets et prototypes métalliques
+À savoir
+
+- Volume max. 80 × 80 × 100 mm
+- Une matière pour l'instant : inox 316L
+- Supports métalliques à retirer, finition à prévoir
+
+### Nos machines SLM
+
+Machine SLM
+
+#### SnowX SnowPod
+
+Voir la fiche →
+
+### Nos matières SLM
+
+Matériau SLM
+
+#### Inox 316L
+
+Voir la fiche →
+
+Prochaine étape
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
 # Impression 3D SLA
 URL : https://www.od3d.be/services/impression-3d-resine
 
@@ -790,7 +857,7 @@ URL : https://www.od3d.be/services/impression-3d-resine
 
 ## Impression 3D SLA
 Une résine liquide durcie par la lumière, pour des pièces d'une finesse et d'un état de surface inégalés.
-SLS FDM SLA CNC
+SLS FDM SLA SLM CNC
 Devis instantané → Machines & matières
 
 En clair
@@ -947,7 +1014,7 @@ URL : https://www.od3d.be/services/impression-3d-sls
 
 ## Impression 3D SLS
 Le frittage laser transforme de la poudre de nylon en pièces solides et fonctionnelles, sans aucun support. C'est la technologie des pièces techniques et des petites séries.
-SLS FDM SLA CNC
+SLS FDM SLA SLM CNC
 Devis instantané → Machines & matières
 
 En clair
@@ -1844,7 +1911,7 @@ URL : https://www.od3d.be/services/usinage-cnc
 
 ## Usinage CNC
 Quand la pièce doit être en métal ou d'une grande précision, on l'usine dans la masse. Complément idéal de l'impression 3D.
-SLS FDM SLA CNC
+SLS FDM SLA SLM CNC
 Devis instantané → Machines & matières
 
 En clair
@@ -3034,7 +3101,7 @@ Post-traitement: Usinable, collable
 
 Le matériau
 
-### Qu'est-ce que le ABS ?
+### Qu'est-ce que l'ABS ?
 
 L'ABS (acrylonitrile butadiène styrène) est l'un des plastiques techniques les plus répandus dans l'industrie : coques d'appareils, pièces automobiles intérieures, briques de construction. En impression 3D, il permet de réaliser des pièces très proches de pièces injectées.
 Il est dur, résistant aux chocs et supporte bien la chaleur (environ 90–100 °C). Il se perce, se taraude, se colle et peut être lissé pour un aspect brillant.
@@ -3059,7 +3126,7 @@ Limites
 
 Usages
 
-### Applications du ABS
+### Applications de l'ABS
 
 Secteur
 
@@ -3146,7 +3213,7 @@ Pour une rigidité nettement supérieure
 
 FAQ
 
-### Questions fréquentes sur le ABS
+### Questions fréquentes sur l'ABS
 
 **ABS ou ASA ?**
 Ils sont très proches. L'ASA résiste aux UV et convient à l'extérieur ; l'ABS est un excellent choix pour l'intérieur.
@@ -3228,7 +3295,7 @@ UV: Haute résistance
 
 Le matériau
 
-### Qu'est-ce que le ASA ?
+### Qu'est-ce que l'ASA ?
 
 L'ASA (acrylonitrile styrène acrylate) est un cousin de l'ABS dans lequel le butadiène a été remplacé par un élastomère acrylique. Résultat : une matière aussi solide que l'ABS, mais qui résiste aux UV et aux intempéries sans jaunir ni devenir cassante.
 Le fabricant annonce une tenue jusqu'à 94 °C*. L'ASA s'usine après impression et dégage moins d'odeurs que l'ABS.
@@ -3253,7 +3320,7 @@ Limites
 
 Usages
 
-### Applications du ASA
+### Applications de l'ASA
 
 Secteur
 
@@ -3338,7 +3405,7 @@ Pour une pièce extérieure très rigide
 
 FAQ
 
-### Questions fréquentes sur le ASA
+### Questions fréquentes sur l'ASA
 
 **L'ASA résiste-t-il vraiment au soleil ?**
 Oui, c'est sa raison d'être : il garde sa couleur et ses propriétés mécaniques en extérieur bien mieux que l'ABS ou le PLA.
@@ -3417,7 +3484,7 @@ Densité: ≈ 2,7 g/cm³
 
 Le matériau
 
-### Qu'est-ce que le Aluminium ?
+### Qu'est-ce que l'aluminium ?
 
 L'aluminium est le métal de prédilection de l'usinage CNC. Environ trois fois plus léger que l'acier, il reste rigide, résiste bien à la corrosion et s'usine rapidement avec une finition nette.
 Il est compatible avec l'anodisation, un traitement de surface qui le protège et peut le colorer. C'est le matériau des platines, supports, boîtiers et pièces mécaniques de précision.
@@ -3442,7 +3509,7 @@ Limites
 
 Usages
 
-### Applications du Aluminium
+### Applications de l'aluminium
 
 Secteur
 
@@ -3517,7 +3584,7 @@ Pour un rapport résistance / poids supérieur
 
 FAQ
 
-### Questions fréquentes sur le Aluminium
+### Questions fréquentes sur l'aluminium
 
 **Pourquoi choisir l'aluminium ?**
 Pour sa légèreté, sa facilité d'usinage et son bel état de surface : c'est le meilleur rapport qualité / prix pour une pièce métallique.
@@ -3901,7 +3968,7 @@ Famille: Polyamide 6
 
 Le matériau
 
-### Qu'est-ce que le Ertalon® (PA6) ?
+### Qu'est-ce que l'Ertalon® (PA6) ?
 
 L'Ertalon® est un polyamide 6 (nylon) technique en barres et plaques, conçu pour l'usinage. Tenace et résistant à l'usure, il remplace souvent le métal dans les pièces en mouvement.
 Il amortit les bruits et les vibrations et reste doux pour les pièces avec lesquelles il est en contact : idéal pour les galets, poulies et guides d'usure.
@@ -3924,7 +3991,7 @@ Limites
 
 Usages
 
-### Applications du Ertalon® (PA6)
+### Applications de l'Ertalon® (PA6)
 
 Secteur
 
@@ -3989,7 +4056,7 @@ Nylon imprimé, formes plus libres
 
 FAQ
 
-### Questions fréquentes sur le Ertalon® (PA6)
+### Questions fréquentes sur l'Ertalon® (PA6)
 
 **L'Ertalon peut-il remplacer une pièce en métal ?**
 Dans les pièces en mouvement peu chargées (galets, guides, poulies), souvent oui, avec moins de bruit et d'usure des pièces en contact.
@@ -4505,6 +4572,154 @@ Tenace · Anti-usure · Amortissant
 Voir la fiche →
 
 On nous trouve aussi pour Usinage titane Belgique Pièce titane sur mesure Fraisage titane Liège
+
+Prochaine étape
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Impression 3D métal en inox 316L
+URL : https://www.od3d.be/machines-materiaux/metal-inox-316l
+
+Matériau SLM · Inox 316L
+
+## Impression 3D métal en inox 316L
+Un acier inoxydable austénitique, résistant à la corrosion, imprimé en fusion laser (SLM) à partir de poudre. Des pièces en vrai métal, aux formes impossibles à usiner, sur notre SnowPod.
+SLM · Impression 3D métal
+Devis en Inox 316L → Questions fréquentes
+
+Fiche express
+
+### Inox 316L en bref
+
+Famille: Acier inoxydable austénitique
+Procédé: SLM (fusion laser sur poudre)
+Corrosion: Très bonne résistance
+Densité: ≈ 8 g/cm³
+Finition: Brut, microbillé ou poli miroir
+
+Le matériau
+
+### Qu'est-ce que l'inox 316L ?
+
+L'inox 316L est un acier inoxydable au chrome, au nickel et au molybdène. Le « L » signifie bas carbone, ce qui améliore sa résistance à la corrosion après fusion. C'est l'inox des milieux humides, marins, alimentaires et médicaux.
+En SLM, un laser fait fondre la poudre de 316L couche par couche. La pièce obtenue est en métal plein : elle se taraude, se polit et se travaille comme une pièce en inox classique.
+Chez O&D Impression 3D, c'est notre matière d'entrée pour l'impression 3D métal : petites pièces techniques, pièces de précision, bijoux et objets en inox.
+
+Pour / contre
+
+### Points forts & limites
+
+Points forts
+
+- Vrai métal : solide, rigide, durable
+- Très bonne résistance à la corrosion
+- Formes internes, treillis et filetages impossibles à usiner
+- Polissable jusqu'au poli miroir
+- Pas de moule ni d'outillage
+Limites
+
+- Pièces limitées à 80 × 80 × 100 mm
+- Supports métalliques à retirer après impression
+- Surface brute légèrement granuleuse : finition à prévoir selon l'usage
+- Contient du nickel (à signaler pour un contact prolongé avec la peau)
+
+Usages
+
+### Applications de l'inox 316L
+
+Secteur
+
+#### Mécanique
+Petites pièces techniques, engrenages, filetages, corps de vanne.
+
+Secteur
+
+#### Bijouterie & objets
+Bagues, pendentifs, objets personnalisés.
+
+Secteur
+
+#### Prototypes
+Prototype métallique avant usinage ou fonderie.
+
+Secteur
+
+#### Robotique & outillage
+Pièces légères optimisées, treillis, petits outils.
+
+Caractéristiques
+
+### Données techniques
+
+Alliage | Fe-Cr-Ni-Mo, bas carbone |
+Densité | ≈ 8 g/cm³ |
+Épaisseur de couche | 30 à 60 µm |
+Précision | ≈ ± 0,05 mm (selon la géométrie) |
+Valeurs indicatives (données fabricant ou ordres de grandeur de la famille de matériau). * À valider selon l'application finale. Fiches techniques complètes sur demande.
+
+Conseils d'atelier
+
+### Bien concevoir sa pièce en Inox 316L
+
+Conseils de conception
+
+- Pièce de 80 × 80 × 100 mm maximum.
+- Éviter les grands surplombs : les supports sont en métal et doivent être retirés.
+- Prévoir une surépaisseur sur les surfaces à reprendre ou à polir.
+Finitions & post-traitements
+
+- Retrait des supports
+- Microbillage
+- Polissage, jusqu'au poli miroir
+- Taraudage et reprise d'usinage
+
+Machines compatibles
+
+### Imprimé sur
+
+Machine SLM
+
+#### SnowX SnowPod
+
+Voir la fiche →
+
+Comparer
+
+### Inox 316L ou autre chose ?
+
+Alternative
+
+#### Aluminium
+Pièce usinée plus légère, pour des formes simples
+
+Alternative
+
+#### PA12-CF
+Pièce imprimée en composite, si le métal n'est pas indispensable
+
+FAQ
+
+### Questions fréquentes sur l'inox 316L
+
+**Une pièce imprimée en 316L est-elle du vrai métal ?**
+Oui. La poudre est entièrement fondue par le laser : la pièce est en inox plein, pas en plastique chargé de métal.
+
+**Quelle taille de pièce peut-on imprimer ?**
+Jusqu'à 80 × 80 × 100 mm. Pour une pièce métallique plus grande, l'usinage CNC est souvent la meilleure solution.
+
+**Peut-on polir les pièces ?**
+Oui, jusqu'au poli miroir. Le microbillage donne un aspect mat uniforme.
+
+### Autres matières SLM
+
+Écosystème SLM →
+
+On nous trouve aussi pour Impression 3D métal Belgique Impression 3D inox 316L Impression 3D SLM Liège Pièce inox imprimée en 3D
 
 Prochaine étape
 
@@ -7888,6 +8103,79 @@ Devis instantané → Demande personnalisée →
 
 ---
 
+# SnowX SnowPod
+URL : https://www.od3d.be/machines-materiaux/snowx-snowpod
+
+## SnowX SnowPod
+La SnowPod de SnowX est une imprimante 3D métal SLM : un laser fait fondre de la poudre d'inox couche par couche pour fabriquer des pièces en métal plein, précises et aux formes impossibles à usiner.
+SLM · Impression 3D métal
+
+SnowX SnowPod
+
+### Fiche technique
+
+Technologie | SLM (fusion laser sur lit de poudre) |
+Volume d'impression | 80 × 80 × 100 mm |
+Laser | Fibre 200 W, point ≈ 40 µm |
+Épaisseur de couche | 30 à 60 µm |
+Précision annoncée | ≈ ± 0,05 mm (selon la géométrie) |
+Matériau | Inox 316L |
+Atmosphère | Azote (générateur NitroPod) |
+
+Présentation
+
+### Comment fonctionne la SnowX SnowPod ?
+
+Le SLM (fusion laser sélective) fait partie des procédés de fusion laser sur lit de poudre, comme le DMLS. Une fine couche de poudre métallique (30 à 60 µm) est étalée sur un plateau. Un laser à fibre de 200 W, avec un point d'environ 40 µm, fait fondre la poudre là où la pièce doit exister, puis le plateau descend et une nouvelle couche est déposée.
+Le métal fondu s'oxyderait au contact de l'air : la chambre est donc remplie d'azote, produit sur place par un générateur (NitroPod) qui le sépare de l'air ambiant. La poudre arrive dans des cartouches fermées, la poudre non fondue est récupérée et filtrée, et la chambre ne s'ouvre que lorsque les conditions de sécurité sont réunies.
+En fin d'impression, la pièce est fixée au plateau par de fins supports métalliques conçus pour se détacher progressivement. Elle est ensuite finie selon l'usage : microbillage, polissage jusqu'au poli miroir, taraudage.
+
+### Capacités & limites
+
+Ce qu'elle sait faire
+
+- Imprimer des pièces en inox 316L plein
+- Produire des formes impossibles à usiner : canaux internes, treillis, pièces allégées
+- Imprimer filetages, parois fines et mécanismes articulés en une seule pièce
+- Reproduire des détails fins grâce à un point laser d'environ 40 µm
+- Fabriquer une pièce unique ou une petite série sans moule ni outillage
+Limites
+
+- Pièces limitées à 80 × 80 × 100 mm : au-delà, nous proposons l'usinage CNC
+- Une seule matière pour l'instant : l'inox 316L
+- Supports métalliques à retirer et finition à prévoir
+
+### Pour quels projets ?
+
+- Petites pièces mécaniques en inox
+- Engrenages, filetages et corps de vanne miniatures
+- Bijoux et objets personnalisés en métal
+- Prototypes métalliques avant fonderie ou usinage
+- Pièces de robotique et petits outils
+Chez O&D
+La SnowPod ouvre l'impression 3D métal dans notre atelier de Welkenraedt. Nous l'utilisons pour les petites pièces en inox qui seraient trop complexes ou trop coûteuses à usiner, et nous la combinons avec notre fraiseuse CNC quand une surface doit être reprise.
+
+### Matériaux compatibles
+
+Matériau SLM
+
+#### Inox 316L
+
+Voir la fiche →
+
+### Tout l'écosystème SLM
+
+Tout savoir sur le SLM : machines, matières, comparatifs →
+
+Prochaine étape
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
 # Impression 3D TPU : pièces souples et flexibles
 URL : https://www.od3d.be/machines-materiaux/tpu
 
@@ -8093,7 +8381,7 @@ Machine: INTAMSYS Funmat HT
 
 Le matériau
 
-### Qu'est-ce que le ULTEM (PEI) ?
+### Qu'est-ce que l'ULTEM (PEI) ?
 
 L'ULTEM™ est le nom commercial du PEI (polyétherimide), un polymère amorphe haute performance. La version ULTEM 9085 est largement utilisée dans les intérieurs d'avions et de trains.
 Il tient au-delà de 190 °C*, il est incombustible et émet peu de fumées. La matière est référencée UL94 V0, FAR 25.853 et EN 45545* ; la conformité d'une pièce finie à une norme se valide au cas par cas.
@@ -8118,7 +8406,7 @@ Limites
 
 Usages
 
-### Applications du ULTEM (PEI)
+### Applications de l'ULTEM (PEI)
 
 Secteur
 
@@ -8194,7 +8482,7 @@ Pour l'aéronautique structurelle
 
 FAQ
 
-### Questions fréquentes sur le ULTEM (PEI)
+### Questions fréquentes sur l'ULTEM (PEI)
 
 **Une pièce en ULTEM est-elle certifiée ?**
 La matière est référencée UL94 V0, FAR 25.853 et EN 45545* ; la conformité de la pièce finie se valide au cas par cas.

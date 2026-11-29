@@ -112,5 +112,8 @@
  "services/retroconception-reverse-engineering": "services/reverse-engineering",
  "services/scan-3d": "services/3d-scanning",
  "services/usinage-cnc": "services/cnc-machining",
- "technologies-materiaux-impression-3d": "3d-printing-materials-technologies"
+ "technologies-materiaux-impression-3d": "3d-printing-materials-technologies",
+ "services/impression-3d-metal": "services/metal-3d-printing",
+ "machines-materiaux/snowx-snowpod": "machines-materials/snowx-snowpod",
+ "machines-materiaux/metal-inox-316l": "machines-materials/316l-stainless-steel"
 }
