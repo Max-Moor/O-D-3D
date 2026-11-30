@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D-Druck-Rechner | O&amp;D</title>
+<!-- Même formule de prix que le calculateur Wix d'origine. Corrigé : STL ASCII, affichage remise, lien contact, adresse. -->
+<style>
+@font-face{font-family:"Archivo";font-weight:100 900;font-stretch:62% 125%;src:url("../fonts/archivo-latin-wdth-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;src:url("../fonts/ibm-plex-sans-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:600;src:url("../fonts/ibm-plex-sans-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-weight:500;src:url("../fonts/ibm-plex-mono-latin-500-normal.woff2") format("woff2")}
+*{box-sizing:border-box}
+:root{--ink:#F2F5F7;--bg:#0B0E11;--bg1:#12171C;--bg2:#1A2127;--line:#262F37;--line2:#4A5761;--d:#93A0AA;--warn:#FF9A5A;color-scheme:dark}
+:root[data-theme=light]{--ink:#10161B;--bg:#fff;--bg1:#fff;--bg2:#F1F3F4;--line:#CDD3D8;--line2:#97A2AB;--d:#4A5560;--warn:#B4490F;color-scheme:light}
+body{margin:0;background:var(--bg1);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif;padding:24px 18px}
+.box{max-width:720px;margin:auto;display:grid;gap:18px}
+h2{font:700 1.5rem "Archivo",sans-serif;margin:0}
+.lab{display:block;font:600 .85rem "IBM Plex Sans",sans-serif;color:var(--ink);margin-bottom:.4rem}
+.drop{border:1.5px dashed var(--line2);background:var(--bg2);padding:30px 18px;text-align:center;cursor:pointer}
+.drop:hover,.drop.over{border-color:var(--c);background:var(--bg)}
+.drop b{display:block;font:700 1.05rem "Archivo",sans-serif}
+.drop small{color:var(--d)}
+.row{display:grid;gap:14px}
+@media(min-width:600px){.row{grid-template-columns:1.4fr 1fr 1fr}}
+select,input{width:100%;padding:12px;background:var(--bg);border:1px solid var(--line2);border-radius:0;color:var(--ink);font:inherit}
+select:focus,input:focus,.drop:focus-visible,button:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+button{padding:15px;border:0;border-radius:0;background:#00C1EA;color:#050709;font:700 1rem "Archivo",sans-serif;cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}
+.res{display:none;grid-template-columns:repeat(2,1fr);gap:0;border:1px solid var(--line)}
+.res.on{display:grid}
+.res div{padding:14px;border-top:1px solid var(--line)}
+.res div:nth-child(-n+2){border-top:0}
+.res div b{display:block;font:500 1.2rem "IBM Plex Mono",monospace}
+.res div span{font-size:.85rem;color:var(--d)}
+.res .total{grid-column:1/-1;background:#050709;color:#fff;border-top:0}
+.res .total span{color:#CDD3D8}
+.res .total b{font-size:1.9rem;color:#00C1EA}
+.msg{font-size:.9rem;color:var(--warn);min-height:1.4em}
+.note{font-size:.85rem;color:var(--d)}
+</style>
+<script>
+(function(){function ap(){var t=null;try{t=localStorage.getItem("od3d-theme")}catch(e){}if(t==="light")document.documentElement.dataset.theme="light";else delete document.documentElement.dataset.theme}
+ap();window.addEventListener("storage",ap);})();
+</script>
+</head>
+<body>
+<div class="box">
+  <h2>Sofortige Schätzung</h2>
+  <div>
+    <span class="lab">1. STL-Datei</span>
+    <div class="drop" id="drop" tabindex="0" role="button" aria-label="STL-Datei wählen"><b id="dropTxt">Ziehen Sie Ihre STL-Datei hierher</b><small>oder klicken Sie zum Durchsuchen (binäre oder ASCII-STL)</small></div>
+    <input type="file" id="file" accept=".stl" hidden>
+  </div>
+  <div class="row">
+    <div><span class="lab">2. Werkstoff</span>
+      <select id="materiau">
+        <option value="0.22">PLA / PETG</option><option value="0.28">ASA / ABS</option><option value="0.24">TPU</option>
+        <option value="0.45">Carbon-Nylon (PA12-CF15) / Glasfaser (PA12-GF15)</option><option value="0.85">PPA-CF / PPS-CF</option>
+        <option value="0.60">Polypropylen</option><option value="4.2">PEEK</option><option value="3.9">PEKK</option><option value="2.4">ULTEM PEI 9085</option>
+      </select></div>
+    <div><span class="lab">3. Füllung</span>
+      <select id="infill"><option value="2">2 %</option><option value="5">5 %</option><option value="10">10 %</option><option value="15" selected>15 %</option><option value="20">20 %</option><option value="25">25 %</option><option value="30">30 %</option></select></div>
+    <div><span class="lab">4. Menge</span><input type="number" id="quantity" min="1" value="1"></div>
+  </div>
+  <button id="go">Preis berechnen</button>
+  <div class="msg" id="msg" role="status"></div>
+  <div class="res" id="res" aria-live="polite">
+    <div><b id="rDim">—</b><span>Abmessungen (cm)</span></div>
+    <div><b id="rPoids">—</b><span>Geschätztes Gewicht / Teil</span></div>
+    <div><b id="rQty">—</b><span>Menge</span></div>
+    <div><b id="rRem">—</b><span>Mengenrabatt</span></div>
+    <div class="total"><b id="rTot">—</b><span>Geschätzter Gesamtpreis <span style="color:#FFB547;font-weight:600">[netto oder brutto? zu bestätigen]</span></span></div>
+  </div>
+  <p class="note">Unverbindliche Schätzung für FDM-Druck, ohne Nachbearbeitung und Lieferung. Der Endpreis wird per Angebot bestätigt. O&amp;D Impression 3D behält sich das Recht vor, einen Druck abzulehnen, der ihren Werten widerspricht. — Welkenraedt, Belgien.</p>
+</div>
+<script>
+let volume = 0, dimX = 0, dimY = 0, dimZ = 0;
+const $ = id => document.getElementById(id);
+const drop = $("drop"), file = $("file"), qty = $("quantity"), go = $("go"), msg = $("msg");
+const CONTACT = "../../contact/";
+
+drop.onclick = () => file.click();
+drop.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); file.click(); } };
+drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
+drop.addEventListener("dragleave", () => drop.classList.remove("over"));
+drop.addEventListener("drop", e => { e.preventDefault(); drop.classList.remove("over"); load(e.dataTransfer.files[0]); });
+file.addEventListener("change", e => load(e.target.files[0]));
+qty.addEventListener("input", () => { go.textContent = parseInt(qty.value) > 100 ? "Individuelles Angebot anfordern" : "Preis berechnen"; });
+
+async function load(f) {
+  msg.textContent = "";
+  if (!f || !f.name.toLowerCase().endsWith(".stl")) { msg.textContent = "Laden Sie eine .stl-Datei hoch"; return; }
+  const buf = await f.arrayBuffer();
+  const d = isAscii(buf) ? parseAscii(new TextDecoder().decode(buf)) : parseBinary(buf);
+  if (!d || !isFinite(d.volume) || d.volume <= 0) { msg.textContent = "STL-Datei nicht lesbar. Bitte senden Sie sie über das Kontaktformular."; return; }
+  ({ volume, x: dimX, y: dimY, z: dimZ } = d);
+  $("dropTxt").textContent = "✓ " + f.name;
+}
+function isAscii(buf) {
+  const head = new TextDecoder().decode(buf.slice(0, 256)).trim().toLowerCase();
+  if (!head.startsWith("solid")) return false;
+  const n = new DataView(buf).getUint32(80, true);
+  return buf.byteLength !== 84 + n * 50; // un STL binaire peut commencer par « solid »
+}
+function acc(tris) {
+  let v = 0, mn = [Infinity, Infinity, Infinity], mx = [-Infinity, -Infinity, -Infinity];
+  for (const [a, b, c] of tris) {
+    for (const p of [a, b, c]) for (let k = 0; k < 3; k++) { mn[k] = Math.min(mn[k], p[k]); mx[k] = Math.max(mx[k], p[k]); }
+    v += a[0]*b[1]*c[2] + a[1]*b[2]*c[0] + a[2]*b[0]*c[1] - a[2]*b[1]*c[0] - a[1]*b[0]*c[2] - a[0]*b[2]*c[1];
+  }
+  return { volume: Math.abs(v) / 6 / 1000, x: (mx[0]-mn[0]) / 10, y: (mx[1]-mn[1]) / 10, z: (mx[2]-mn[2]) / 10 };
+}
+function parseBinary(buf) {
+  const dv = new DataView(buf), n = dv.getUint32(80, true), tris = [];
+  let o = 84;
+  for (let i = 0; i < n; i++) {
+    o += 12; const t = [];
+    for (let k = 0; k < 3; k++) { t.push([dv.getFloat32(o, true), dv.getFloat32(o + 4, true), dv.getFloat32(o + 8, true)]); o += 12; }
+    o += 2; tris.push(t);
+  }
+  return acc(tris);
+}
+function parseAscii(txt) {
+  const v = [...txt.matchAll(/vertex\s+([-\d.eE+]+)\s+([-\d.eE+]+)\s+([-\d.eE+]+)/g)].map(m => [+m[1], +m[2], +m[3]]);
+  const tris = []; for (let i = 0; i + 2 < v.length; i += 3) tris.push([v[i], v[i + 1], v[i + 2]]);
+  return acc(tris);
+}
+go.onclick = () => {
+  const q = parseInt(qty.value) || 1;
+  if (q > 100) { window.open(CONTACT, "_top"); return; }
+  if (!volume) { msg.textContent = "Laden Sie zuerst eine STL-Datei hoch"; return; }
+  msg.textContent = "";
+  // --- formule d'origine (inchangée) ---
+  const coefMat = parseFloat($("materiau").value), infill = parseFloat($("infill").value) / 100;
+  const taille = Math.max(dimX, dimY, dimZ);
+  const [structure, coefMachine] = taille <= 30 ? [0.23, 0.05] : [0.13, 0.15];
+  const poids = volume * (structure + infill) * 1.25;
+  const prixPiece = poids * (coefMat + coefMachine);
+  const remise = q >= 50 ? 0.12 : q >= 20 ? 0.07 : 0;
+  const total = prixPiece * q * (1 - remise);
+  $("rDim").textContent = `${dimX.toFixed(1)} × ${dimY.toFixed(1)} × ${dimZ.toFixed(1)}`;
+  $("rPoids").textContent = poids.toFixed(0) + " g";
+  $("rQty").textContent = q;
+  $("rRem").textContent = remise ? Math.round(remise * 100) + " %" : (q >= 5 ? "ab 20 Stück" : "—");
+  $("rTot").textContent = total.toLocaleString("fr-BE", { style: "currency", currency: "EUR" });
+  $("res").classList.add("on");
+};
+</script>
+</body>
+</html>

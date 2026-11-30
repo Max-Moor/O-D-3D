@@ -47,5 +47,7 @@ User-agent: *
 Allow: /
 Disallow: /merci
 Disallow: /en/merci
+Disallow: /nl/merci
+Disallow: /de/merci
 
 Sitemap: https://www.od3d.be/sitemap.xml

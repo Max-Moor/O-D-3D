@@ -51,10 +51,65 @@ def translate(t, dic):
         pieces[i] = seg
     return "".join(pieces)
 
+def load_js(lang):
+    p = ROOT / "i18n" / f"js_{lang}.json"
+    m = json.load(open(p, encoding="utf-8")) if p.exists() else {}
+    return sorted(m.items(), key=lambda kv: -len(kv[0]))
+
+VERDICT = {
+    "en": "verdict=wa===wb?'Tie: '+wa+' criteri'+(wa>1?'a':'on')+' each':(wa>wb?e(ka):e(kb))+' wins on '+Math.max(wa,wb)+' of '+n+' criteria';",
+    "nl": "verdict=wa===wb?'Gelijkspel: elk '+wa+' criteri'+(wa>1?'a':'um'):(wa>wb?e(ka):e(kb))+' wint op '+Math.max(wa,wb)+' van de '+n+' criteria';",
+    "de": "verdict=wa===wb?'Gleichstand: je '+wa+' Kriteri'+(wa>1?'en':'um'):(wa>wb?e(ka):e(kb))+' gewinnt bei '+Math.max(wa,wb)+' von '+n+' Kriterien';",
+}
+def tr_js(code, jm, lang, priv):
+    """Traduit les fragments FR d'un script inline (quiz, comparateur, calculateur)."""
+    for fr, tr in jm:
+        if len(fr) >= 18:
+            code = code.replace(fr, tr)
+        else:
+            for a, b in (('"', '"'), ("'", "'"), ("`", "`"), (">", "<"), ('">', "'")):
+                code = code.replace(a + fr + b, a + tr + b)
+    code = re.sub(r"verdict=wa===wb\?[^;]*;", lambda m: VERDICT[lang], code)
+    if "Usages · " in dict(jm):
+        code = code.replace('">Usages · \'', '">' + dict(jm)["Usages · "] + "'")
+    code = code.replace("</strong> : ${", "</strong>: ${")
+    code = code.replace('href="/politique-de-confidentialité"', f'href="{priv}"')
+    return code
+
+def ld_dic(lang, dic=None):
+    """Dictionnaire pour les textes JSON-LD : fragments JS + entrées riches (§) sans balises + dictionnaire."""
+    dic = load(lang) if dic is None else dic
+    d = dict(JS[lang])
+    strip = lambda x: html.unescape(re.sub(r"<[^>]+>", "", x))
+    for k, v in dic.items():
+        if k.startswith("§"): d[key(strip(k[1:]))] = " ".join(strip(v).split())
+    d.update(dic)
+    return d
+
+def ld_get(d, s):
+    k = key(s)
+    for c in (k, k.replace(" — ", ", "), k.replace(" — ", " : "), k.replace(" — ", ". ")):
+        if c in d: return d[c]
+    return s
+
+def tr_ld(code, dic, lang, fix_url):
+    """Traduit les valeurs texte d'un bloc JSON-LD et localise les URL du site."""
+    try: data = json.loads(code)
+    except Exception: return code
+    def walk(o):
+        if isinstance(o, dict): return {k: (v if k in ("@context", "@type", "@id") else walk(v)) for k, v in o.items()}
+        if isinstance(o, list): return [walk(x) for x in o]
+        if isinstance(o, str):
+            if o.startswith(SITE): return fix_url(o)
+            return ld_get(dic, o)
+        return o
+    return json.dumps(walk(data), ensure_ascii=False)
+
 def load_slugs(lang):
     p = ROOT / "i18n" / f"slugs_{lang}.json"
     return json.load(open(p, encoding="utf-8")) if p.exists() else {}
 SLUGS = {l: load_slugs(l) for l in LANGS}
+JS = {l: load_js(l) for l in LANGS}
 def tr_rel(lang, rel):
     """Chemin de la page dans la langue (sans préfixe), ex. machines-materiaux/pla -> machines-materials/pla"""
     return rel if lang == "fr" else SLUGS[lang].get(rel, rel)
@@ -110,6 +165,7 @@ def main():
 
     # Langues
     for l, dic in dics.items():
+        LDD = ld_dic(l, dic)
         for rel in done[l]:
             t = src[rel]
             depth_fr = len(rel.split("/")) if rel else 0
@@ -157,6 +213,18 @@ def main():
                 return 'srcset="' + ", ".join(outp) + '"'
             out = re.sub(r'\bsrcset="([^"]*)"', fixset, out)
             out = translate(out, dic)
+            jm = JS[l]
+            priv = "/" + out_dir(l, "politique-de-confidentialité")
+            def fix_url(u):
+                r = urllib.parse.unquote(u[len(SITE):]).split("#")[0].split("?")[0].strip("/")
+                return url_of(l, r) + ("/" if u.endswith("/") and r else "") if r in done[l] else (SITE + l + "/" if r == "" and "" in done[l] else u)
+            def scr(m):
+                tag, body = m.group(1), m.group(2)
+                if "ld+json" in tag: body = tr_ld(body, LDD, l, fix_url)
+                elif "src=" not in tag: body = tr_js(body, jm, l, priv)
+                return tag + body + "</script>"
+            out = re.sub(r"(<script\b[^>]*>)([\s\S]*?)</script>", scr, out)
+            out = out.replace('static/apps/devis.html"', f'static/apps/devis.{l}.html"')
             out = out.replace('<html lang="fr"', f'<html lang="{l}"', 1)
             out = out.replace('content="fr_BE"', f'content="{LANGS[l][1]}"')
             out = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m.group(1) + url_of(l, rel), out, count=1)
@@ -165,6 +233,15 @@ def main():
             dst = D / out_dir(l, rel) / "index.html"
             dst.parent.mkdir(parents=True, exist_ok=True)
             dst.write_text(out, encoding="utf-8")
+
+    # calculateur instantané (iframe) : une copie par langue
+    dv = D / "static" / "apps" / "devis.html"
+    if dv.exists():
+        t = dv.read_text(encoding="utf-8")
+        for l, dic in dics.items():
+            out = re.sub(r"(<script\b[^>]*>)([\s\S]*?)</script>", lambda m: m.group(1) + (tr_js(m.group(2), JS[l], l, "/" + out_dir(l, "contact")) if "src=" not in m.group(1) else m.group(2)) + "</script>", t)
+            out = translate(out, dic).replace('<html lang="fr"', f'<html lang="{l}"', 1)
+            (dv.parent / f"devis.{l}.html").write_text(out, encoding="utf-8")
 
     # sitemap
     sm = D / "sitemap.xml"

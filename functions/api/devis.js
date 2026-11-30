@@ -32,7 +32,8 @@ export async function onRequestPost({ request, env }) {
   const quiz = f.get("source") === "quiz";
   const ok = () => wantsJson ? Response.json({ ok: true }) : Response.redirect(thanks, 303);
   const fail = (status, title, text) => wantsJson ? Response.json({ ok: false, error: title }, { status }) : page(status, title, text);
-  const thanks = new URL(/\/en\//.test(new URL(ref || request.url).pathname) ? "/en/merci" : "/merci", request.url);
+  const lang = (new URL(ref || request.url).pathname.match(/^\/(en|nl|de)\//) || [])[1];
+  const thanks = new URL(lang ? `/${lang}/merci` : "/merci", request.url);
 
   // Pot de miel anti-robots : on fait semblant d'avoir reçu
   if ((f.get("bot") || "").trim()) return ok();

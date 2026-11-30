@@ -17,6 +17,19 @@ AREA = [{"@type": "AdministrativeArea", "name": "Province de Liège"}, {"@type":
 TECHS = {"impression-3d-sls": "Impression 3D SLS", "impression-3d-fdm": "Impression 3D FDM", "impression-3d-resine": "Impression 3D SLA",
          "impression-3d-metal": "Impression 3D métal", "usinage-cnc": "Usinage CNC", "scan-3d": "Scan 3D"}
 
+import i18n as _i18n
+GEO_DIC = {l: _i18n.ld_dic(l) for l in LANGS}
+def loc_ld(o, l):
+    """Traduit les textes et localise les URL d'un graphe schema.org pour une page EN/DE/NL."""
+    if isinstance(o, dict): return {k: (v if k in ("@context", "@type", "@id") else loc_ld(v, l)) for k, v in o.items()}
+    if isinstance(o, list): return [loc_ld(x, l) for x in o]
+    if isinstance(o, str):
+        if o.startswith(SITE + "/"):
+            rel = urllib.parse.unquote(o[len(SITE) + 1:]).split("#")[0].strip("/")
+            return _i18n.url_of(l, rel) if rel in _i18n.SLUGS[l] else o
+        return _i18n.ld_get(GEO_DIC[l], o)
+    return o
+
 def un(s): return html.unescape(re.sub(r"<[^>]+>", "", s or "")).strip()
 def grab(h, pat):
     m = re.search(pat, h, re.S); return un(m.group(1)) if m else ""
@@ -96,6 +109,7 @@ for p in pages:
                   "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n, "url": url_of("services/" + s)}} for s, n in TECHS.items()]}})
     elif kind == "post" and "\"dateModified\"" not in h:
         h = h.replace('"@type": "BlogPosting", ', f'"@type": "BlogPosting", "mainEntityOfPage": {{"@id": "{url}#webpage"}}, "image": "{image}", "dateModified": "{TODAY}", "inLanguage": "{INLANG[p["lang"]]}", ', 1)
+    if p["lang"] != "fr": g = loc_ld(g, p["lang"])
     block = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False) + "</script>\n"
     h = re.sub(r'<script data-geo [^>]*>.*?</script>\n', "", h, flags=re.S)
     h = h.replace("</head>", block.replace("<script ", "<script data-geo ", 1) + "</head>", 1)
@@ -120,7 +134,7 @@ xs.append("</urlset>")
 # ------------------------------------------------------------- robots
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User",
            "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User", "CCBot"]
-prod_robots = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS) + "User-agent: *\nAllow: /\nDisallow: /merci\nDisallow: /en/merci\n\nSitemap: " + SITE + "/sitemap.xml\n"
+prod_robots = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS) + "User-agent: *\nAllow: /\nDisallow: /merci\nDisallow: /en/merci\nDisallow: /nl/merci\nDisallow: /de/merci\n\nSitemap: " + SITE + "/sitemap.xml\n"
 (ROOT / "robots_production.txt").write_text(prod_robots, encoding="utf-8")
 (OUT / "robots.txt").write_text(prod_robots if PROD else "User-agent: *\nDisallow: /\n", encoding="utf-8")
 

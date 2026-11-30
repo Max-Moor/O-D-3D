@@ -6939,5 +6939,22 @@
  "Appelez-nous directement, on décroche à l'atelier.": "Call us directly, the workshop picks up.",
  "L'équipe O&D Impression 3D": "The O&D Impression 3D team",
  "Atelier de Welkenraedt": "Welkenraedt workshop",
- "En attendant notre réponse": "While you wait for our reply"
+ "En attendant notre réponse": "While you wait for our reply",
+ "Calculateur impression 3D | O&D": "3D printing calculator | O&D",
+ "Estimation instantanée": "Instant estimate",
+ "1. Fichier STL": "1. STL file",
+ "Glissez votre STL ici": "Drop your STL here",
+ "ou cliquez pour parcourir (STL binaire ou ASCII)": "or click to browse (binary or ASCII STL)",
+ "2. Matériau": "2. Material",
+ "Nylon carbone (PA12-CF15) / fibre de verre (PA12-GF15)": "Carbon nylon (PA12-CF15) / glass fibre (PA12-GF15)",
+ "3. Remplissage": "3. Infill",
+ "4. Quantité": "4. Quantity",
+ "Calculer le prix": "Calculate the price",
+ "Dimensions (cm)": "Dimensions (cm)",
+ "Poids estimé / pièce": "Estimated weight / part",
+ "Remise volume": "Volume discount",
+ "Prix total estimé": "Estimated total price",
+ "[HTVA ou TVAC ? à confirmer]": "[excl. or incl. VAT? to be confirmed]",
+ "Estimation indicative pour l'impression FDM, hors post-traitement et livraison. Le prix final est confirmé par devis. O&D Impression 3D se réserve le droit de refuser une impression contraire à ses valeurs. — Welkenraedt, Belgique.": "Indicative estimate for FDM printing, excluding post-processing and delivery. The final price is confirmed by quote. O&D Impression 3D reserves the right to refuse a print that goes against its values. — Welkenraedt, Belgium.",
+ "Choisir un fichier STL": "Choose an STL file"
 }
