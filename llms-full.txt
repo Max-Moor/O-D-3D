@@ -3098,15 +3098,6 @@ Finition: Brillante
 Extérieur: Limité (UV)
 Post-traitement: Usinable, collable
 
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
-
 Le matériau
 
 ### Qu'est-ce que l'ABS ?
@@ -3232,6 +3223,14 @@ Oui, l'ABS peut être lissé pour obtenir une surface brillante et sans strates 
 **L'ABS supporte-t-il la chaleur d'un habitacle ?**
 Il tient bien mieux que le PLA ; pour les zones exposées au soleil, l'ASA est préférable.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -3300,15 +3299,6 @@ Rigidité: Élevée
 Finition: Satinée
 Extérieur: Excellent
 UV: Haute résistance
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3430,6 +3420,14 @@ Oui, c'est sa raison d'être : il garde sa couleur et ses propriétés mécaniqu
 **Quelle température supporte l'ASA ?**
 Le fabricant indique une tenue jusqu'à 94 °C*, ce qui couvre la plupart des usages extérieurs, y compris en plein soleil.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -3498,15 +3496,6 @@ Corrosion: Bonne résistance
 Usinabilité: Excellente
 Traitement: Compatible anodisation
 Densité: ≈ 2,7 g/cm³
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3618,6 +3607,14 @@ Pour sa légèreté, sa facilité d'usinage et son bel état de surface : c'est 
 **Que faut-il envoyer pour un devis ?**
 Un fichier 3D (STEP de préférence) et, si possible, un plan avec les tolérances importantes.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -3678,15 +3675,6 @@ Usure: Haute résistance
 Charges: Élevées
 Corrosion: Bonne résistance
 Densité: ≈ 8,8 g/cm³
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3784,6 +3772,14 @@ FAQ
 **Pourquoi le bronze pour une bague ?**
 Il glisse sur l'acier avec peu d'usure et supporte de fortes charges.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -3843,15 +3839,6 @@ Conductivité électrique: Très élevée
 Conductivité thermique: Très élevée
 Aspect: Cuivré
 Densité: ≈ 8,9 g/cm³
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3949,6 +3936,14 @@ FAQ
 **Cuivre ou laiton ?**
 Le cuivre pour la conductivité, le laiton pour la facilité d'usinage et le coût.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -4009,15 +4004,6 @@ Vibrations: Amortit bruits et vibrations
 Poids: Léger
 Contact: Doux pour les pièces en contact
 Famille: Polyamide 6
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4114,6 +4100,14 @@ FAQ
 **L'Ertalon peut-il remplacer une pièce en métal ?**
 Dans les pièces en mouvement peu chargées (galets, guides, poulies), souvent oui, avec moins de bruit et d'usure des pièces en contact.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -4174,15 +4168,6 @@ Aspect: Doré
 Corrosion: Bonne résistance
 Conductivité: Électrique et thermique
 Densité: ≈ 8,5 g/cm³
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4288,6 +4273,14 @@ FAQ
 **Laiton ou bronze ?**
 Le laiton pour l'usinage net, la connectique et l'aspect ; le bronze pour les pièces qui frottent (bagues, paliers).
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -4348,15 +4341,6 @@ Stabilité: Très grande
 Humidité: Absorbe peu
 Fatigue: Rigide et résistant
 Densité: ≈ 1,4 g/cm³
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4454,6 +4438,14 @@ FAQ
 **POM ou Ertalon ?**
 Le POM pour la précision et la stabilité ; l'Ertalon pour la ténacité et l'amortissement.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -4514,15 +4506,6 @@ Résistance: Très haute
 Corrosion: Remarquable
 Biocompatible: Selon la nuance*
 Densité: ≈ 4,5 g/cm³
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4621,6 +4604,14 @@ FAQ
 **Le titane est-il biocompatible ?**
 Selon la nuance, oui ; l'usage final se valide au cas par cas*.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières CNC
 
 Écosystème CNC →
@@ -4681,15 +4672,6 @@ Procédé: SLM (fusion laser sur poudre)
 Corrosion: Très bonne résistance
 Densité: ≈ 8 g/cm³
 Finition: Brut, microbillé ou poli miroir
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4804,6 +4786,14 @@ Jusqu'à 80 × 80 × 100 mm. Pour une pièce métallique plus grande, l'usinage 
 **Peut-on polir les pièces ?**
 Oui, jusqu'au poli miroir. Le microbillage donne un aspect mat uniforme.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLM
 
 Écosystème SLM →
@@ -4838,15 +4828,6 @@ Rigidité: Souple à moyenne
 Finition: Mate
 Origine: Biosourcée
 Chocs: Excellente résistance
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4969,6 +4950,14 @@ Il est issu d'une ressource végétale renouvelable. Comme tout plastique techni
 **Le PA11 convient-il aux charnières intégrées ?**
 Oui, sa ductilité et sa résistance à la fatigue en font l'un des meilleurs choix pour les charnières et clips imprimés.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -5037,15 +5026,6 @@ Rigidité: Très élevée
 Finition: Noire mate
 Poids: Léger
 Humidité: Faible absorption
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5167,6 +5147,14 @@ Pour certaines pièces légères et peu chargées, oui. Nous vous conseillons se
 **Pourquoi une buse spéciale ?**
 Les fibres de carbone sont abrasives : elles useraient une buse standard. Nos machines sont équipées en conséquence.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -5235,15 +5223,6 @@ Rigidité: Élevée
 Finition: Mate
 Résistance chimique: Élevée
 Fatigue: Bonne résistance
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5365,6 +5344,14 @@ Le CF est plus rigide et plus léger ; le GF est plus tenace face aux chocs et s
 **Le PA12-GF supporte-t-il la chaleur d'un moteur ?**
 Le fabricant indique une tenue jusqu'à 170 °C* ; l'usage sous capot se valide selon la température réelle et les contraintes.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -5433,15 +5420,6 @@ Résistance chimique: Quasi universelle
 Usure & fatigue: Excellente
 Versions: CF ou GF possibles
 Machine: INTAMSYS Funmat HT
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5558,6 +5536,14 @@ Le recuit fait cristalliser le PEEK et fixe ses propriétés mécaniques et ther
 **Combien coûte une pièce en PEEK ?**
 La matière est chère et chaque pièce est étudiée : demandez un devis personnalisé.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -5626,15 +5612,6 @@ Résistance chimique: Très élevée
 Feu: Ininflammable, peu de fumées
 Versions: CF ou GF possibles
 Machine: INTAMSYS Funmat HT
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5736,6 +5713,14 @@ Très proches. Le PEKK offre une meilleure cohésion entre couches et un excelle
 **Le PEKK est-il ininflammable ?**
 Il est naturellement ininflammable et dégage peu de fumées ; la conformité d'une pièce à une norme se valide au cas par cas.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -5804,15 +5789,6 @@ Rigidité: Moyenne
 Finition: Brillante
 Résistance chimique: Élevée
 Translucide: Possible
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5939,6 +5915,14 @@ Certains filaments PETG sont certifiés pour le contact alimentaire ; la conform
 **Le PETG résiste-t-il à l'eau ?**
 Oui, il absorbe très peu d'eau et convient aux pièces exposées à l'humidité.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -6007,15 +5991,6 @@ Rigidité: Élevée
 Finition: Brillante
 Extérieur: Déconseillé
 Couleurs: Très large palette
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6154,6 +6129,14 @@ Oui. Nos Bambu Lab H2C impriment jusqu'à 24 couleurs sur une même pièce, sans
 **Pourquoi le PLA est-il moins cher ?**
 La matière est économique et s'imprime rapidement, sans enceinte chauffée ni réglages complexes.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -6222,15 +6205,6 @@ Rigidité: Souple
 Poids: Très léger
 Résistance chimique: Excellente
 Recyclable: Oui
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6347,6 +6321,14 @@ Le PP est très utilisé pour les contenants alimentaires ; la conformité d'une
 **Pourquoi le PP est-il difficile à coller ?**
 Sa surface très peu adhérente, qui lui donne sa résistance chimique, empêche la plupart des colles d'accrocher.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -6415,15 +6397,6 @@ Rigidité: Très élevée
 Finition: Noire mate
 Résistance chimique: Excellente
 Feu: Naturellement ignifugé
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6536,6 +6509,14 @@ Oui, c'est l'une de ses grandes forces, avec les huiles et de nombreux solvants.
 **Pourquoi choisir le PPS-CF plutôt que le PEEK ?**
 Pour un très bon niveau de résistance chimique et thermique à un coût inférieur au PEEK.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -6604,15 +6585,6 @@ Rigidité: Moyenne
 Finition: Grise, grain fin
 Résistance chimique: Élevée
 Volume max.: 350 × 350 × 430 mm
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6757,6 +6729,14 @@ Dès quelques pièces : plusieurs pièces sont fabriquées en même temps dans l
 **Le PA12 résiste-t-il aux huiles et aux carburants ?**
 Oui, le PA12 présente une bonne résistance aux huiles, graisses et carburants, ce qui en fait un bon choix pour l'automobile et l'industrie.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -6825,15 +6805,6 @@ Rigidité: Moyenne
 Finition: Grise, grain fin
 Répétabilité: Élevée
 Outillage: Aucun
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6961,6 +6932,14 @@ Oui, c'est même recommandé : un lot bien rempli réduit le coût par pièce.
 **Les pièces d'une série sont-elles identiques ?**
 Nous travaillons le placement et les paramètres pour une bonne répétabilité entre pièces et entre lots.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -7029,15 +7008,6 @@ Rigidité: Élevée
 Finition: Grise mate
 Résistance chimique: Élevée
 Stabilité: Très bonne
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7156,6 +7126,14 @@ Pour augmenter sa rigidité, sa stabilité dimensionnelle et sa tenue à la chal
 **Le PA12 chargé verre est-il fragile ?**
 Il reste solide, mais il est moins tolérant aux chocs que le PA12 standard : il privilégie la rigidité.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -7224,15 +7202,6 @@ Rigidité: Moyenne
 Finition: Mate
 Contact alimentaire: Grade prévu*
 Procédé: SLS sans supports
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7344,6 +7313,14 @@ Le grade de la poudre est prévu pour cet usage ; la conformité d'une pièce fi
 **Peut-on remplacer une pièce cassée de ligne de production ?**
 Oui, à partir d'un plan, d'un fichier 3D ou d'un scan 3D de la pièce existante.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -7412,15 +7389,6 @@ Rigidité: Moyenne
 Finition: Blanche mate
 Feu: Ignifugé*
 Halogènes: Sans
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7533,6 +7501,14 @@ La matière dispose de données du fabricant. La conformité d'une pièce finie 
 **Que veut dire sans halogène ?**
 La matière n'utilise pas de composés halogénés (chlore, brome) pour son comportement au feu, ce qui limite certains dégagements toxiques en cas d'incendie.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -7601,15 +7577,6 @@ Rigidité: Souple à moyenne
 Finition: Mate
 Origine: Biosourcée
 Procédé: SLS sans supports
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7728,6 +7695,14 @@ Certaines formulations disposent de données de biocompatibilité ; la conformit
 **Pourquoi choisir le PA11 plutôt que le PA12 ?**
 Pour sa ténacité et sa souplesse : il casse moins facilement sous un choc et supporte mieux la flexion répétée.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -7796,15 +7771,6 @@ Rigidité: Très élevée
 Finition: Noire mate
 Poids: Léger
 Procédé: SLS sans supports
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7923,6 +7889,14 @@ Pour certaines pièces structurelles légères, oui : il est plus léger et ne d
 **Quelle différence avec le PA12-CF en FDM ?**
 Le SLS permet des formes plus complexes sans supports et des pièces plus homogènes ; le FDM permet des pièces plus grandes et unitaires à moindre coût.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -7991,15 +7965,6 @@ Rigidité: Moyenne
 Finition: Noire
 Propriété: ESD
 Procédé: SLS sans supports
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -8116,6 +8081,14 @@ Non, elle est dans la masse de la matière et non dans un revêtement de surface
 **Peut-on peindre une pièce ESD ?**
 C'est déconseillé : une peinture ou un vernis peut isoler la surface et annuler l'effet.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières SLS
 
 Écosystème SLS →
@@ -8184,15 +8157,6 @@ Dureté: Shore 88A
 Finition: Mate
 Élasticité: Élevée
 Procédé: SLS sans supports
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -8304,6 +8268,14 @@ C'est une mesure de dureté des matières souples. 88A correspond à une matièr
 
 **Pourquoi imprimer du TPU en SLS plutôt qu'en FDM ?**
 Le SLS permet des formes complexes et des treillis sans supports, impossibles à réaliser proprement en FDM avec une matière souple.
+
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 ### Autres matières SLS
 
@@ -8447,15 +8419,6 @@ Finition: Satinée
 Abrasion: Élevée
 Huiles: Bonne tenue
 
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
-
 Le matériau
 
 ### Qu'est-ce que le TPU ?
@@ -8570,6 +8533,14 @@ Une pièce bien conçue et imprimée peut assurer une étanchéité dans de nomb
 **Peut-on régler la souplesse d'une pièce en TPU ?**
 Oui, via le taux de remplissage, l'épaisseur des parois et le motif interne.
 
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
+
 ### Autres matières FDM
 
 Écosystème FDM →
@@ -8638,15 +8609,6 @@ Feu: Incombustible
 Normes matière: UL94 V0, FAR 25.853, EN 45545*
 Stabilité: Grande
 Machine: INTAMSYS Funmat HT
-
-Quiz matière · 2 minutes
-
-### Pas sûr que ce soit la bonne matière ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
-
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -8758,6 +8720,14 @@ La matière est référencée UL94 V0, FAR 25.853 et EN 45545* ; la conformité 
 
 **ULTEM ou PEEK ?**
 L'ULTEM pour le comportement au feu et un budget plus maîtrisé ; le PEEK pour la chimie, l'usure et les températures les plus élevées.
+
+Quiz matière · 2 minutes · gratuit
+
+### Pas sûr que ce soit la bonne matière ?
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
+
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 ### Autres matières FDM
 
@@ -8970,14 +8940,13 @@ Ouvrir la fiche → Fiche
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 
@@ -9138,14 +9107,13 @@ Ouvrir la fiche → Fiche
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 
@@ -9312,14 +9280,13 @@ Ouvrir la fiche → Fiche
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 
@@ -9496,14 +9463,13 @@ Ouvrir la fiche → Fiche
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 
@@ -9693,14 +9659,13 @@ Ouvrir la fiche → Fiche
 PPA-CF ou PPS-CF pour vos pièces industrielles ? Découvrez notre comparatif technique complet : résistance thermique, chimique et mécanique à…
 Ouvrir la fiche →
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 
@@ -9876,14 +9841,13 @@ Ouvrir la fiche → Fiche
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 
@@ -10092,14 +10056,13 @@ Besoin d'un conseil?
 ### Notre technicien vous guide gratuitement
 Décrivez votre application et vos contraintes, matériau, température, résistance, budget. Nous recommandons la meilleure combinaison technologie + matériau avec votre devis.
 
-Quiz matière · 2 minutes
+Quiz matière · 2 minutes · gratuit
 
 ### Encore un doute entre deux matières ?
-Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
-Gratuit Sans engagement Résultat immédiat
+Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées.
 
-Question 1 : quel est l'usage de la pièce ?
-Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+Lancer le quiz →
+Ou commencez directement : Prototype visuel Prototype fonctionnel Pièces en série Pièce de remplacement
 
 Prochaine étape
 

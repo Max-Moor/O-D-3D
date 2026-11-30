@@ -4,6 +4,8 @@ import json, re, sys, shutil, html, pathlib, urllib.parse
 ROOT = pathlib.Path(__file__).parent
 OUT = ROOT / "dist"
 STATIC = ROOT / "static" if (ROOT / "static").exists() else ROOT.parent / "static"
+import hashlib as _hl
+ASSET_V = _hl.md5(((STATIC / "css/od3d.css").read_bytes() + (STATIC / "js/od3d.js").read_bytes())).hexdigest()[:8]
 PROD = "--prod" in sys.argv
 BASE = "/" if PROD else "/O-D-3D/"
 SITE = "https://www.od3d.be"
@@ -99,7 +101,7 @@ def head(p, depth, title, desc, extra_ld=()):
 <meta name="theme-color" content="#F1F3F4">
 <link rel="icon" href="{pre}static/img/favicon-32.png" sizes="32x32"><link rel="apple-touch-icon" href="{pre}static/img/apple-touch-icon.png">
 <link rel="preload" href="{pre}static/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{pre}static/css/od3d.css">
+<link rel="stylesheet" href="{pre}static/css/od3d.css?v={ASSET_V}">
 {chr(10).join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>' for x in ld)}
 </head>
 <body>
@@ -140,7 +142,7 @@ def footer(depth):
 <div class="base"><span>© <span data-year>2026</span> O&amp;D Impression 3D</span><span><a href="{rel(depth,"mentions-légales")}">Mentions légales</a> · <a href="{rel(depth,"politique-de-confidentialité")}">Confidentialité</a> · <a href="{rel(depth,"politique-de-cookies")}">Cookies</a> · <a href="{rel(depth,"faq")}">FAQ</a></span></div>
 </div></footer>
 <div class="dock"><a class="btn btn-p" href="{rel(depth, "devis-instantane")}">Devis instantané <span class="a">→</span></a></div>
-<script src="{pre}static/js/od3d.js" defer></script>
+<script src="{pre}static/js/od3d.js?v={ASSET_V}" defer></script>
 </body></html>
 '''
 
@@ -158,12 +160,14 @@ def cta(depth, title="Une pièce à fabriquer ?", text="Envoyez votre fichier 3D
 <div class="cta-row" style="flex-direction:column"><a class="btn btn-p" href="{rel(depth,"devis-instantane")}">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="{rel(depth,"contact")}">Demande personnalisée <span class="a">→</span></a></div></div></div></section>'''
 
 QUIZ_OPTS = [("visual", "Prototype visuel"), ("functional-test", "Prototype fonctionnel"), ("final-series", "Pièces en série"), ("replacement", "Pièce de remplacement")]
-def quiz_band(depth, title="Pas sûr que ce soit la bonne matière ?", text="Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous."):
+def quiz_band(depth, title="Pas sûr que ce soit la bonne matière ?", text="Quelques questions sur votre pièce, et le quiz vous recommande la technologie et la matière les plus adaptées."):
     q = rel(depth, "quiz-technologie-impression-3d")
-    opts = "".join(f'<a class="qb-opt" href="{q}?usage={k}"><span>{E(v)}</span><i>→</i></a>' for k, v in QUIZ_OPTS)
-    return (f'<section class="tight qb-sec"><div class="wrap"><div class="panel qband rv"><div class="qb-txt"><div class="hud eyebrow">Quiz matière · 2 minutes</div><h2>{title}</h2><p>{text}</p>'
-            f'<div class="chips"><span class="chip">Gratuit</span><span class="chip">Sans engagement</span><span class="chip">Résultat immédiat</span></div></div>'
-            f'<div class="qb-q"><div class="qb-k">Question 1 : quel est l\'usage de la pièce ?</div>{opts}<a class="btn btn-p qb-go" href="{q}">Lancer le quiz <span class="a">→</span></a></div></div></div></section>')
+    opts = "".join(f'<a class="qb-opt" href="{q}?usage={k}">{E(v)}</a>' for k, v in QUIZ_OPTS)
+    return (f'<section class="tight qb-sec"><div class="wrap"><div class="qband rv">'
+            f'<div class="qb-top"><div><div class="qb-eb">Quiz matière · 2 minutes · gratuit</div><h2>{title}</h2><p>{text}</p></div>'
+            f'<a class="btn btn-p qb-go" href="{q}">Lancer le quiz <span class="a">→</span></a></div>'
+            f'<div class="qb-row"><span class="qb-k">Ou commencez directement :</span><div class="qb-opts">{opts}</div></div>'
+            f'</div></div></section>')
 
 def quiz_btn(depth):
     return f'<a class="btn btn-g" href="{rel(depth, "quiz-technologie-impression-3d")}">Quiz : la bonne matière ? <span class="a">→</span></a>'
@@ -732,21 +736,32 @@ gen_app("devis-instantane", "Devis instantané impression 3D | O&D Impression 3D
 (OUT / "merci").mkdir(exist_ok=True)
 def gen_merci():
     d = 1
-    ok = '<div class="ty-ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'
-    steps = "".join(f'<div class="panel rv"><h3>{a}</h3><p>{t}</p></div>' for a, t in [
-        ("Analyse de votre demande", "Un technicien étudie votre fichier ou votre description : géométrie, usage, contraintes."),
-        ("Réponse sous 24 h", "Vous recevez une recommandation de technologie et de matière, avec un devis détaillé."),
-        ("Fabrication", "Après votre accord, nous lançons la production dans notre atelier de Welkenraedt.")])
+    ok = '<div class="ty-ok" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'
+    steps = "".join(f'<li><span class="ty-when">{w}</span><div><h3>{a}</h3><p>{t}</p></div></li>' for w, a, t in [
+        ("Maintenant", "Votre demande est chez nous", "Elle est arrivée directement dans la boîte de l'atelier, avec votre fichier si vous en avez joint un."),
+        ("Sous 24 h", "Nous étudions votre projet", "Un technicien de l'atelier analyse la pièce, l'usage et les contraintes, puis vous répond avec une recommandation et un devis détaillé."),
+        ("Après votre accord", "Nous fabriquons votre pièce", "La production démarre dans notre atelier de Welkenraedt, et nous vous tenons au courant jusqu'à la livraison.")])
+    rows = "".join(f'<div class="ty-row" data-ty-row="{k}" hidden><dt>{lbl}</dt><dd data-ty="{k}"></dd></div>' for k, lbl in [
+        ("societe", "Société"), ("techno", "Technologie"), ("quantite", "Quantité"), ("delai", "Délai"), ("fichier", "Fichier joint"), ("message", "Votre message")])
     more = "".join(f'<a class="panel spot lcard rv" href="{rel(d, u)}"><span class="k">{k}</span><h3>{t}</h3><p>{s}</p><span class="go">{g} →</span></a>' for u, k, t, s, g in [
         ("réalisations", "Projets", "Nos réalisations", "Des pièces réelles sorties de l'atelier, du prototype à la série.", "Voir les projets"),
         ("technologies-materiaux-impression-3d", "Guide", "Guide des matériaux", "Comparez les matières pendant que nous préparons votre devis.", "Lire le guide"),
         ("machines-materiaux", "Atelier", "Le parc machines", "SLS, FDM, résine, métal et CNC : les machines qui fabriqueront votre pièce.", "Découvrir")])
-    body = (f'<section class="phero ty"><div class="wrap">{ok}<div class="hud eyebrow">Demande envoyée</div><h1>Merci, votre demande est bien arrivée.</h1>'
-            f'<p class="lead">Nous revenons vers vous sous 24 h avec une réponse technique et un devis. Un e-mail de notre part peut arriver dans vos courriers indésirables : pensez à y jeter un œil.</p>'
-            f'<div class="ty-steps">{steps}</div>'
-            f'<div class="ty-contact"><span>Projet urgent ? Appelez-nous directement :</span><a href="tel:+32471686653">0471 68 66 53</a><a href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></div>'
-            f'<div class="ty-more">{more}</div>'
-            f'<div class="cta-row" style="margin-top:2rem"><a class="btn btn-p" href="{rel(d, "")}">Retour à l\'accueil <span class="a">→</span></a><a class="btn btn-g" href="{rel(d, "devis-instantane")}">Nouvelle demande</a></div></div></section>')
+    js = """<script>(function(){var x;try{x=JSON.parse(sessionStorage.getItem('od3d-demande')||'null')}catch(e){}if(!x)return;
+var n=(x.nom||'').trim().split(/\\s+/)[0];if(n){n=n.charAt(0).toUpperCase()+n.slice(1);document.querySelector('[data-ty-n]').textContent=n;document.querySelector('.ty-g').hidden=true;document.querySelector('.ty-p').hidden=false;}
+if(x.email){var m=document.querySelector('[data-ty-mail]');m.textContent=x.email;document.querySelector('.ty-mail').hidden=false;}
+var any=false;['societe','techno','quantite','delai','fichier','message'].forEach(function(k){var v=(x[k]||'').trim();if(!v)return;any=true;document.querySelector('[data-ty="'+k+'"]').textContent=v;document.querySelector('[data-ty-row="'+k+'"]').hidden=false;});
+if(any)document.querySelector('.ty-recap').hidden=false;})();</script>"""
+    body = (f'<section class="ty"><div class="wrap"><div class="ty-grid"><div class="ty-main">{ok}<div class="hud eyebrow">Demande envoyée</div>'
+            f'<h1 class="ty-h"><span class="ty-g">Merci, votre projet est entre de bonnes mains.</span><span class="ty-p" hidden>Merci <span class="ty-n" data-ty-n></span>,<br>votre projet est entre de bonnes mains.</span></h1>'
+            f'<p class="lead">Nous avons bien reçu votre demande. Un membre de notre équipe la lit personnellement et revient vers vous au plus vite, au plus tard sous 24 h.</p>'
+            f'<p class="ty-mail" hidden>Notre réponse arrivera à l\'adresse <b data-ty-mail></b>. Pensez à vérifier vos courriers indésirables.</p>'
+            f'<ol class="ty-tl">{steps}</ol></div>'
+            f'<aside class="ty-side"><div class="ty-recap panel" hidden><div class="hud">Récapitulatif de votre demande</div><dl>{rows}</dl></div>'
+            f'<div class="ty-call panel hot"><div class="hud eyebrow">Projet urgent ?</div><p>Appelez-nous directement, on décroche à l\'atelier.</p><a class="btn btn-p" href="tel:+32471686653">0471 68 66 53 <span class="a">→</span></a><a class="ty-em" href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></div>'
+            f'<p class="ty-sign">L\'équipe O&amp;D Impression 3D<br><span>Atelier de Welkenraedt</span></p></aside></div>'
+            f'<div class="ty-more-h hud">En attendant notre réponse</div><div class="ty-more">{more}</div>'
+            f'<div class="cta-row" style="margin-top:2rem"><a class="btn btn-g" href="{rel(d, "")}">Retour à l\'accueil <span class="a">→</span></a></div></div></section>' + js)
     return head("merci", d, "Demande envoyée | O&D Impression 3D", "Votre demande est bien arrivée : réponse technique sous 24 h.") + chrome("merci", d) + body + footer(d)
 (OUT / "merci/index.html").write_text(gen_merci(), encoding="utf-8")
 (OUT / "404.html").write_text(gen_simple("", "Page introuvable", "Cette page n'existe pas.", "Elle a été déplacée ou supprimée. Retournez à l'accueil ou passez par le menu.").replace("<head>", f'<head>\n<base href="{BASE}">').replace('href="./static', 'href="' + BASE + 'static').replace('src="./static', 'src="' + BASE + 'static').replace('href="./"', 'href="' + BASE + '"'), encoding="utf-8")

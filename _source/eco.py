@@ -292,7 +292,6 @@ def gen_material_rich(p, s, X):
         nonlocal n
         r = sec(f"{n:02d}", title, body, tag, right=right); n += 1; return r
     out += S(f"{E(name)} en bref", '<div class="rspecs">' + "".join(f'<div class="rspec panel"><span class="hud">{E(k)}</span><b>{E(v)}</b></div>' for k, v in X["quick"]) + "</div>", "Fiche express")
-    out += quiz_band(d)
     _v = name[:1].lower() in "aeiouyéèêiîô"
     _nm = (name[:1].lower() + name[1:]) if name[1:2].islower() and "®" not in name else name
     _le = ("l'" + _nm) if _v else "le " + name
@@ -319,6 +318,7 @@ def gen_material_rich(p, s, X):
         out += '<div id="faq"></div>' + S(f"Questions fréquentes sur {E(_le)}", '<div class="faq">' + "".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in X["faq"]) + "</div>", "FAQ")
         ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in X["faq"]]}
         out += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
+    out += quiz_band(d)
     if tk:
         others = [x for x in TECH[tk]["mats"] if x != s][:8]
         out += S(f'Autres matières {tname}', mini_cards(d, others, "Matériau " + tname), right=f'<p><a class="btn btn-g" href="{rel(d, TECH[tk]["url"])}">Écosystème {tname} <span class="a">→</span></a></p>')
@@ -345,13 +345,13 @@ def gen_material(p):
     if s in CNC_MATS and p["path"] not in IMG:
         out = out.replace('<section class="phero">', '<section class="phero has-sym">', 1)
     if rows: out += sec("01", "Fiche technique", spec_table(rows), name)
-    out += quiz_band(d)
     out += sec("02", "Avantages &amp; limites", pros_cons(adv, lim)) if (adv or lim) else ""
     if apps: out += sec("03", "Applications", '<div class="chips">' + "".join(f'<span class="chip">{E(x)}</span>' for x in apps) + "</div>")
     if tk:
         ms = TECH[tk]["machines"]
         if tk == "fdm": ms = ["intamsys-funmat-ht"] if s in ("peek", "pekk", "ultem-pei") else [x for x in ms if x != "intamsys-funmat-ht"] + (["intamsys-funmat-ht"] if s in ("pps-cf", "pa12-cf", "pa12-gf") else [])
         out += sec("04", "Machines compatibles", mini_cards(d, ms, "Machine " + TECH[tk]["name"]))
+        out += quiz_band(d)
         others = [x for x in TECH[tk]["mats"] if x != s][:8]
         out += sec("05", f'Autres matières {TECH[tk]["name"]}', mini_cards(d, others, "Matériau " + TECH[tk]["name"]),
                    right=f'<p><a class="btn btn-g" href="{rel(d, TECH[tk]["url"])}">Écosystème {TECH[tk]["name"]} <span class="a">→</span></a></p>')

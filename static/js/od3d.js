@@ -136,3 +136,18 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   if (sb) sb.addEventListener('click', () => { v.muted = !v.muted; f.classList.toggle('sound', !v.muted); if (!v.muted && v.paused) { userPaused = false; v.play(); } });
 })();
 
+
+(() => {
+  const f = document.querySelector('form[name="devis"]');
+  if (!f) return;
+  f.addEventListener('submit', () => {
+    try {
+      const v = n => (f.elements[n] && f.elements[n].value || '').trim();
+      const techs = [...f.querySelectorAll('input[name="techno"]:checked')].map(i => i.closest('label').textContent.trim()).join(', ');
+      const file = f.elements.fichier && f.elements.fichier.files && f.elements.fichier.files[0] ? f.elements.fichier.files[0].name : '';
+      const sel = f.elements.delai; const delai = sel && sel.value ? sel.options[sel.selectedIndex].text : '';
+      const msg = v('message');
+      sessionStorage.setItem('od3d-demande', JSON.stringify({ nom: v('nom'), email: v('email'), societe: v('societe'), techno: techs, quantite: v('quantite'), delai, fichier: file, message: msg.length > 220 ? msg.slice(0, 220) + '…' : msg }));
+    } catch (e) {}
+  });
+})();
