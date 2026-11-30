@@ -11719,7 +11719,7 @@ Horaires Uniquement sur rendez-vous
 
 Ne pas remplir
 
-Technologie envisagéeSLS FDM SLA CNC Scan 3D Gravure laser Je ne sais pas
+Technologie envisagéeSLS FDM SLA SLM CNC Scan 3D Gravure laser Je ne sais pas
 
 Nom *
 

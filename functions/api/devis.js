@@ -1,0 +1,85 @@
+// Formulaire de contact / devis : reçoit la demande et l'envoie par e-mail (Resend).
+// Variables à définir dans Cloudflare Pages > Settings > Variables and Secrets :
+//   RESEND_API_KEY  (secret)  clé API Resend
+//   DEVIS_TO                  adresse qui reçoit les demandes
+//   MAIL_FROM       (option)  expéditeur, ex. "Site O&D <site@od3d.be>" une fois le domaine vérifié
+
+const MAX_FILE = 15 * 1024 * 1024; // 15 Mo en pièce jointe
+
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function b64(buf) {
+  const bytes = new Uint8Array(buf);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin);
+}
+
+function page(status, title, text) {
+  return new Response(
+    `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${title}</title>` +
+      `<body style="font-family:system-ui,sans-serif;max-width:560px;margin:80px auto;padding:0 20px;line-height:1.5"><h1>${title}</h1><p>${text}</p><p><a href="/contact">← Retour au formulaire</a></p></body></html>`,
+    { status, headers: { "content-type": "text/html; charset=utf-8" } }
+  );
+}
+
+export async function onRequestPost({ request, env }) {
+  let f;
+  try { f = await request.formData(); } catch { return page(400, "Demande invalide", "Le formulaire n'a pas pu être lu."); }
+
+  const ref = request.headers.get("referer") || "";
+  const thanks = new URL(/\/en\//.test(new URL(ref || request.url).pathname) ? "/en/merci" : "/merci", request.url);
+
+  // Pot de miel anti-robots : on fait semblant d'avoir reçu
+  if ((f.get("bot") || "").trim()) return Response.redirect(thanks, 303);
+
+  const nom = (f.get("nom") || "").trim();
+  const email = (f.get("email") || "").trim();
+  const message = (f.get("message") || "").trim();
+  if (!nom || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message)
+    return page(400, "Champs manquants", "Merci d'indiquer votre nom, une adresse e-mail valide et votre projet.");
+
+  if (!env.RESEND_API_KEY || !env.DEVIS_TO)
+    return page(500, "Envoi impossible", "Le formulaire n'est pas encore configuré. Appelez-nous au 0471 68 66 53.");
+
+  const rows = [
+    ["Nom", nom], ["Société", f.get("societe")], ["E-mail", email], ["Téléphone", f.get("tel")],
+    ["Technologie", f.getAll("techno").join(", ")], ["Quantité", f.get("quantite")], ["Délai", f.get("delai")],
+    ["Page", ref],
+  ];
+
+  const attachments = [];
+  let fileNote = "";
+  const file = f.get("fichier");
+  if (file && typeof file === "object" && file.size > 0) {
+    if (file.size <= MAX_FILE) attachments.push({ filename: file.name || "fichier", content: b64(await file.arrayBuffer()) });
+    else fileNote = `Fichier trop lourd pour être joint (${file.name}, ${(file.size / 1048576).toFixed(1)} Mo) : demandez-le au client.`;
+  }
+
+  const html =
+    `<h2>Nouvelle demande depuis od3d.be</h2><table cellpadding="6" style="border-collapse:collapse">` +
+    rows.filter(([, v]) => v).map(([k, v]) => `<tr><td style="color:#666">${k}</td><td><b>${esc(v)}</b></td></tr>`).join("") +
+    `</table><h3>Projet</h3><p style="white-space:pre-wrap">${esc(message)}</p>` +
+    (fileNote ? `<p style="color:#b00">${esc(fileNote)}</p>` : "");
+
+  const r = await fetch("https://api.resend.com/emails", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      from: env.MAIL_FROM || "Site O&D <onboarding@resend.dev>",
+      to: env.DEVIS_TO.split(",").map((s) => s.trim()),
+      reply_to: email,
+      subject: `Demande de devis : ${nom}${f.get("societe") ? " (" + f.get("societe") + ")" : ""}`,
+      html,
+      attachments,
+    }),
+  });
+
+  if (!r.ok) {
+    console.log("Resend error", r.status, await r.text());
+    return page(502, "Envoi impossible", "Votre demande n'a pas pu être envoyée. Appelez-nous au 0471 68 66 53 ou réessayez dans quelques minutes.");
+  }
+  return Response.redirect(thanks, 303);
+}
+
+export const onRequestGet = ({ request }) => Response.redirect(new URL("/contact", request.url), 302);

@@ -39,14 +39,33 @@ et supprimer le sous-domaine au moment de la bascule (la balise canonical pointe
 1. Mentions légales : remplacer l'hébergeur « Wix.com Ltd. » par Cloudflare (adresse à vérifier
    sur cloudflare.com au moment de la bascule) — obligation légale.
 2. Cloudflare > Custom domains : ajouter `www.od3d.be` et `od3d.be` (redirection od3d.be -> www).
-3. Faire pointer le domaine vers Cloudflare (DNS chez Wix ou transfert des serveurs DNS),
+3. **Robots IA** : à l'ajout du domaine, Cloudflare demande s'il faut bloquer les robots IA.
+   Choisir **Autoriser**, puis vérifier Security > Bots / AI Crawl Control : « Block AI bots » désactivé.
+   Sinon ChatGPT, Claude, Perplexity ne peuvent plus lire le site (le blocage passe avant robots.txt).
+4. Faire pointer le domaine vers Cloudflare (DNS chez Wix ou transfert des serveurs DNS),
    en suivant les instructions affichées par Cloudflare.
-4. Garder le forfait Wix quelques semaines : retour arrière possible en remettant les DNS.
-5. Brancher les formulaires (contact, devis) sur un service d'envoi (Formspree, Web3Forms ou
-   Cloudflare Worker) et tester un envoi.
-6. Search Console : vérifier la propriété, envoyer `sitemap.xml`, inspecter 5–10 anciennes URL
+5. Garder le forfait Wix quelques semaines : retour arrière possible en remettant les DNS.
+6. Formulaire : passer `MAIL_FROM` à `Site O&D <site@od3d.be>` une fois od3d.be vérifié chez Resend
+   (voir section 5), puis faire un envoi test depuis www.od3d.be/contact.
+7. Search Console : vérifier la propriété, envoyer `sitemap.xml`, inspecter 5–10 anciennes URL
    pour confirmer la 301.
-7. Comparer clics / positions à J+14 et J+42 (Search Console > Performances).
+8. Comparer clics / positions à J+14 et J+42 (Search Console > Performances).
+
+## 5. Formulaire de contact / devis
+
+Le formulaire envoie vers `/api/devis` (fichier `functions/api/devis.js`, à la racine du dépôt),
+qui transmet la demande par e-mail via Resend (gratuit : 3 000 e-mails/mois, 100/jour),
+avec le fichier 3D en pièce jointe (jusqu'à 15 Mo), « Répondre » = e-mail du client.
+
+1. Créer un compte sur resend.com avec l'adresse qui doit recevoir les demandes.
+2. Resend > API Keys > Create API key (Sending access).
+3. Cloudflare > projet od3d > Settings > Variables and Secrets (Production) :
+   - `RESEND_API_KEY` (type **Secret**) = la clé Resend ;
+   - `DEVIS_TO` = l'adresse qui reçoit les demandes (la même que le compte Resend tant que le domaine
+     n'est pas vérifié ; plusieurs adresses séparées par des virgules ensuite).
+4. Deployments > Retry deployment, puis tester le formulaire sur od3d.pages.dev/contact.
+5. Plus tard : Resend > Domains > ajouter od3d.be, copier les enregistrements DNS (chez Wix ou Cloudflare),
+   puis ajouter `MAIL_FROM` = `Site O&D <site@od3d.be>`.
 
 Fichiers clés : `geo.py` (données structurées, llms.txt, sitemap, redirections), `cfprod.py`
 (URL sans barre + `_redirects` Cloudflare), `content/seo.json`, `i18n/slugs_*.json`,

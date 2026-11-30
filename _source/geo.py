@@ -120,7 +120,7 @@ xs.append("</urlset>")
 # ------------------------------------------------------------- robots
 AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "PerplexityBot", "Perplexity-User",
            "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "MistralAI-User", "CCBot"]
-prod_robots = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS) + "User-agent: *\nAllow: /\nDisallow: /merci/\n\nSitemap: " + SITE + "/sitemap.xml\n"
+prod_robots = "".join(f"User-agent: {b}\nAllow: /\n\n" for b in AI_BOTS) + "User-agent: *\nAllow: /\nDisallow: /merci\nDisallow: /en/merci\n\nSitemap: " + SITE + "/sitemap.xml\n"
 (ROOT / "robots_production.txt").write_text(prod_robots, encoding="utf-8")
 (OUT / "robots.txt").write_text(prod_robots if PROD else "User-agent: *\nDisallow: /\n", encoding="utf-8")
 

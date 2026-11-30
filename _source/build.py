@@ -661,9 +661,9 @@ def gen_faq():
 def gen_contact():
     p = BY["contact"]; d = 1; m = build_model(p)
     form = f'''<section style="padding-top:50px"><div class="wrap" style="display:grid;gap:40px">
-<form class="panel form" name="devis" method="POST" action="../merci/" data-netlify="true" netlify-honeypot="bot" enctype="multipart/form-data">
-<input type="hidden" name="form-name" value="devis"><p class="sr" aria-hidden="true"><label>Ne pas remplir <input name="bot" tabindex="-1" autocomplete="off"></label></p>
-<div class="field full"><label>Technologie envisagée</label><div class="opts">{"".join(f'<label><input type="checkbox" name="techno" value="{t}"><span>{t}</span></label>' for t in ["SLS","FDM","SLA","CNC","Scan 3D","Gravure laser","Je ne sais pas"])}</div></div>
+<form class="panel form" name="devis" method="POST" action="{"/api/devis" if PROD else "../merci/"}" enctype="multipart/form-data">
+<p class="sr" aria-hidden="true"><label>Ne pas remplir <input name="bot" tabindex="-1" autocomplete="off"></label></p>
+<div class="field full"><label>Technologie envisagée</label><div class="opts">{"".join(f'<label><input type="checkbox" name="techno" value="{t}"><span>{t}</span></label>' for t in ["SLS","FDM","SLA","SLM","CNC","Scan 3D","Gravure laser","Je ne sais pas"])}</div></div>
 <div class="field"><label for="n">Nom *</label><input id="n" name="nom" required autocomplete="name"></div>
 <div class="field"><label for="s">Société</label><input id="s" name="societe" autocomplete="organization"></div>
 <div class="field"><label for="e">E-mail *</label><input id="e" type="email" name="email" required autocomplete="email"></div>
