@@ -28,25 +28,34 @@ export async function onRequestPost({ request, env }) {
   try { f = await request.formData(); } catch { return page(400, "Demande invalide", "Le formulaire n'a pas pu être lu."); }
 
   const ref = request.headers.get("referer") || "";
+  const wantsJson = (request.headers.get("accept") || "").includes("application/json");
+  const quiz = f.get("source") === "quiz";
+  const ok = () => wantsJson ? Response.json({ ok: true }) : Response.redirect(thanks, 303);
+  const fail = (status, title, text) => wantsJson ? Response.json({ ok: false, error: title }, { status }) : page(status, title, text);
   const thanks = new URL(/\/en\//.test(new URL(ref || request.url).pathname) ? "/en/merci" : "/merci", request.url);
 
   // Pot de miel anti-robots : on fait semblant d'avoir reçu
-  if ((f.get("bot") || "").trim()) return Response.redirect(thanks, 303);
+  if ((f.get("bot") || "").trim()) return ok();
 
   const nom = (f.get("nom") || "").trim();
   const email = (f.get("email") || "").trim();
   const message = (f.get("message") || "").trim();
-  if (!nom || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message)
-    return page(400, "Champs manquants", "Merci d'indiquer votre nom, une adresse e-mail valide et votre projet.");
+  const tel = (f.get("tel") || "").trim();
+  if (!nom || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message || (quiz && tel.replace(/\D/g, "").length < 8))
+    return fail(400, "Champs manquants", "Merci d'indiquer votre nom, une adresse e-mail valide et votre projet.");
 
   if (!env.RESEND_API_KEY || !env.DEVIS_TO)
-    return page(500, "Envoi impossible", "Le formulaire n'est pas encore configuré. Appelez-nous au 0471 68 66 53.");
+    return fail(500, "Envoi impossible", "Le formulaire n'est pas encore configuré. Appelez-nous au 0471 68 66 53.");
 
   const rows = [
     ["Nom", nom], ["Société", f.get("societe")], ["E-mail", email], ["Téléphone", f.get("tel")],
     ["Technologie", f.getAll("techno").join(", ")], ["Quantité", f.get("quantite")], ["Délai", f.get("delai")],
     ["Page", ref],
   ];
+  if (quiz) rows.unshift(
+    ["Source", "Quiz technologie (lead à rappeler)"],
+    ["Recommandation", [f.get("quiz_tech"), f.get("quiz_material"), f.get("quiz_score")].filter(Boolean).join(" · ")]
+  );
 
   const attachments = [];
   let fileNote = "";
@@ -60,6 +69,7 @@ export async function onRequestPost({ request, env }) {
     `<h2>Nouvelle demande depuis od3d.be</h2><table cellpadding="6" style="border-collapse:collapse">` +
     rows.filter(([, v]) => v).map(([k, v]) => `<tr><td style="color:#666">${k}</td><td><b>${esc(v)}</b></td></tr>`).join("") +
     `</table><h3>Projet</h3><p style="white-space:pre-wrap">${esc(message)}</p>` +
+    (quiz && f.get("quiz_answers") ? `<h3>Réponses au quiz</h3><p style="white-space:pre-wrap">${esc(f.get("quiz_answers"))}</p>` : "") +
     (fileNote ? `<p style="color:#b00">${esc(fileNote)}</p>` : "");
 
   const r = await fetch("https://api.resend.com/emails", {
@@ -69,7 +79,7 @@ export async function onRequestPost({ request, env }) {
       from: env.MAIL_FROM || "Site O&D <onboarding@resend.dev>",
       to: env.DEVIS_TO.split(",").map((s) => s.trim()),
       reply_to: email,
-      subject: `Demande de devis : ${nom}${f.get("societe") ? " (" + f.get("societe") + ")" : ""}`,
+      subject: `${quiz ? "Lead quiz à rappeler" : "Demande de devis"} : ${nom}${f.get("societe") ? " (" + f.get("societe") + ")" : ""}${quiz && tel ? " · " + tel : ""}`,
       html,
       attachments,
     }),
@@ -77,9 +87,9 @@ export async function onRequestPost({ request, env }) {
 
   if (!r.ok) {
     console.log("Resend error", r.status, await r.text());
-    return page(502, "Envoi impossible", "Votre demande n'a pas pu être envoyée. Appelez-nous au 0471 68 66 53 ou réessayez dans quelques minutes.");
+    return fail(502, "Envoi impossible", "Votre demande n'a pas pu être envoyée. Appelez-nous au 0471 68 66 53 ou réessayez dans quelques minutes.");
   }
-  return Response.redirect(thanks, 303);
+  return ok();
 }
 
 export const onRequestGet = ({ request }) => Response.redirect(new URL("/contact", request.url), 302);

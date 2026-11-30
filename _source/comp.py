@@ -64,5 +64,5 @@ A.onchange=run;B.onchange=run;document.getElementById('swap').onclick=function()
 document.querySelectorAll('.cmp-quick .chip').forEach(function(c){c.onclick=function(){A.value=c.dataset.a;B.value=c.dataset.b;run()}});run()})();</script>""".replace("__DATA__", json.dumps(data, ensure_ascii=False))
     out = hero + sec("01", "Comparer deux matériaux", tool, "Comparateur") + js
     out += sec("02", "Les comparatifs détaillés", comp_cards(d), "Fiches", right='<p class="lead">Six duels rédigés par l\'atelier, avec tableaux complets et recommandations.</p>')
-    out += cta(d)
+    out += quiz_band(d, "Encore un doute entre deux matières ?") + cta(d)
     write(p["path"], head(p["path"], d, p["title"], p["desc"]) + chrome(p["path"], d) + out + footer(d))

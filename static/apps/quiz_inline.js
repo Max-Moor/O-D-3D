@@ -6,8 +6,89 @@
 
     const state = {
         step: 0,
-        answers: {}
+        answers: {},
+        lead: false,
+        sending: false
     };
+
+    function esc(t) {
+        return String(t || "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+    }
+
+    function getLeadForm() {
+
+        const result = calculateResult();
+
+        return `
+            <div class="qz-resultHeader qz-teaser">
+                <div class="qz-confidence">Technologie recommandée</div>
+                <div class="qz-tech"><span class="qz-blur" aria-hidden="true">${esc(result.tech)}</span><span class="qz-sr">masquée</span></div>
+                <div class="qz-material"><span class="qz-blur" aria-hidden="true">${esc(result.material)}</span></div>
+                <div class="qz-confidence">Pertinence estimée : ${result.score} % · votre recommandation est prête</div>
+            </div>
+
+            <div class="qz-gate">
+                <div class="qz-peek" aria-hidden="true" inert>
+                    <div class="qz-card"><div class="qz-cardTitle">Pourquoi cette solution ?</div><div class="qz-why">${result.reason}</div></div>
+                    <div class="qz-card"><div class="qz-cardTitle">Les avantages</div><div class="qz-pros">${result.pros.map(x => `<div class="qz-pro">${x}</div>`).join("")}</div></div>
+                    <div class="qz-card"><div class="qz-cardTitle">Points d'attention</div><div class="qz-cons">${result.cons.map(x => `<div class="qz-con">${x}</div>`).join("")}</div></div>
+                </div>
+
+                <form class="qz-lead" id="leadForm" novalidate>
+                    <div class="qz-leadTitle">Débloquez votre recommandation complète</div>
+                    <div class="qz-leadSub">Technologie, matériau, avantages et points d'attention. Un technicien d'O&D vous rappelle ensuite pour valider le projet avec vous, sans engagement.</div>
+                    <p class="qz-hp" aria-hidden="true"><label>Ne pas remplir <input name="bot" tabindex="-1" autocomplete="off"></label></p>
+                    <div class="qz-fields">
+                        <label class="qz-field"><span>Nom et prénom *</span><input name="nom" required autocomplete="name"></label>
+                        <label class="qz-field"><span>Société</span><input name="societe" autocomplete="organization"></label>
+                        <label class="qz-field"><span>E-mail *</span><input type="email" name="email" required autocomplete="email"></label>
+                        <label class="qz-field"><span>Téléphone *</span><input type="tel" name="tel" required autocomplete="tel" placeholder="Pour vous rappeler rapidement"></label>
+                        <label class="qz-field qz-full"><span>Votre projet en quelques mots</span><textarea name="message" rows="3" placeholder="Quelle pièce, pour quel usage, combien d'exemplaires, pour quand ?"></textarea></label>
+                    </div>
+                    <label class="qz-consent"><input type="checkbox" name="consent" required> <span>J'accepte qu'O&D Impression 3D me recontacte au sujet de ce projet. Mes données ne servent qu'à cette demande (<a href="/politique-de-confidentialité">politique de confidentialité</a>).</span></label>
+                    <div class="qz-error" id="leadError" role="alert"></div>
+                    <button type="submit" class="qz-submit" id="leadSubmit">Voir ma recommandation →</button>
+                    <input type="hidden" name="quiz_tech" value="${esc(result.tech)}">
+                </form>
+            </div>
+        `;
+    }
+
+    async function sendLead(form) {
+
+        const err = root.querySelector("#leadError");
+        const f = new FormData(form);
+        const nom = (f.get("nom") || "").trim();
+        const email = (f.get("email") || "").trim();
+        const tel = (f.get("tel") || "").trim();
+
+        if (!nom || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || tel.replace(/\D/g, "").length < 8 || !f.get("consent")) {
+            err.textContent = "Merci d'indiquer votre nom, un e-mail valide, un numéro de téléphone et d'accepter d'être recontacté.";
+            return;
+        }
+
+        const result = calculateResult();
+        f.set("source", "quiz");
+        f.set("quiz_tech", result.tech);
+        f.set("quiz_material", result.material);
+        f.set("quiz_score", result.score + " %");
+        f.set("quiz_answers", summary().replace(/<br>/g, "\n").replace(/<[^>]+>/g, ""));
+        if (!(f.get("message") || "").trim()) f.set("message", "(non précisé)");
+
+        state.sending = true;
+        const btn = root.querySelector("#leadSubmit");
+        btn.disabled = true;
+        btn.textContent = "Envoi…";
+
+        try {
+            await fetch("/api/devis", { method: "POST", body: f, headers: { "Accept": "application/json" } });
+        } catch (e) { /* on affiche le résultat quoi qu'il arrive */ }
+
+        state.sending = false;
+        state.lead = true;
+        render();
+        { const _r = document.getElementById("quizApp"); window.scrollTo({ top: _r.getBoundingClientRect().top + scrollY - 90, behavior: "smooth" }); }
+    }
 
     const questions = [
 
@@ -203,6 +284,7 @@
             ${getFooter()}
         `;
 
+        document.body.classList.toggle("qz-gating", !!root.querySelector(".qz-gate"));
         bindEvents();
     }
 
@@ -225,7 +307,7 @@
             `;
         }
 
-        return getResult();
+        return state.lead ? getResult() : getLeadForm();
     }
 
     function getFooter() {
@@ -280,6 +362,11 @@
             <div class="qz-card">
                 <div class="qz-cardTitle">Votre demande</div>
                 <div class="qz-why">${summary()}</div>
+            </div>
+
+            <div class="qz-card qz-thanks">
+                <div class="qz-cardTitle">Merci, c'est noté</div>
+                <div class="qz-why">Nous avons bien reçu vos coordonnées et vous rappelons rapidement pour valider la technologie et le matériau avec vous.</div>
             </div>
 
             <div class="qz-card">
@@ -601,6 +688,15 @@
             });
         }
 
+        const leadForm = root.querySelector("#leadForm");
+
+        if (leadForm) {
+            leadForm.addEventListener("submit", e => {
+                e.preventDefault();
+                if (!state.sending) sendLead(leadForm);
+            });
+        }
+
         const restart = root.querySelector("#restart");
 
         if (restart) {
@@ -612,6 +708,14 @@
             });
         }
     }
+
+    try {
+        const pre = new URLSearchParams(location.search).get("usage");
+        if (pre && questions[0].options.some(o => o[0] === pre)) {
+            state.answers[questions[0].id] = pre;
+            state.step = 1;
+        }
+    } catch (e) {}
 
     render();
 

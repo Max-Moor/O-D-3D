@@ -689,15 +689,19 @@
    },
    {
     "t": "p",
-    "v": "Agroalimentaire, Liège, support capteur sur mesure : 12 pièces en PETG alimentaire introuvables dans le commerce, modélisées et imprimées rapidement, évitant une longue attente fournisseur."
+    "v": "Clients anonymisés : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "p",
-    "v": "Bureau d'études, province de Liège, prototype mécanique fonctionnel : 3 itérations en Nylon-GF pour valider un mécanisme d'articulation avant outillage d'injection, économie estimée d'environ 8 000 €."
+    "v": "Agroalimentaire, support capteur sur mesure : 12 pièces en PETG alimentaire introuvables dans le commerce, modélisées et imprimées rapidement, évitant une longue attente fournisseur."
    },
    {
     "t": "p",
-    "v": "Maintenance industrielle, Verviers, pièce de rechange obsolète : machine arrêtée, pièce discontinuée. Scan, modélisation et impression en PA12 renforcé, production relancée rapidement."
+    "v": "Bureau d'études, prototype mécanique fonctionnel : 3 itérations en Nylon-GF pour valider un mécanisme d'articulation avant outillage d'injection, économie estimée d'environ 8 000 €."
+   },
+   {
+    "t": "p",
+    "v": "Maintenance industrielle, pièce de rechange obsolète : machine arrêtée, pièce discontinuée. Scan, modélisation et impression en PA12 renforcé, production relancée rapidement."
    },
    {
     "t": "p",
@@ -876,11 +880,11 @@
    },
    {
     "t": "p",
-    "v": "Des PME aux bureaux d'études internationaux, voici des cas concrets résolus."
+    "v": "Des PME aux bureaux d'études internationaux, voici des cas concrets résolus. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Agroalimentaire · Liège"
+    "v": "Agroalimentaire"
    },
    {
     "t": "h3",
@@ -896,7 +900,7 @@
    },
    {
     "t": "txt",
-    "v": "Bureau d'études · Province de Liège"
+    "v": "Bureau d'études"
    },
    {
     "t": "h3",
@@ -912,7 +916,7 @@
    },
    {
     "t": "txt",
-    "v": "Maintenance industrielle · Verviers"
+    "v": "Maintenance industrielle"
    },
    {
     "t": "h3",
@@ -1150,11 +1154,11 @@
    },
    {
     "t": "p",
-    "v": "Des pièces SLS pour des applications industrielles et commerciales."
+    "v": "Des pièces SLS pour des applications industrielles et commerciales. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Robotique · Belgique"
+    "v": "Robotique"
    },
    {
     "t": "h3",
@@ -1170,7 +1174,7 @@
    },
    {
     "t": "txt",
-    "v": "Sport & outdoor · Liège"
+    "v": "Sport & outdoor"
    },
    {
     "t": "h3",
@@ -1186,7 +1190,7 @@
    },
    {
     "t": "txt",
-    "v": "Domotique · Province de Liège"
+    "v": "Domotique"
    },
    {
     "t": "h3",
@@ -1424,11 +1428,11 @@
    },
    {
     "t": "p",
-    "v": "Des retours concrets de nos clients locaux."
+    "v": "Des retours concrets de nos clients locaux. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Artiste · Liège"
+    "v": "Artiste"
    },
    {
     "t": "h3",
@@ -1444,7 +1448,7 @@
    },
    {
     "t": "txt",
-    "v": "Industrie · Verviers"
+    "v": "Industrie"
    },
    {
     "t": "h3",
@@ -1460,7 +1464,7 @@
    },
    {
     "t": "txt",
-    "v": "Startup · Liège"
+    "v": "Startup"
    },
    {
     "t": "h3",
@@ -1700,11 +1704,11 @@
    },
    {
     "t": "p",
-    "v": "Des exemples concrets de projets de prototypage en province de Liège et au-delà."
+    "v": "Des exemples concrets de projets de prototypage en province de Liège et au-delà. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Startup MedTech · Liège"
+    "v": "Startup MedTech"
    },
    {
     "t": "h3",
@@ -1720,7 +1724,7 @@
    },
    {
     "t": "txt",
-    "v": "Bureau d'études · Verviers"
+    "v": "Bureau d'études"
    },
    {
     "t": "h3",
@@ -1736,7 +1740,7 @@
    },
    {
     "t": "txt",
-    "v": "E-commerce · Belgique"
+    "v": "E-commerce"
    },
    {
     "t": "h3",
@@ -1970,11 +1974,11 @@
    },
    {
     "t": "p",
-    "v": "Des cas concrets réalisés pour des entreprises en Belgique et à l'international."
+    "v": "Des cas concrets réalisés pour des entreprises en Belgique et à l'international. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Équipementier automobile · Liège"
+    "v": "Équipementier automobile"
    },
    {
     "t": "h3",
@@ -1990,7 +1994,7 @@
    },
    {
     "t": "txt",
-    "v": "Architecture & Design · Bruxelles"
+    "v": "Architecture & Design"
    },
    {
     "t": "h3",
@@ -2006,7 +2010,7 @@
    },
    {
     "t": "txt",
-    "v": "Recherche universitaire · ULiège"
+    "v": "Recherche universitaire"
    },
    {
     "t": "h3",
@@ -2014,7 +2018,7 @@
    },
    {
     "t": "p",
-    "v": "Châssis en PEEK haute performance résistant à 250°C pour un laboratoire de l'ULiège."
+    "v": "Châssis en PEEK haute performance résistant à 250°C pour un laboratoire universitaire."
    },
    {
     "t": "txt",
@@ -2243,11 +2247,11 @@
    },
    {
     "t": "p",
-    "v": "Des cas concrets de numérisation 3D pour des clients industriels et institutionnels."
+    "v": "Des cas concrets de numérisation 3D pour des clients industriels et institutionnels. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Maintenance industrielle · Verviers"
+    "v": "Maintenance industrielle"
    },
    {
     "t": "h3",
@@ -2263,7 +2267,7 @@
    },
    {
     "t": "txt",
-    "v": "Musée régional · Liège"
+    "v": "Musée régional"
    },
    {
     "t": "h3",
@@ -2279,7 +2283,7 @@
    },
    {
     "t": "txt",
-    "v": "PME métallurgie · Province de Liège"
+    "v": "PME métallurgie"
    },
    {
     "t": "h3",
@@ -2512,11 +2516,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets de modélisation 3D pour des clients de tous secteurs."
+    "v": "Des projets concrets de modélisation 3D pour des clients de tous secteurs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Bijoutier · Liège"
+    "v": "Bijoutier"
    },
    {
     "t": "h3",
@@ -2532,7 +2536,7 @@
    },
    {
     "t": "txt",
-    "v": "Startup IoT · Belgique"
+    "v": "Startup IoT"
    },
    {
     "t": "h3",
@@ -2548,7 +2552,7 @@
    },
    {
     "t": "txt",
-    "v": "École technique · Liège"
+    "v": "École technique"
    },
    {
     "t": "h3",
@@ -2786,11 +2790,11 @@
    },
    {
     "t": "p",
-    "v": "Des cas réels de rétroconception pour des industries et artisans de la région."
+    "v": "Des cas réels de rétroconception pour des industries et artisans de la région. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Industrie textile · Verviers"
+    "v": "Industrie textile"
    },
    {
     "t": "h3",
@@ -2806,7 +2810,7 @@
    },
    {
     "t": "txt",
-    "v": "Hôtel restaurant · Liège"
+    "v": "Hôtel restaurant"
    },
    {
     "t": "h3",
@@ -2822,7 +2826,7 @@
    },
    {
     "t": "txt",
-    "v": "Garage automobile · Province de Liège"
+    "v": "Garage automobile"
    },
    {
     "t": "h3",
@@ -3060,11 +3064,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets de grande taille pour des clients belges de tous secteurs."
+    "v": "Des projets de grande taille pour des clients belges de tous secteurs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Cabinet d'architecture · Liège"
+    "v": "Cabinet d'architecture"
    },
    {
     "t": "h3",
@@ -3072,7 +3076,7 @@
    },
    {
     "t": "p",
-    "v": "Maquette de 80×60cm pour un concours public. 12 sections, assemblée et peinte, livrée en 7 jours."
+    "v": "Maquette de 80×60cm pour un concours d'architecture. 12 sections, assemblée et peinte, livrée en 7 jours."
    },
    {
     "t": "txt",
@@ -3080,7 +3084,7 @@
    },
    {
     "t": "txt",
-    "v": "Startup mobilier · Belgique"
+    "v": "Startup mobilier"
    },
    {
     "t": "h3",
@@ -3096,7 +3100,7 @@
    },
    {
     "t": "txt",
-    "v": "Festival culturel · Province de Liège"
+    "v": "Festival culturel"
    },
    {
     "t": "h3",
@@ -3334,11 +3338,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets en résine SLA/MSLA pour des clients belges."
+    "v": "Des projets concrets en résine SLA/MSLA pour des clients belges. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Bijouterie · Centre de Liège"
+    "v": "Bijouterie"
    },
    {
     "t": "h3",
@@ -3354,7 +3358,7 @@
    },
    {
     "t": "txt",
-    "v": "Cabinet dentaire · Province de Liège"
+    "v": "Cabinet dentaire"
    },
    {
     "t": "h3",
@@ -3370,7 +3374,7 @@
    },
    {
     "t": "txt",
-    "v": "Studio de jeux · Belgique"
+    "v": "Studio de jeux"
    },
    {
     "t": "h3",
@@ -3608,11 +3612,11 @@
    },
    {
     "t": "p",
-    "v": "Des exemples de productions en petite série pour des entreprises belges de tous secteurs."
+    "v": "Des exemples de productions en petite série pour des entreprises belges de tous secteurs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "E-commerce · Belgique"
+    "v": "E-commerce"
    },
    {
     "t": "h3",
@@ -3628,7 +3632,7 @@
    },
    {
     "t": "txt",
-    "v": "Électronique · Province de Liège"
+    "v": "Électronique"
    },
    {
     "t": "h3",
@@ -3644,7 +3648,7 @@
    },
    {
     "t": "txt",
-    "v": "Médical · Belgique"
+    "v": "Médical"
    },
    {
     "t": "h3",
@@ -13820,7 +13824,7 @@
    },
    {
     "t": "p",
-    "v": "Un usage moins connu mais très efficace de l'ASA : les pièces automobiles de compétition. Plusieurs équipes de motorsport de la région utilisent notre service pour produire en ASA des protections, des capots aérodynamiques et des pièces d'habillage exposées aux UV et aux variations de température importantes entre l'intérieur du véhicule et l'extérieur."
+    "v": "Un usage moins connu mais très efficace de l'ASA : les pièces automobiles de compétition. L'ASA convient très bien pour des protections, des capots aérodynamiques et des pièces d'habillage exposées aux UV et aux fortes variations de température entre l'intérieur du véhicule et l'extérieur."
    },
    {
     "t": "txt",
@@ -16479,11 +16483,11 @@
    },
    {
     "t": "h3",
-    "v": "Partenaire académique"
+    "v": "Recherche & enseignement"
    },
    {
     "t": "p",
-    "v": "Nous travaillons avec des laboratoires de l'ULiège et des hautes écoles liégeoises pour des projets de recherche et des pièces expérimentales."
+    "v": "Nous accompagnons aussi les projets de recherche et les pièces expérimentales, avec des tarifs adaptés pour les projets académiques."
    },
    {
     "t": "h3",
@@ -16535,11 +16539,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets réalisés pour des clients de Liège et ses environs."
+    "v": "Des projets concrets réalisés pour des clients de la région. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Startup MedTech · Liège"
+    "v": "Startup MedTech"
    },
    {
     "t": "h3",
@@ -16555,7 +16559,7 @@
    },
    {
     "t": "txt",
-    "v": "Laboratoire ULiège"
+    "v": "Recherche universitaire"
    },
    {
     "t": "h3",
@@ -16563,7 +16567,7 @@
    },
    {
     "t": "p",
-    "v": "Châssis d'expérimentation en PEEK résistant à 250°C pour un laboratoire de l'Université de Liège. Fabrication impossible par usinage conventionnel."
+    "v": "Châssis d'expérimentation en PEEK résistant à 250°C pour un laboratoire universitaire. Fabrication impossible par usinage conventionnel."
    },
    {
     "t": "txt",
@@ -16571,7 +16575,7 @@
    },
    {
     "t": "txt",
-    "v": "Bureau d'architecture · Liège"
+    "v": "Bureau d'architecture"
    },
    {
     "t": "h3",
@@ -16628,7 +16632,7 @@
    },
    {
     "t": "txt",
-    "v": "Oui. Nous collaborons régulièrement avec des PME industrielles, des bureaux d'études et des ateliers de maintenance de l'agglomération liégeoise. Nos matériaux techniques (PA12-CF, ABS, ASA, PEEK) répondent aux exigences des secteurs métallurgique, agroalimentaire et électronique."
+    "v": "Oui. Nous travaillons pour des PME industrielles, des bureaux d'études et des ateliers de maintenance. Nos matériaux techniques (PA12-CF, ABS, ASA, PEEK) répondent aux exigences des secteurs métallurgique, agroalimentaire et électronique."
    },
    {
     "t": "txt",
@@ -16640,11 +16644,11 @@
    },
    {
     "t": "txt",
-    "v": "Faites-vous des partenariats avec les hautes écoles et l'ULiège?"
+    "v": "Travaillez-vous aussi pour les écoles et les projets de recherche ?"
    },
    {
     "t": "txt",
-    "v": "Oui. Nous travaillons avec des équipes de recherche de l'ULiège et de plusieurs hautes écoles liégeoises. Pour les projets académiques, nous proposons des tarifs adaptés et une confidentialité renforcée (NDA). Contactez-nous avec votre affiliation et votre besoin."
+    "v": "Oui. Pour les projets académiques et de recherche, nous proposons des tarifs adaptés et une confidentialité renforcée (NDA). Contactez-nous avec votre établissement et votre besoin."
    },
    {
     "t": "txt",
@@ -16802,11 +16806,11 @@
    },
    {
     "t": "h3",
-    "v": "Partenaire académique"
+    "v": "Recherche & enseignement"
    },
    {
     "t": "p",
-    "v": "Collaboration étroite avec les universités et hautes écoles belges (francophones et néerlandophones) pour la recherche et l'innovation."
+    "v": "Accompagnement des projets de recherche et d'enseignement, avec des tarifs adaptés et une confidentialité renforcée."
    },
    {
     "t": "h3",
@@ -16858,11 +16862,11 @@
    },
    {
     "t": "p",
-    "v": "Des réalisations concrètes menées pour des entreprises et institutions aux quatre coins du pays."
+    "v": "Des réalisations concrètes menées pour des entreprises et institutions aux quatre coins du pays. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "MedTech · Bruxelles"
+    "v": "MedTech"
    },
    {
     "t": "h3",
@@ -16878,7 +16882,7 @@
    },
    {
     "t": "txt",
-    "v": "R&D Industrielle · Anvers"
+    "v": "R&D Industrielle"
    },
    {
     "t": "h3",
@@ -16886,7 +16890,7 @@
    },
    {
     "t": "p",
-    "v": "Composant structurel haute performance en PEEK résistant à 250°C pour une application chimique exigeante dans le port d'Anvers."
+    "v": "Composant structurel haute performance en PEEK résistant à 250°C pour une application chimique exigeante."
    },
    {
     "t": "txt",
@@ -16894,7 +16898,7 @@
    },
    {
     "t": "txt",
-    "v": "Architecture · Gand"
+    "v": "Architecture"
    },
    {
     "t": "h3",
@@ -17181,11 +17185,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets réalisés pour des clients de Verviers et ses environs."
+    "v": "Des projets concrets réalisés pour des clients de Verviers et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Industrie textile · Verviers"
+    "v": "Industrie textile"
    },
    {
     "t": "h3",
@@ -17201,7 +17205,7 @@
    },
    {
     "t": "txt",
-    "v": "Bureau d'études · Verviers"
+    "v": "Bureau d'études"
    },
    {
     "t": "h3",
@@ -17217,7 +17221,7 @@
    },
    {
     "t": "txt",
-    "v": "Hôtel restauration · Verviers"
+    "v": "Hôtel restauration"
    },
    {
     "t": "h3",
@@ -17282,7 +17286,7 @@
    },
    {
     "t": "txt",
-    "v": "Oui. Nous avons déjà travaillé avec des entreprises du secteur alimentaire, des ateliers de maintenance d'équipements industriels et des artisans de la région verviétoise. Notre service de rétroconception (scan + reproduction de pièces) est particulièrement adapté aux besoins de maintenance industrielle locale."
+    "v": "Oui. Notre service de rétroconception (scan et reproduction de pièces) est particulièrement adapté aux besoins de maintenance industrielle : pièces obsolètes, machines à l'arrêt, références introuvables."
    },
    {
     "t": "txt",
@@ -17504,11 +17508,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets réalisés pour des clients de Spa et ses environs."
+    "v": "Des projets concrets réalisés pour des clients de Spa et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Motorsport · Spa-Francorchamps"
+    "v": "Motorsport"
    },
    {
     "t": "h3",
@@ -17516,7 +17520,7 @@
    },
    {
     "t": "p",
-    "v": "Diffuseurs et déflecteurs en ASA résistant aux UV et aux variations de température pour une équipe engagée à Francorchamps."
+    "v": "Diffuseurs et déflecteurs en ASA résistant aux UV et aux variations de température pour une équipe de course."
    },
    {
     "t": "txt",
@@ -17524,7 +17528,7 @@
    },
    {
     "t": "txt",
-    "v": "Hôtel de luxe · Spa"
+    "v": "Hôtel de luxe"
    },
    {
     "t": "h3",
@@ -17532,7 +17536,7 @@
    },
    {
     "t": "p",
-    "v": "Série de 40 éléments décoratifs en PLA mat pour la rénovation d'un hôtel de Spa. Design sur-mesure, finition poncée."
+    "v": "Série de 40 éléments décoratifs en PLA mat pour la rénovation d'un hôtel. Design sur-mesure, finition poncée."
    },
    {
     "t": "txt",
@@ -17540,7 +17544,7 @@
    },
    {
     "t": "txt",
-    "v": "Centre thermal · Spa"
+    "v": "Centre thermal"
    },
    {
     "t": "h3",
@@ -17589,7 +17593,7 @@
    },
    {
     "t": "txt",
-    "v": "Oui. Nous produisons régulièrement des pièces pour des équipes et des passionnés de motorsport: pièces en ASA (résistant aux UV et aux intempéries), PA12-CF (légèreté + rigidité), TPU (protections flexibles). La proximité de Spa-Francorchamps fait de nous un partenaire naturel pour ce secteur."
+    "v": "Oui. Nous produisons des pièces pour le motorsport : pièces en ASA (résistant aux UV et aux intempéries), PA12-CF (légèreté + rigidité), TPU (protections flexibles). La proximité de Spa-Francorchamps fait de nous un partenaire naturel pour ce secteur."
    },
    {
     "t": "txt",
@@ -17783,7 +17787,7 @@
    },
    {
     "t": "p",
-    "v": "Nous travaillons avec des institutions et administrations de la Communauté germanophone pour des maquettes, des pièces pédagogiques et du prototypage."
+    "v": "Nous réalisons des maquettes, des pièces pédagogiques et des prototypes pour les institutions et les administrations."
    },
    {
     "t": "h3",
@@ -17827,11 +17831,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets réalisés pour des clients de Eupen et ses environs."
+    "v": "Des projets concrets réalisés pour des clients de Eupen et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Administration · Eupen"
+    "v": "Administration"
    },
    {
     "t": "h3",
@@ -17839,15 +17843,15 @@
    },
    {
     "t": "p",
-    "v": "Numérisation et reproduction de pièces patrimoniales pour une institution culturelle d'Eupen. Résine haute résolution."
+    "v": "Numérisation et reproduction de pièces patrimoniales pour une institution culturelle. Résine haute résolution."
    },
    {
     "t": "txt",
-    "v": "Résine SLA · Patrimoine · Eupen"
+    "v": "Résine SLA · Patrimoine"
    },
    {
     "t": "txt",
-    "v": "PME industrielle · Eupen"
+    "v": "PME industrielle"
    },
    {
     "t": "h3",
@@ -17855,7 +17859,7 @@
    },
    {
     "t": "p",
-    "v": "Série de 8 gabarits d'assemblage en PA12-GF pour une PME manufacturière d'Eupen. Livraison en 4 jours ouvrables."
+    "v": "Série de 8 gabarits d'assemblage en PA12-GF pour une PME manufacturière. Livraison en 4 jours ouvrables."
    },
    {
     "t": "txt",
@@ -17863,7 +17867,7 @@
    },
    {
     "t": "txt",
-    "v": "École technique · Eupen"
+    "v": "École technique"
    },
    {
     "t": "h3",
@@ -18147,11 +18151,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets réalisés pour des clients de Seraing et ses environs."
+    "v": "Des projets concrets réalisés pour des clients de Seraing et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Équipementier · Seraing"
+    "v": "Équipementier"
    },
    {
     "t": "h3",
@@ -18167,7 +18171,7 @@
    },
    {
     "t": "txt",
-    "v": "Maintenance · Région Liège"
+    "v": "Maintenance"
    },
    {
     "t": "h3",
@@ -18183,7 +18187,7 @@
    },
    {
     "t": "txt",
-    "v": "Val-Saint-Lambert · Seraing"
+    "v": "Cristallerie artisanale"
    },
    {
     "t": "h3",
@@ -18232,7 +18236,7 @@
    },
    {
     "t": "txt",
-    "v": "Oui. Nous avons de l'expérience avec les équipementiers industriels de la région seraingienne, notamment pour la rétroconception de pièces anciennes et la production d'outillage technique. Notre catalogue de matériaux haute performance (PA12-CF, PEEK, PPS-CF) répond aux exigences industrielles les plus sévères."
+    "v": "Oui. Nous accompagnons les industriels pour la rétroconception de pièces anciennes et la production d'outillage technique. Notre catalogue de matériaux haute performance (PA12-CF, PEEK, PPS-CF) répond aux exigences industrielles les plus sévères."
    },
    {
     "t": "txt",
@@ -18470,11 +18474,11 @@
    },
    {
     "t": "p",
-    "v": "Des projets concrets réalisés pour des clients de Huy et ses environs."
+    "v": "Des projets concrets réalisés pour des clients de Huy et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA)."
    },
    {
     "t": "txt",
-    "v": "Industrie chimique · Huy"
+    "v": "Industrie chimique"
    },
    {
     "t": "h3",
@@ -18482,15 +18486,15 @@
    },
    {
     "t": "p",
-    "v": "Composants en PP (polypropylène) pour équipements exposés aux acides et bases en milieu industriel chimique. Résistance chimique certifiée."
+    "v": "Composants en PP (polypropylène) pour équipements exposés aux acides et bases en milieu industriel chimique. Bonne tenue chimique."
    },
    {
     "t": "txt",
-    "v": "PP résistant · Chimie · Certifié"
+    "v": "PP résistant · Chimie"
    },
    {
     "t": "txt",
-    "v": "Patrimoine · Huy"
+    "v": "Patrimoine"
    },
    {
     "t": "h3",
@@ -18506,7 +18510,7 @@
    },
    {
     "t": "txt",
-    "v": "Athénée · Huy"
+    "v": "Athénée"
    },
    {
     "t": "h3",
@@ -20406,11 +20410,11 @@
    },
    {
     "t": "h2",
-    "v": "3. Tableau des cookies :"
+    "v": "3. Cookies utilisés sur ce site"
    },
    {
     "t": "p",
-    "v": "Dans cette section, vous devez mentionner les cookies que vous utilisez sur votre site. Pour plus d'informations, cliquez ici ."
+    "v": "Ce site n'utilise aucun cookie publicitaire ni outil de mesure d'audience. Il enregistre uniquement dans votre navigateur (stockage local) votre préférence d'affichage clair ou sombre, sous le nom « od3d-theme ». Cette information reste sur votre appareil et ne nous est jamais transmise. Les liens vers des sites externes, comme YouTube, ne déposent des cookies que si vous ouvrez ces sites."
    },
    {
     "t": "h2",
@@ -22011,7 +22015,7 @@
    },
    {
     "t": "p",
-    "v": "Grâce à cette imprimante, nous nous démarquons de la concurrence, car nous sommes actuellement les seuls à en disposer dans la province de Liège. Elle offre une qualité supérieure, avec une tolérance de 0,2 mm, et permet de produire des pièces sans aucun support lors de l’impression."
+    "v": "Grâce à cette imprimante, nous ajoutons une nouvelle technologie à notre atelier. Elle offre une qualité supérieure, avec une tolérance de 0,2 mm, et permet de produire des pièces sans aucun support lors de l’impression."
    },
    {
     "t": "p",

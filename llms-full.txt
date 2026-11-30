@@ -60,22 +60,22 @@ L'impression 3D ne génère aucun déchet de matière et ne nécessite aucun out
 Références clients
 
 ### Fabrication additive en action
-Des cas concrets réalisés pour des entreprises en Belgique et à l'international.
+Des cas concrets réalisés pour des entreprises en Belgique et à l'international. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Équipementier automobile · Liège
+Équipementier automobile
 
 #### Joint TPU sur-mesure
 30 joints en TPU 95A introuvables en stock. Fabriqués et livrés rapidement, sauvant une ligne de production.
 30 pièces TPU · Production sauvée
-Architecture & Design · Bruxelles
+Architecture & Design
 
 #### Composants décoratifs série
 120 pièces décoratives en PLA mat noir. Tolérance ±0.15mm, finition poncée sur demande.
 120 pièces · Finition premium
-Recherche universitaire · ULiège
+Recherche universitaire
 
 #### Rig expérimental PEEK
-Châssis en PEEK haute performance résistant à 250°C pour un laboratoire de l'ULiège.
+Châssis en PEEK haute performance résistant à 250°C pour un laboratoire universitaire.
 PEEK 250°C · Fabrication unique
 
 FAQ
@@ -381,19 +381,19 @@ L'impression 3D grand format présente des spécificités importantes. Nos techn
 Références
 
 ### Grands formats réalisés
-Des projets de grande taille pour des clients belges de tous secteurs.
+Des projets de grande taille pour des clients belges de tous secteurs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Cabinet d'architecture · Liège
+Cabinet d'architecture
 
 #### Maquette concours
-Maquette de 80×60cm pour un concours public. 12 sections, assemblée et peinte, livrée en 7 jours.
+Maquette de 80×60cm pour un concours d'architecture. 12 sections, assemblée et peinte, livrée en 7 jours.
 80×60cm · 12 sections · 7 jours
-Startup mobilier · Belgique
+Startup mobilier
 
 #### Prototype canapé modulaire
 Prototype échelle 1:1 d'un canapé design pour test ergonomique. Volume total : 1.2m³.
 Échelle 1:1 · Test ergonomique
-Festival culturel · Province de Liège
+Festival culturel
 
 #### Installation artistique
 Structure de 1.5m pour une installation lumineuse. PLA translucide, montage sur site.
@@ -491,9 +491,10 @@ Rétroconception : pièce cassée ou obsolète ? Scan, modélisation et reproduc
 Notre parc machine couvre des pièces de quelques centimètres à plus d'un mètre. Chaque commande passe par un contrôle dimensionnel avant expédition. Volume maximal : 1000 × 1000 × 1000 mm. Tolérance : ±0,1 mm sur cote nominale. Technologies disponibles : FDM, SLA, SLS et résine. Extrusion jusqu'à 280 °C. Post-traitements : ponçage, peinture, taraudage.
 
 #### Références clients
-Agroalimentaire, Liège, support capteur sur mesure : 12 pièces en PETG alimentaire introuvables dans le commerce, modélisées et imprimées rapidement, évitant une longue attente fournisseur.
-Bureau d'études, province de Liège, prototype mécanique fonctionnel : 3 itérations en Nylon-GF pour valider un mécanisme d'articulation avant outillage d'injection, économie estimée d'environ 8 000 €.
-Maintenance industrielle, Verviers, pièce de rechange obsolète : machine arrêtée, pièce discontinuée. Scan, modélisation et impression en PA12 renforcé, production relancée rapidement.
+Clients anonymisés : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
+Agroalimentaire, support capteur sur mesure : 12 pièces en PETG alimentaire introuvables dans le commerce, modélisées et imprimées rapidement, évitant une longue attente fournisseur.
+Bureau d'études, prototype mécanique fonctionnel : 3 itérations en Nylon-GF pour valider un mécanisme d'articulation avant outillage d'injection, économie estimée d'environ 8 000 €.
+Maintenance industrielle, pièce de rechange obsolète : machine arrêtée, pièce discontinuée. Scan, modélisation et impression en PA12 renforcé, production relancée rapidement.
 
 #### Questions fréquentes
 Quels formats de fichiers acceptez-vous ? Nous acceptons STL, STEP, OBJ, 3MF et IGES. Sans fichier 3D, notre équipe peut modéliser à partir d'un plan 2D, d'une photo ou d'une pièce physique.
@@ -556,19 +557,19 @@ Notre parc machine est dimensionné pour des pièces allant de quelques centimè
 Références clients
 
 ### Ils nous ont fait confiance
-Des PME aux bureaux d'études internationaux, voici des cas concrets résolus.
+Des PME aux bureaux d'études internationaux, voici des cas concrets résolus. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Agroalimentaire · Liège
+Agroalimentaire
 
 #### Support capteur sur-mesure
 12 pièces en PETG alimentaire introuvables dans le commerce. Modélisées et imprimées rapidement, évitant une longue attente fournisseur.
 12 pièces · PETG food-grade
-Bureau d'études · Province de Liège
+Bureau d'études
 
 #### Prototype mécanique fonctionnel
 3 itérations en Nylon-GF pour valider un mécanisme d'articulation avant outillage injection. Économie estimée : ~8 000€.
 3 itérations · Économie ~8 000€
-Maintenance industrielle · Verviers
+Maintenance industrielle
 
 #### Pièce de rechange obsolète
 Machine arrêtée, pièce discontinuée. Scan, modélisation et impression PA12 renforcé. Production relancée rapidement.
@@ -694,19 +695,19 @@ Notre atelier est situé à Welkenraedt, aux portes de la province de Liège. No
 Références locales
 
 ### Clients de la province de Liège
-Des retours concrets de nos clients locaux.
+Des retours concrets de nos clients locaux. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Artiste · Liège
+Artiste
 
 #### Support caméra sur-mesure
 Support sur-mesure pour une installation artistique. Pièce en main rapidement, parfaitement ajustée.
 Pièce unique · Délai rapide
-Industrie · Verviers
+Industrie
 
 #### Petite série de production
 50 pièces pour une ligne de production. Livraison rapide, qualité constante, prix compétitifs.
 50 pièces · Qualité constante
-Startup · Liège
+Startup
 
 #### Prototypage itératif
 3 semaines de prototypage pour concrétiser un projet de startup. Réactivité et accompagnement technique.
@@ -967,19 +968,19 @@ Chaque application a sa résine. Nous sélectionnons la formulation adaptée à 
 Références
 
 ### Résine en action
-Des projets concrets en résine SLA/MSLA pour des clients belges.
+Des projets concrets en résine SLA/MSLA pour des clients belges. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Bijouterie · Centre de Liège
+Bijouterie
 
 #### Masters pour fonderie
 50 masters de bagues en résine castable. Tolérance ±0.03mm, surface parfaitement lisse.
 50 masters · ±0.03mm · Fonderie
-Cabinet dentaire · Province de Liège
+Cabinet dentaire
 
 #### Modèles et guides chirurgicaux
 12 modèles dentaires en résine biocompatible pour planification implantaire. Livrés en 24h.
 12 modèles · Biocompatible · 24h
-Studio de jeux · Belgique
+Studio de jeux
 
 #### Figurines collector
 200 figurines collector pour un plateau de jeu. Détails de 0.2mm reproduits sur chaque pièce.
@@ -1176,19 +1177,17 @@ Un laser CO₂ fait fondre sélectivement de la poudre de Nylon couche par couch
 Références
 
 ### SLS en action
-Des pièces SLS pour des applications industrielles et commerciales.
-
-Robotique · Belgique
+Des pièces SLS pour des applications industrielles et commerciales. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
 #### Bras robotique léger
 Bras en PA12 SLS avec canaux de câblage internes imprimés directement dans la pièce.
 Canaux internes · PA12 · Légèreté
-Sport & outdoor · Liège
+Sport & outdoor
 
 #### Composants de fixation ski
 50 pièces en PA12 SLS pour fixation de ski. Résistance au froid et cycle thermique validé.
 50 pièces · Cycle thermique validé
-Domotique · Province de Liège
+Domotique
 
 #### Boîtiers capteurs IoT
 120 boîtiers en PA12 avec clips intégrés. Teinte noire, finition professionnelle.
@@ -1263,19 +1262,19 @@ Quatre étapes claires, de la réception de votre brief à la livraison du fichi
 Références
 
 ### Modélisations réalisées
-Des projets concrets de modélisation 3D pour des clients de tous secteurs.
+Des projets concrets de modélisation 3D pour des clients de tous secteurs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Bijoutier · Liège
+Bijoutier
 
 #### Bague sur-mesure
 Conception d'une bague personnalisée depuis un croquis client. Prototype résine validé avant coulée en or 18 carats.
 Croquis → STL · 24h
-Startup IoT · Belgique
+Startup IoT
 
 #### Boîtier électronique
 Conception d'un boîtier PCB sur-mesure avec contraintes IP44 et esthétique produit. 4 révisions jusqu'au design final.
 IP44 · 4 révisions
-École technique · Liège
+École technique
 
 #### Modèles pédagogiques
 12 modèles anatomiques simplifiés pour cours de sciences. Conception et impression livrés en 10 jours.
@@ -1401,19 +1400,19 @@ Produire 100 pièces identiques n'est pas la même chose qu'en imprimer 100 fois
 Références
 
 ### Séries produites en Belgique
-Des exemples de productions en petite série pour des entreprises belges de tous secteurs.
+Des exemples de productions en petite série pour des entreprises belges de tous secteurs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-E-commerce · Belgique
+E-commerce
 
 #### Packaging cosmétiques
 200 couvercles en PETG naturel pour une marque en lancement. Conformité alimentaire validée.
 200 pièces · PETG · Conformité
-Électronique · Province de Liège
+Électronique
 
 #### Boîtiers capteurs IoT
 350 boîtiers de capteurs IP44. Clips d'assemblage intégrés, teinte noire mate. 8.50€/pièce.
 350 pièces · IP44 · 8.50€/pièce
-Médical · Belgique
+Médical
 
 #### Outils pédagogiques
 100 modèles anatomiques en PLA teint pour formation médicale. Livraison échelonnée sur 6 mois.
@@ -1540,19 +1539,19 @@ Analyse du fichier, fabrication, contrôle, livraison, tout dans la même semain
 Références
 
 ### Prototypes réalisés
-Des exemples concrets de projets de prototypage en province de Liège et au-delà.
+Des exemples concrets de projets de prototypage en province de Liège et au-delà. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Startup MedTech · Liège
+Startup MedTech
 
 #### Boîtier médical
 5 itérations de boîtier pour dispositif médical portatif. Du premier jet au design validé en 3 semaines.
 5 itérations · 3 semaines · Résine SLA
-Bureau d'études · Verviers
+Bureau d'études
 
 #### Mécanisme d'articulation
 Validation d'un mécanisme d'ouverture/fermeture pour un meuble design avant lancement production.
 4 itérations · Nylon PA12 · Budget 420€
-E-commerce · Belgique
+E-commerce
 
 #### Packaging sur-mesure
 Maquette fonctionnelle d'un packaging recyclable pour présentation investisseurs.
@@ -1678,19 +1677,19 @@ Nous reproduisons la géométrie à ±0.05 à 0.1mm près. Avant toute productio
 Références
 
 ### Pièces rétroconcues en Belgique
-Des cas réels de rétroconception pour des industries et artisans de la région.
+Des cas réels de rétroconception pour des industries et artisans de la région. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Industrie textile · Verviers
+Industrie textile
 
 #### Came de métier à tisser
 Came des années 70, cassée et introuvable. Scan, modélisation PA12-CF, impression et tests. Métier relancé en 5 jours.
 PA12 renforcé · 5 jours · Métier relancé
-Hôtel restaurant · Liège
+Hôtel restaurant
 
 #### Poignée de four historique
 20 poignées en bakélite cassées dans un établissement classé. Reproduction en résine haute résistance thermique.
 20 poignées · Résine HT · Patrimoine
-Garage automobile · Province de Liège
+Garage automobile
 
 #### Pièce carrosserie vintage
 Support de phare introuvable pour une Citroën DS restaurée. Miroir parfait en ABS résistant UV.
@@ -1815,19 +1814,19 @@ Quatre étapes, 48h de délai standard pour passer de votre pièce à un fichier
 Références
 
 ### Scans réalisés en Belgique
-Des cas concrets de numérisation 3D pour des clients industriels et institutionnels.
+Des cas concrets de numérisation 3D pour des clients industriels et institutionnels. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Maintenance industrielle · Verviers
+Maintenance industrielle
 
 #### Pièce de rechange introuvable
 Roulement de convoyeur cassé, pièce discontinuée depuis 2008. Scan complet, modélisation STEP, impression PA12. Production relancée en 72h.
 Pièce reproduite · 72h · Production relancée
-Musée régional · Liège
+Musée régional
 
 #### Archivage pièce historique
 Numérisation d'une pièce de verrerie du 17e siècle pour archivage et reproduction boutique. Précision ±0.08mm.
 Archivage 3D · Reproductions boutique
-PME métallurgie · Province de Liège
+PME métallurgie
 
 #### Gabarit d'assemblage
 Scan d'un gabarit usé pour reproduire une version neuve identique. Le client n'avait plus les plans depuis 15 ans.
@@ -3087,7 +3086,7 @@ Matériau FDM · ABS
 ## Impression 3D ABS : le plastique technique durable
 L'expert de la durabilité. Dur, résistant aux chocs et à la chaleur, il se travaille après impression : usinage, collage, lissage.
 FDM · Dépôt de fil fondu Dur · Usinable · Tenue à la chaleur
-Devis en ABS → Questions fréquentes
+Devis en ABS → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -3098,6 +3097,15 @@ Rigidité: Élevée
 Finition: Brillante
 Extérieur: Limité (UV)
 Post-traitement: Usinable, collable
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3281,7 +3289,7 @@ Matériau FDM · ASA
 ## Impression 3D ASA : la matière pour l'extérieur
 L'alternative à l'ABS conçue pour l'extérieur : il garde sa couleur et ses propriétés au soleil et aux intempéries.
 FDM · Dépôt de fil fondu Résistant UV · Extérieur · Durable
-Devis en ASA → Questions fréquentes
+Devis en ASA → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -3292,6 +3300,15 @@ Rigidité: Élevée
 Finition: Satinée
 Extérieur: Excellent
 UV: Haute résistance
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3470,7 +3487,7 @@ Matériau CNC · Aluminium
 ## Usinage CNC aluminium sur mesure
 Le métal le plus usiné : léger, rigide et facile à travailler, avec un très bel état de surface. Usiné dans la masse sur notre fraiseuse ToolDance X1.
 CNC · Usinage à commande numérique Léger · Usinable · Polyvalent
-Devis en Aluminium → Questions fréquentes
+Devis en Aluminium → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -3481,6 +3498,15 @@ Corrosion: Bonne résistance
 Usinabilité: Excellente
 Traitement: Compatible anodisation
 Densité: ≈ 2,7 g/cm³
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3641,7 +3667,7 @@ Matériau CNC · Bronze
 ## Usinage CNC bronze : bagues, paliers et coussinets
 L'alliage des pièces qui frottent : il glisse, s'use peu et supporte de fortes charges.
 CNC · Usinage à commande numérique Anti-usure · Autolubrifiant · Durable
-Devis en Bronze → Questions fréquentes
+Devis en Bronze → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -3652,6 +3678,15 @@ Usure: Haute résistance
 Charges: Élevées
 Corrosion: Bonne résistance
 Densité: ≈ 8,8 g/cm³
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3798,7 +3833,7 @@ Matériau CNC · Cuivre
 ## Usinage CNC cuivre
 Le meilleur conducteur électrique et thermique usinable, pour les pièces électriques et les échangeurs de chaleur.
 CNC · Usinage à commande numérique Conducteur · Usinable · Esthétique
-Devis en Cuivre → Questions fréquentes
+Devis en Cuivre → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -3808,6 +3843,15 @@ Conductivité électrique: Très élevée
 Conductivité thermique: Très élevée
 Aspect: Cuivré
 Densité: ≈ 8,9 g/cm³
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -3954,7 +3998,7 @@ Matériau CNC · Ertalon® (PA6)
 ## Usinage CNC Ertalon® (PA6)
 Un nylon technique usiné dans la masse : tenace et résistant à l'usure, il remplace le métal dans les pièces en mouvement.
 CNC · Usinage à commande numérique Tenace · Anti-usure · Amortissant
-Devis en Ertalon® (PA6) → Questions fréquentes
+Devis en Ertalon® (PA6) → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -3965,6 +4009,15 @@ Vibrations: Amortit bruits et vibrations
 Poids: Léger
 Contact: Doux pour les pièces en contact
 Famille: Polyamide 6
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4110,7 +4163,7 @@ Matériau CNC · Laiton
 ## Usinage CNC laiton sur mesure
 Un alliage cuivre-zinc qui s'usine avec une grande netteté, à l'aspect doré, bon conducteur.
 CNC · Usinage à commande numérique Usinable · Esthétique · Conducteur
-Devis en Laiton → Questions fréquentes
+Devis en Laiton → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -4121,6 +4174,15 @@ Aspect: Doré
 Corrosion: Bonne résistance
 Conductivité: Électrique et thermique
 Densité: ≈ 8,5 g/cm³
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4275,7 +4337,7 @@ Matériau CNC · POM (Delrin®)
 ## Usinage CNC POM (Delrin®) : plastique de précision
 Le plastique de la mécanique de précision : faible frottement et grande stabilité dimensionnelle.
 CNC · Usinage à commande numérique Glissant · Stable · Précis
-Devis en POM (Delrin®) → Questions fréquentes
+Devis en POM (Delrin®) → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -4286,6 +4348,15 @@ Stabilité: Très grande
 Humidité: Absorbe peu
 Fatigue: Rigide et résistant
 Densité: ≈ 1,4 g/cm³
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4432,7 +4503,7 @@ Matériau CNC · Titane
 ## Usinage CNC titane : pièces haut de gamme
 Un rapport résistance / poids exceptionnel et une résistance remarquable à la corrosion.
 CNC · Usinage à commande numérique Ultra-résistant · Léger · Biocompatible
-Devis en Titane → Questions fréquentes
+Devis en Titane → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -4443,6 +4514,15 @@ Résistance: Très haute
 Corrosion: Remarquable
 Biocompatible: Selon la nuance*
 Densité: ≈ 4,5 g/cm³
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4590,7 +4670,7 @@ Matériau SLM · Inox 316L
 ## Impression 3D métal en inox 316L
 Un acier inoxydable austénitique, résistant à la corrosion, imprimé en fusion laser (SLM) à partir de poudre. Des pièces en vrai métal, aux formes impossibles à usiner, sur notre SnowPod.
 SLM · Impression 3D métal
-Devis en Inox 316L → Questions fréquentes
+Devis en Inox 316L → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -4601,6 +4681,15 @@ Procédé: SLM (fusion laser sur poudre)
 Corrosion: Très bonne résistance
 Densité: ≈ 8 g/cm³
 Finition: Brut, microbillé ou poli miroir
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4738,7 +4827,7 @@ Matériau SLS · Rilsan PA11
 ## Impression 3D en Rilsan PA11 (polyamide 11 biosourcé)
 Un polyamide issu de l'huile de ricin, plus souple et plus résistant aux chocs que le PA12 : il se déforme avant de casser.
 SLS · Frittage laser sélectif Polyvalent · Résistant · Flexible
-Devis en Rilsan PA11 → Questions fréquentes
+Devis en Rilsan PA11 → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -4749,6 +4838,15 @@ Rigidité: Souple à moyenne
 Finition: Mate
 Origine: Biosourcée
 Chocs: Excellente résistance
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -4928,7 +5026,7 @@ Matériau FDM · PA12-CF
 ## Impression 3D en Nylon PA12 fibre de carbone (PA12-CF15)
 Le PA12 chargé à 15 % de fibre de carbone : léger, très rigide, peu sensible à l'humidité. Le matériau des pièces d'ingénierie.
 FDM · Dépôt de fil fondu Rigide · Léger · Technique
-Devis en PA12-CF → Questions fréquentes
+Devis en PA12-CF → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -4939,6 +5037,15 @@ Rigidité: Très élevée
 Finition: Noire mate
 Poids: Léger
 Humidité: Faible absorption
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5117,7 +5224,7 @@ Matériau FDM · PA12-GF
 ## Impression 3D en Nylon PA12 fibre de verre (PA12-GF)
 Le PA12 renforcé de fibre de verre : la ténacité du nylon, avec la rigidité et la stabilité en plus.
 FDM · Dépôt de fil fondu Stable · Robuste · Industriel
-Devis en PA12-GF → Questions fréquentes
+Devis en PA12-GF → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -5128,6 +5235,15 @@ Rigidité: Élevée
 Finition: Mate
 Résistance chimique: Élevée
 Fatigue: Bonne résistance
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5306,7 +5422,7 @@ Matériau FDM · PEEK
 ## Impression 3D PEEK : le thermoplastique haute performance
 La référence absolue des thermoplastiques techniques : tenue en service continu autour de 250 °C, résistance chimique quasi universelle.
 FDM · Dépôt de fil fondu Haute performance · Chimie · Usure
-Devis en PEEK → Questions fréquentes
+Devis en PEEK → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -5317,6 +5433,15 @@ Résistance chimique: Quasi universelle
 Usure & fatigue: Excellente
 Versions: CF ou GF possibles
 Machine: INTAMSYS Funmat HT
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5490,7 +5615,7 @@ Matériau FDM · PEKK
 ## Impression 3D PEKK : haute performance pour l'aéronautique
 Le cousin du PEEK, pensé pour l'exigence aéronautique : performances proches, meilleure cohésion entre couches, naturellement ininflammable.
 FDM · Dépôt de fil fondu Haute performance · Ininflammable · Aéronautique
-Devis en PEKK → Questions fréquentes
+Devis en PEKK → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -5501,6 +5626,15 @@ Résistance chimique: Très élevée
 Feu: Ininflammable, peu de fumées
 Versions: CF ou GF possibles
 Machine: INTAMSYS Funmat HT
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5659,7 +5793,7 @@ Matériau FDM · PETG
 ## Impression 3D PETG : solide, durable et résistant
 Le compromis idéal entre solidité, résistance chimique et facilité d'impression. Il ne se rétracte presque pas et donne des pièces nettes et durables.
 FDM · Dépôt de fil fondu Solide · Durable · Résistant chimique
-Devis en PETG → Questions fréquentes
+Devis en PETG → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -5670,6 +5804,15 @@ Rigidité: Moyenne
 Finition: Brillante
 Résistance chimique: Élevée
 Translucide: Possible
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -5853,7 +5996,7 @@ Matériau FDM · PLA
 ## Impression 3D PLA : prototypes, maquettes et objets
 Le filament le plus utilisé au monde : précis, économique et disponible dans un très large choix de couleurs. Le bon point de départ pour presque tout projet.
 FDM · Dépôt de fil fondu Précis · Économique · Multicolore
-Devis en PLA → Questions fréquentes
+Devis en PLA → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -5864,6 +6007,15 @@ Rigidité: Élevée
 Finition: Brillante
 Extérieur: Déconseillé
 Couleurs: Très large palette
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6059,7 +6211,7 @@ Matériau FDM · PP
 ## Impression 3D en polypropylène (PP)
 Le polypropylène : léger, souple, sans odeur et presque insensible aux produits chimiques. Le plastique des contenants et des charnières.
 FDM · Dépôt de fil fondu Léger · Souple · Résistant chimique
-Devis en PP → Questions fréquentes
+Devis en PP → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -6070,6 +6222,15 @@ Rigidité: Souple
 Poids: Très léger
 Résistance chimique: Excellente
 Recyclable: Oui
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6243,7 +6404,7 @@ Matériau FDM · PPS-CF
 ## Impression 3D en PPS-CF (polysulfure de phénylène carbone)
 Un polymère technique chargé de fibre de carbone, réputé pour sa résistance aux produits chimiques les plus agressifs et sa stabilité à haute température.
 FDM · Dépôt de fil fondu Haute température · Résistant chimique · Rigide
-Devis en PPS-CF → Questions fréquentes
+Devis en PPS-CF → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -6254,6 +6415,15 @@ Rigidité: Très élevée
 Finition: Noire mate
 Résistance chimique: Excellente
 Feu: Naturellement ignifugé
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6423,7 +6593,7 @@ Matériau SLS · Nylon PA12 gris
 ## Impression 3D SLS en Nylon PA12 gris
 Le nylon de référence du frittage laser : solide, précis et reproductible, du prototype unique jusqu'à la série. Imprimé sans supports dans notre atelier de Welkenraedt (Liège).
 SLS · Frittage laser sélectif Polyvalent · Résistant · Économique
-Devis en Nylon PA12 gris → Questions fréquentes
+Devis en Nylon PA12 gris → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -6434,6 +6604,15 @@ Rigidité: Moyenne
 Finition: Grise, grain fin
 Résistance chimique: Élevée
 Volume max.: 350 × 350 × 430 mm
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6635,7 +6814,7 @@ Matériau SLS · Nylon PA12 série
 ## Production en série de pièces SLS en Nylon PA12
 Le même PA12 que pour le prototype, avec un process pensé pour la répétabilité : de quelques dizaines à quelques centaines de pièces identiques, sans moule ni outillage.
 SLS · Frittage laser sélectif Reproductible · Industriel · Série
-Devis en Nylon PA12 série → Questions fréquentes
+Devis en Nylon PA12 série → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -6646,6 +6825,15 @@ Rigidité: Moyenne
 Finition: Grise, grain fin
 Répétabilité: Élevée
 Outillage: Aucun
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -6830,7 +7018,7 @@ Matériau SLS · PA12 chargé verre
 ## Impression 3D SLS en PA12 chargé verre (PA12-GF)
 Le PA12 renforcé de verre : plus rigide, plus stable, plus à l'aise à la chaleur. Pour les pièces qui ne doivent pas bouger.
 SLS · Frittage laser sélectif Rigide · Stable · Thermique
-Devis en PA12 chargé verre → Questions fréquentes
+Devis en PA12 chargé verre → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -6841,6 +7029,15 @@ Rigidité: Élevée
 Finition: Grise mate
 Résistance chimique: Élevée
 Stabilité: Très bonne
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7016,7 +7213,7 @@ Matériau SLS · PA12 alimentaire
 ## Impression 3D SLS en PA12 grade alimentaire
 Une poudre PA12 dont le grade est prévu pour le contact avec les denrées alimentaires, avec les qualités mécaniques du PA12 standard.
 SLS · Frittage laser sélectif Alimentaire · Certifié · Détectable
-Devis en PA12 alimentaire → Questions fréquentes
+Devis en PA12 alimentaire → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -7027,6 +7224,15 @@ Rigidité: Moyenne
 Finition: Mate
 Contact alimentaire: Grade prévu*
 Procédé: SLS sans supports
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7195,7 +7401,7 @@ Matériau SLS · PA2210 FR
 ## Impression 3D SLS en PA2210 FR ignifugé
 Un polyamide à retardateur de flamme sans halogène, développé pour les pièces qui doivent répondre à des exigences de comportement au feu.
 SLS · Frittage laser sélectif Ignifuge · Certifié · Aéronautique
-Devis en PA2210 FR → Questions fréquentes
+Devis en PA2210 FR → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -7206,6 +7412,15 @@ Rigidité: Moyenne
 Finition: Blanche mate
 Feu: Ignifugé*
 Halogènes: Sans
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7375,7 +7590,7 @@ Matériau SLS · PA11
 ## Impression 3D SLS en Ultrasint® PA11
 Un nylon biosourcé, plus souple que le PA12, pour les pièces flexibles, résistantes aux chocs et durables.
 SLS · Frittage laser sélectif Biobased · Souple · Biocompatible
-Devis en PA11 → Questions fréquentes
+Devis en PA11 → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -7386,6 +7601,15 @@ Rigidité: Souple à moyenne
 Finition: Mate
 Origine: Biosourcée
 Procédé: SLS sans supports
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7561,7 +7785,7 @@ Matériau SLS · PA11 CF
 ## Impression 3D SLS en PA11 renforcé carbone (PA11 CF)
 Le PA11 chargé de fibres de carbone : léger, très rigide, à la finition noire technique. Une vraie alternative à l'aluminium pour certaines pièces.
 SLS · Frittage laser sélectif Rigide · Léger · Structurel
-Devis en PA11 CF → Questions fréquentes
+Devis en PA11 CF → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -7572,6 +7796,15 @@ Rigidité: Très élevée
 Finition: Noire mate
 Poids: Léger
 Procédé: SLS sans supports
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7747,7 +7980,7 @@ Matériau SLS · PA11 ESD
 ## Impression 3D SLS en PA11 ESD antistatique
 Un PA11 dissipateur d'électricité statique, pour manipuler et protéger les composants électroniques sensibles.
 SLS · Frittage laser sélectif Antistatique · Protecteur · Électronique
-Devis en PA11 ESD → Questions fréquentes
+Devis en PA11 ESD → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -7758,6 +7991,15 @@ Rigidité: Moyenne
 Finition: Noire
 Propriété: ESD
 Procédé: SLS sans supports
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -7931,7 +8173,7 @@ Matériau SLS · TPU 88A
 ## Impression 3D SLS en TPU 88A (élastomère souple)
 Un élastomère thermoplastique souple, dureté Shore 88A. Il plie, s'écrase et reprend sa forme, et le SLS permet des structures en treillis impossibles autrement.
 SLS · Frittage laser sélectif Flexible · Élastique · Absorbant
-Devis en TPU 88A → Questions fréquentes
+Devis en TPU 88A → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -7942,6 +8184,15 @@ Dureté: Shore 88A
 Finition: Mate
 Élasticité: Élevée
 Procédé: SLS sans supports
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -8184,7 +8435,7 @@ Matériau FDM · TPU
 ## Impression 3D TPU : pièces souples et flexibles
 Un élastomère thermoplastique souple : la pièce plie, s'écrase et reprend sa forme. Idéal pour amortir, protéger ou assurer l'étanchéité.
 FDM · Dépôt de fil fondu Souple · Élastique · Anti-abrasion
-Devis en TPU → Questions fréquentes
+Devis en TPU → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -8195,6 +8446,15 @@ Souplesse: Flexible
 Finition: Satinée
 Abrasion: Élevée
 Huiles: Bonne tenue
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -8367,7 +8627,7 @@ Matériau FDM · ULTEM (PEI)
 ## Impression 3D ULTEM™ (PEI) : intérieurs d'avions et de trains
 Le polymère des intérieurs d'avions et de trains : tenue au-delà de 190 °C, incombustible, faible émission de fumées.
 FDM · Dépôt de fil fondu Incombustible · Ferroviaire · Aéronautique
-Devis en ULTEM (PEI) → Questions fréquentes
+Devis en ULTEM (PEI) → Quiz : la bonne matière ? →
 
 Fiche express
 
@@ -8378,6 +8638,15 @@ Feu: Incombustible
 Normes matière: UL94 V0, FAR 25.853, EN 45545*
 Stabilité: Grande
 Machine: INTAMSYS Funmat HT
+
+Quiz matière · 2 minutes
+
+### Pas sûr que ce soit la bonne matière ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Le matériau
 
@@ -8672,7 +8941,7 @@ L'ABS (Acrylonitrile Butadiène Styrène) est l'un des plastiques techniques les
 L'ASA (Acrylonitrile Styrène Acrylate) est apparu plus tardivement comme une réponse directe aux limitations de l'ABS face aux UV et aux intempéries. Développé initialement pour les applications automobiles extérieures (rétroviseurs, garnitures de pare-chocs, coques de signalisation), l'ASA offre des propriétés mécaniques et thermiques quasi-identiques à l'ABS mais avec une résistance aux UV incomparablement supérieure. Il ne jaunit pas, ne se fragilise pas et conserve ses propriétés mécaniques après des années d'exposition solaire.
 Dans notre atelier de Welkenraedt, nous imprimons ABS et ASA dans des enceintes fermées avec régulation thermique de la chambre. C'est indispensable pour ces matériaux qui sont très sensibles aux variations de température pendant l'impression : un courant d'air suffit à provoquer une délamination ou un warping (décollement du plateau). Sur des machines open-source non adaptées, ces matériaux sont difficiles à maîtriser, en atelier professionnel, nous obtenons des résultats reproductibles et constants.
 Pour les entreprises belges qui ont des pièces exposées à l'extérieur, panneaux de signalisation, équipements agricoles, boîtiers de systèmes de sécurité, supports pour l'éclairage public, l'ASA est systématiquement notre recommandation. Le surcoût marginal par rapport à l'ABS est largement compensé par la durabilité prolongée et l'absence de maintenance liée au jaunissement ou à la fragilisation.
-Un usage moins connu mais très efficace de l'ASA : les pièces automobiles de compétition. Plusieurs équipes de motorsport de la région utilisent notre service pour produire en ASA des protections, des capots aérodynamiques et des pièces d'habillage exposées aux UV et aux variations de température importantes entre l'intérieur du véhicule et l'extérieur.
+Un usage moins connu mais très efficace de l'ASA : les pièces automobiles de compétition. L'ASA convient très bien pour des protections, des capots aérodynamiques et des pièces d'habillage exposées aux UV et aux fortes variations de température entre l'intérieur du véhicule et l'extérieur.
 
 ### Nos techniciens vous conseillent
 Envoyez-nous votre fichier et décrivez votre application. Nous vous recommanderons gratuitement le bon matériau en même temps que votre devis.
@@ -8700,6 +8969,15 @@ Ouvrir la fiche → Fiche
 #### PEEK vs PEKK vs Ultem
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
+
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Prochaine étape
 
@@ -8859,6 +9137,15 @@ Ouvrir la fiche → Fiche
 #### PEEK vs PEKK vs Ultem
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
+
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Prochaine étape
 
@@ -9024,6 +9311,15 @@ Ouvrir la fiche → Fiche
 #### PEEK vs PEKK vs Ultem
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
+
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Prochaine étape
 
@@ -9199,6 +9495,15 @@ Ouvrir la fiche → Fiche
 #### PEEK vs PEKK vs Ultem
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
+
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Prochaine étape
 
@@ -9388,6 +9693,15 @@ Ouvrir la fiche → Fiche
 PPA-CF ou PPS-CF pour vos pièces industrielles ? Découvrez notre comparatif technique complet : résistance thermique, chimique et mécanique à…
 Ouvrir la fiche →
 
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
+
 Prochaine étape
 
 ### Une pièce à fabriquer ?
@@ -9561,6 +9875,15 @@ Ouvrir la fiche → Fiche
 #### PEEK vs PEKK vs Ultem
 PEEK, PEKK ou Ultem pour vos pièces haute performance ?
 Ouvrir la fiche →
+
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Prochaine étape
 
@@ -9768,6 +10091,15 @@ Besoin d'un conseil?
 
 ### Notre technicien vous guide gratuitement
 Décrivez votre application et vos contraintes, matériau, température, résistance, budget. Nous recommandons la meilleure combinaison technologie + matériau avec votre devis.
+
+Quiz matière · 2 minutes
+
+### Encore un doute entre deux matières ?
+Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous.
+Gratuit Sans engagement Résultat immédiat
+
+Question 1 : quel est l'usage de la pièce ?
+Prototype visuel → Prototype fonctionnel → Pièces en série → Pièce de remplacement → Lancer le quiz →
 
 Prochaine étape
 
@@ -10655,8 +10987,8 @@ Livraison express J+1 ou J+2 pour l'ensemble des grandes villes belges et zones 
 #### Réponse sous 24h
 Chaque demande reçoit une réponse et une analyse technique sous 24h ouvrables par un spécialiste humain qualifié.
 
-#### Partenaire académique
-Collaboration étroite avec les universités et hautes écoles belges (francophones et néerlandophones) pour la recherche et l'innovation.
+#### Recherche & enseignement
+Accompagnement des projets de recherche et d'enseignement, avec des tarifs adaptés et une confidentialité renforcée.
 
 #### Exigence industrielle
 PME, ETI et grands groupes belges : production de pièces industrielles en matériaux techniques certifiés avec un contrôle qualité rigoureux.
@@ -10676,19 +11008,19 @@ Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception G
 Références
 
 ### Clients servis à travers toute la Belgique
-Des réalisations concrètes menées pour des entreprises et institutions aux quatre coins du pays.
+Des réalisations concrètes menées pour des entreprises et institutions aux quatre coins du pays. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-MedTech · Bruxelles
+MedTech
 
 #### Boîtier de dispositif médical
 5 itérations de prototypes en résine SLA biocompatible réalisées en 3 semaines pour des tests cliniques et validation ergonomique.
 5 itérations · Résine biocompatible
-R&D Industrielle · Anvers
+R&D Industrielle
 
 #### Support technique PEEK
-Composant structurel haute performance en PEEK résistant à 250°C pour une application chimique exigeante dans le port d'Anvers.
+Composant structurel haute performance en PEEK résistant à 250°C pour une application chimique exigeante.
 PEEK 250°C · Haute performance
-Architecture · Gand
+Architecture
 
 #### Maquette urbaine grand format
 Impression 3D de 15 modules assemblés pour une maquette d'urbanisme de 1m sur 80cm, livrée et prête pour exposition.
@@ -10812,7 +11144,7 @@ Notre équipe communique en français et en allemand pour servir au mieux les cl
 Retrait des pièces en atelier dans la journée pour les commandes validées avant 10h, selon disponibilité machine.
 
 #### Secteur public
-Nous travaillons avec des institutions et administrations de la Communauté germanophone pour des maquettes, des pièces pédagogiques et du prototypage.
+Nous réalisons des maquettes, des pièces pédagogiques et des prototypes pour les institutions et les administrations.
 
 #### PME locales
 Les entreprises industrielles de la région d'Eupen bénéficient de délais parmi les plus courts et d'un accès direct à l'atelier pour les visites techniques.
@@ -10829,19 +11161,19 @@ Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception G
 Références
 
 ### Clients servis dans la région de Eupen
-Des projets concrets réalisés pour des clients de Eupen et ses environs.
+Des projets concrets réalisés pour des clients de Eupen et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Administration · Eupen
+Administration
 
 #### Modèles patrimoniaux
-Numérisation et reproduction de pièces patrimoniales pour une institution culturelle d'Eupen. Résine haute résolution.
-Résine SLA · Patrimoine · Eupen
-PME industrielle · Eupen
+Numérisation et reproduction de pièces patrimoniales pour une institution culturelle. Résine haute résolution.
+Résine SLA · Patrimoine
+PME industrielle
 
 #### Outillage de production
-Série de 8 gabarits d'assemblage en PA12-GF pour une PME manufacturière d'Eupen. Livraison en 4 jours ouvrables.
+Série de 8 gabarits d'assemblage en PA12-GF pour une PME manufacturière. Livraison en 4 jours ouvrables.
 PA12-GF · 8 gabarits · 4 jours
-École technique · Eupen
+École technique
 
 #### Modèles pédagogiques
 15 modèles 3D pour cours de mécanique. Conception et impression, livraison à l'établissement en 7 jours.
@@ -10981,19 +11313,18 @@ Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception G
 Références
 
 ### Clients servis dans la région de Huy
-Des projets concrets réalisés pour des clients de Huy et ses environs.
+Des projets concrets réalisés pour des clients de Huy et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Industrie chimique · Huy
+Industrie chimique
 
 #### Pièces résistantes
-Composants en PP (polypropylène) pour équipements exposés aux acides et bases en milieu industriel chimique. Résistance chimique certifiée.
-PP résistant · Chimie · Certifié
-Patrimoine · Huy
+Composants en PP (polypropylène) pour équipements exposés aux acides et bases en milieu industriel chimique. Bonne tenue chimique.
+PP résistant · Chimie
 
 #### Éléments architecturaux
 Reproduction d'éléments décoratifs manquants pour la restauration d'une bâtisse classée. Résine SLA haute résolution.
 Résine SLA · Patrimoine · Restauration
-Athénée · Huy
+Athénée
 
 #### Kits pédagogiques STEM
 Série de 30 kits de modèles mécaniques pour cours de mécanique. Conçus et imprimés sur mesure pour le programme de l'établissement.
@@ -11133,19 +11464,19 @@ Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception G
 Références
 
 ### Clients servis dans la région de Seraing
-Des projets concrets réalisés pour des clients de Seraing et ses environs.
+Des projets concrets réalisés pour des clients de Seraing et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Équipementier · Seraing
+Équipementier
 
 #### Gabarits de soudure
 Remplacement de 8 gabarits de soudure en acier par des équivalents PA12-GF imprimés. Économie de 12 000€, délai réduit de 6 semaines à 5 jours.
 PA12-GF · −12 000€ · 5 jours
-Maintenance · Région Liège
+Maintenance
 
 #### Pièce de convoyeur
 Roulement de convoyeur cassé, référence discontinuée. Scan, modélisation et impression PA12 en 72h. Production relancée.
 Rétroconception · PA12 · 72h
-Val-Saint-Lambert · Seraing
+Cristallerie artisanale
 
 #### Masters cristallerie
 Maîtres de fonderie en résine castable pour des pièces de cristal artisanales. Précision ±0.03mm.
@@ -11162,7 +11493,7 @@ FAQ
 ### Questions fréquentes sur l'impression 3D à Seraing
 
 **Travaillez-vous avec les industries de Seraing?**
-Oui. Nous avons de l'expérience avec les équipementiers industriels de la région seraingienne, notamment pour la rétroconception de pièces anciennes et la production d'outillage technique. Notre catalogue de matériaux haute performance (PA12-CF, PEEK, PPS-CF) répond aux exigences industrielles les plus sévères.
+Oui. Nous accompagnons les industriels pour la rétroconception de pièces anciennes et la production d'outillage technique. Notre catalogue de matériaux haute performance (PA12-CF, PEEK, PPS-CF) répond aux exigences industrielles les plus sévères.
 
 **Pouvez-vous intervenir rapidement pour une urgence industrielle à Seraing?**
 En cas d'urgence (machine arrêtée, pièce manquante), appelez-nous directement. Nous évaluons la faisabilité d'un traitement prioritaire selon la disponibilité de nos machines. Depuis Seraing, la livraison express peut être organisée le jour même de la production.
@@ -11286,19 +11617,17 @@ Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception G
 Références
 
 ### Clients servis dans la région de Spa
-Des projets concrets réalisés pour des clients de Spa et ses environs.
-
-Motorsport · Spa-Francorchamps
+Des projets concrets réalisés pour des clients de Spa et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
 #### Pièces aérodynamiques ASA
-Diffuseurs et déflecteurs en ASA résistant aux UV et aux variations de température pour une équipe engagée à Francorchamps.
+Diffuseurs et déflecteurs en ASA résistant aux UV et aux variations de température pour une équipe de course.
 ASA UV-résistant · Motorsport
-Hôtel de luxe · Spa
+Hôtel de luxe
 
 #### Éléments décoratifs
-Série de 40 éléments décoratifs en PLA mat pour la rénovation d'un hôtel de Spa. Design sur-mesure, finition poncée.
+Série de 40 éléments décoratifs en PLA mat pour la rénovation d'un hôtel. Design sur-mesure, finition poncée.
 PLA mat · 40 pièces · Design
-Centre thermal · Spa
+Centre thermal
 
 #### Pièces d'équipement
 Pièces de remplacement pour équipements de balnéothérapie en PETG résistant à l'eau chaude et aux produits de nettoyage.
@@ -11315,7 +11644,7 @@ FAQ
 ### Questions fréquentes sur l'impression 3D à Spa
 
 **Avez-vous de l'expérience avec le secteur motorsport?**
-Oui. Nous produisons régulièrement des pièces pour des équipes et des passionnés de motorsport: pièces en ASA (résistant aux UV et aux intempéries), PA12-CF (légèreté + rigidité), TPU (protections flexibles). La proximité de Spa-Francorchamps fait de nous un partenaire naturel pour ce secteur.
+Oui. Nous produisons des pièces pour le motorsport : pièces en ASA (résistant aux UV et aux intempéries), PA12-CF (légèreté + rigidité), TPU (protections flexibles). La proximité de Spa-Francorchamps fait de nous un partenaire naturel pour ce secteur.
 
 **Pouvez-vous reproduire des pièces pour des équipements hôteliers anciens?**
 Oui, c'est une spécialité de notre service de rétroconception. Si vous avez une pièce cassée ou introuvable pour un équipement hôtelier, nous la scannons, la modélisons et la reproduisons. Idéal pour les établissements qui ne veulent pas remplacer un équipement entier pour une pièce défaillante.
@@ -11439,19 +11768,19 @@ Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception G
 Références
 
 ### Clients servis dans la région de Verviers
-Des projets concrets réalisés pour des clients de Verviers et ses environs.
+Des projets concrets réalisés pour des clients de Verviers et ses environs. Noms et lieux restent confidentiels : la plupart de nos projets sont couverts par un accord de confidentialité (NDA).
 
-Industrie textile · Verviers
+Industrie textile
 
 #### Came de métier à tisser
 Pièce des années 70 cassée et introuvable. Scan, modélisation PA12-CF et impression. Métier relancé en 5 jours.
 Rétroconception · PA12-CF · 5 jours
-Bureau d'études · Verviers
+Bureau d'études
 
 #### Mécanisme d'articulation
 3 itérations en Nylon PA12 pour valider un mécanisme de meuble design avant outillage injection. Économie : ~8 000€.
 PA12 · 3 itérations · −8 000€
-Hôtel restauration · Verviers
+Hôtel restauration
 
 #### Poignées de four historique
 20 poignées en résine HT pour établissement classé. Reproduction fidèle de l'original en bakélite.
@@ -11474,7 +11803,7 @@ Notre atelier de Welkenraedt est à environ 12 km de Verviers centre, soit 15 à
 Oui. Nous livrons vers Verviers, Dison, Pepinster, Trooz, Theux, Spa, Limbourg et toutes les communes de l'arrondissement. Pour les petites commandes, comptez J+7. Pour les urgences, contactez-nous directement.
 
 **Avez-vous de l'expérience avec l'industrie verviétoise?**
-Oui. Nous avons déjà travaillé avec des entreprises du secteur alimentaire, des ateliers de maintenance d'équipements industriels et des artisans de la région verviétoise. Notre service de rétroconception (scan + reproduction de pièces) est particulièrement adapté aux besoins de maintenance industrielle locale.
+Oui. Notre service de rétroconception (scan et reproduction de pièces) est particulièrement adapté aux besoins de maintenance industrielle : pièces obsolètes, machines à l'arrêt, références introuvables.
 
 **Peut-on obtenir un devis en venant directement à l'atelier?**
 Oui, sur rendez-vous. Venez avec votre pièce, votre fichier CAO ou une simple description de votre besoin. Nous analysons la faisabilité sur place et établissons un devis dans la journée.
@@ -11648,8 +11977,8 @@ Nos avantages pour Liège
 #### Réponse sous 24h
 Chaque demande reçoit une réponse et une analyse technique sous 24h ouvrables. Un technicien humain, pas un chatbot.
 
-#### Partenaire académique
-Nous travaillons avec des laboratoires de l'ULiège et des hautes écoles liégeoises pour des projets de recherche et des pièces expérimentales.
+#### Recherche & enseignement
+Nous accompagnons aussi les projets de recherche et les pièces expérimentales, avec des tarifs adaptés pour les projets académiques.
 
 #### Industrie liégeoise
 Équipementiers, sous-traitants, PME industrielles : nous produisons vos pièces techniques en matériaux certifiés avec contrôle qualité.
@@ -11668,13 +11997,13 @@ Questions fréquentes
 Notre atelier de Welkenraedt est à 30 minutes du centre de Liège par l'autoroute E42/A27 via Verviers. Nous livrons directement à votre adresse liégeoise via transporteur express, ou vous pouvez venir récupérer vos pièces en atelier sur rendez-vous.
 
 **Travaillez-vous avec les entreprises industrielles de Liège?**
-Oui. Nous collaborons régulièrement avec des PME industrielles, des bureaux d'études et des ateliers de maintenance de l'agglomération liégeoise. Nos matériaux techniques (PA12-CF, ABS, ASA, PEEK) répondent aux exigences des secteurs métallurgique, agroalimentaire et électronique.
+Oui. Nous travaillons pour des PME industrielles, des bureaux d'études et des ateliers de maintenance. Nos matériaux techniques (PA12-CF, ABS, ASA, PEEK) répondent aux exigences des secteurs métallurgique, agroalimentaire et électronique.
 
 **Peut-on venir visiter l'atelier depuis Liège?**
 Oui, sur rendez-vous. Le déplacement depuis Liège prend environ 30 minutes. Nous vous accueillons pour discuter de votre projet, voir les machines en fonctionnement et repartir avec un premier devis. Contactez-nous pour fixer un créneau.
 
-**Faites-vous des partenariats avec les hautes écoles et l'ULiège?**
-Oui. Nous travaillons avec des équipes de recherche de l'ULiège et de plusieurs hautes écoles liégeoises. Pour les projets académiques, nous proposons des tarifs adaptés et une confidentialité renforcée (NDA). Contactez-nous avec votre affiliation et votre besoin.
+**Travaillez-vous aussi pour les écoles et les projets de recherche ?**
+Oui. Pour les projets académiques et de recherche, nous proposons des tarifs adaptés et une confidentialité renforcée (NDA). Contactez-nous avec votre établissement et votre besoin.
 
 **Où est situé O&D Impression 3D dans la province de Liège?**
 O&D Impression 3D possède son atelier Rue Trois Bourdons 52E à Welkenraedt (4840), au cœur de la province de Liège, à quelques kilomètres de Verviers et à 30 minutes de la ville de Liège. Nous servons toute la province, sur rendez-vous.

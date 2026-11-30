@@ -283,7 +283,7 @@ def gen_material_rich(p, s, X):
     tag = hub.get("tag") or (CNC_MATS[s][1] if s in CNC_MATS else "")
     m = {"title": X["h1"], "eyebrow": f"Matériau {tname} · {name}", "lead": X["lead"], "stats": []}
     after = f'<div class="chips" style="margin-top:1.4rem">{tag_chip(d, tk) if tk else ""}{"<span class=chip>" + E(tag) + "</span>" if tag else ""}</div>'
-    after += f'<div class="cta-row" style="margin-top:1.4rem"><a class="btn btn-p" href="{rel(d, "devis-instantane")}">Devis en {E(name)} <span class="a">→</span></a><a class="btn btn-g" href="#faq">Questions fréquentes</a></div>'
+    after += f'<div class="cta-row" style="margin-top:1.4rem"><a class="btn btn-p" href="{rel(d, "devis-instantane")}">Devis en {E(name)} <span class="a">→</span></a>{quiz_btn(d)}</div>'
     out = page_hero(p, d, m, after)
     if p["path"] not in IMG and s in CNC_MATS:
         out = out.replace('<section class="phero">', '<section class="phero has-sym">', 1)
@@ -292,6 +292,7 @@ def gen_material_rich(p, s, X):
         nonlocal n
         r = sec(f"{n:02d}", title, body, tag, right=right); n += 1; return r
     out += S(f"{E(name)} en bref", '<div class="rspecs">' + "".join(f'<div class="rspec panel"><span class="hud">{E(k)}</span><b>{E(v)}</b></div>' for k, v in X["quick"]) + "</div>", "Fiche express")
+    out += quiz_band(d)
     _v = name[:1].lower() in "aeiouyéèêiîô"
     _nm = (name[:1].lower() + name[1:]) if name[1:2].islower() and "®" not in name else name
     _le = ("l'" + _nm) if _v else "le " + name
@@ -339,10 +340,12 @@ def gen_material(p):
         adv, lim, apps = hub.get("adv") or eadv, hub.get("lim") or elim, []
     m = {"title": name, "eyebrow": None, "lead": intro, "stats": []}
     after = f'<div class="chips" style="margin-top:1.4rem">{tag_chip(d, tk) if tk else ""}{"<span class=chip>" + E(tag) + "</span>" if tag else ""}</div>'
+    after += f'<div class="cta-row" style="margin-top:1.4rem"><a class="btn btn-p" href="{rel(d, "devis-instantane")}">Devis en {E(name)} <span class="a">→</span></a>{quiz_btn(d)}</div>'
     out = page_hero(p, d, m, after)
     if s in CNC_MATS and p["path"] not in IMG:
         out = out.replace('<section class="phero">', '<section class="phero has-sym">', 1)
     if rows: out += sec("01", "Fiche technique", spec_table(rows), name)
+    out += quiz_band(d)
     out += sec("02", "Avantages &amp; limites", pros_cons(adv, lim)) if (adv or lim) else ""
     if apps: out += sec("03", "Applications", '<div class="chips">' + "".join(f'<span class="chip">{E(x)}</span>' for x in apps) + "</div>")
     if tk:
@@ -459,7 +462,7 @@ def gen_parc():
                 + '</div></section>')
         out += band
     out += '<div id="autres"></div>' + sec("05", "Et aussi : scan 3D &amp; gravure laser", mini_cards(d, OTHER_MACH, "Équipement"), "Équipements complémentaires")
-    out += cta(d)
+    out += quiz_band(d, "Vous ne savez pas quelle matière choisir ?") + cta(d)
     write("machines-materiaux", head("machines-materiaux", d, p["title"], p["desc"]) + chrome("machines-materiaux", d) + out + footer(d))
 
 # ---------------------------------------------------------------- finitions éditoriales

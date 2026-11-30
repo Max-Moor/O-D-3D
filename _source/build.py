@@ -157,6 +157,17 @@ def cta(depth, title="Une pièce à fabriquer ?", text="Envoyez votre fichier 3D
     return f'''<section style="padding-top:20px"><div class="wrap"><div class="panel hot cta rv"><div><div class="hud eyebrow">Prochaine étape</div><h2>{title}</h2><p class="lead" style="margin:0">{text}</p></div>
 <div class="cta-row" style="flex-direction:column"><a class="btn btn-p" href="{rel(depth,"devis-instantane")}">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="{rel(depth,"contact")}">Demande personnalisée <span class="a">→</span></a></div></div></div></section>'''
 
+QUIZ_OPTS = [("visual", "Prototype visuel"), ("functional-test", "Prototype fonctionnel"), ("final-series", "Pièces en série"), ("replacement", "Pièce de remplacement")]
+def quiz_band(depth, title="Pas sûr que ce soit la bonne matière ?", text="Répondez à quelques questions sur votre pièce : usage, contraintes, quantité. Le quiz vous recommande la technologie et la matière les plus adaptées, puis un technicien valide avec vous."):
+    q = rel(depth, "quiz-technologie-impression-3d")
+    opts = "".join(f'<a class="qb-opt" href="{q}?usage={k}"><span>{E(v)}</span><i>→</i></a>' for k, v in QUIZ_OPTS)
+    return (f'<section class="tight qb-sec"><div class="wrap"><div class="panel qband rv"><div class="qb-txt"><div class="hud eyebrow">Quiz matière · 2 minutes</div><h2>{title}</h2><p>{text}</p>'
+            f'<div class="chips"><span class="chip">Gratuit</span><span class="chip">Sans engagement</span><span class="chip">Résultat immédiat</span></div></div>'
+            f'<div class="qb-q"><div class="qb-k">Question 1 : quel est l\'usage de la pièce ?</div>{opts}<a class="btn btn-p qb-go" href="{q}">Lancer le quiz <span class="a">→</span></a></div></div></div></section>')
+
+def quiz_btn(depth):
+    return f'<a class="btn btn-g" href="{rel(depth, "quiz-technologie-impression-3d")}">Quiz : la bonne matière ? <span class="a">→</span></a>'
+
 # ---------------------------------------------------------------- rendu générique
 DROP = re.compile(r"^(Autres articles|Plus de détails|Lire plus|En savoir plus|O&D Impression 3D ·.*|O&D 3D|Contactez-nous|Demander un devis|Lancer mon projet|Voir .*)$", re.I)
 CTA_SEC = re.compile(r"(parlons-en|un projet \?|passez à l'action|demandez votre devis|prêt à|contactez-nous)", re.I)
@@ -493,7 +504,7 @@ def gen_generic(p):
         others = [x for x in pool if x["path"] != p["path"]][:6]
         if others:
             sib = f'<section style="padding-top:30px"><div class="wrap"><div class="sec-no">À voir aussi</div>{hub_grid(d, others, "Fiche")}</div></section>'
-    body = page_hero(p, d, m) + hub + render_sections(m) + (events_section(d) if p["path"] == "a-propos" else "") + sib + cta(d)
+    body = page_hero(p, d, m) + hub + render_sections(m) + (events_section(d) if p["path"] == "a-propos" else "") + sib + (quiz_band(d, "Encore un doute entre deux matières ?") if p["path"].startswith("comparateur-materiaux/") or p["path"] in ("technologies-materiaux-impression-3d", "filaments", "comparatif-matériaux-3d") else "") + cta(d)
     write(p["path"], head(p["path"], d, p["title"], p["desc"], faq_ld(p)) + chrome(p["path"], d) + body + footer(d))
 
 def gen_post(p):
@@ -719,7 +730,25 @@ gen_app("quiz-technologie-impression-3d", BY["quiz-technologie-impression-3d"]["
 gen_app("devis-instantane", "Devis instantané impression 3D | O&D Impression 3D", "Déposez votre fichier STL, choisissez la matière et la quantité : estimation immédiate du prix de votre impression 3D.",
         "Devis instantané", "Déposez votre fichier STL, choisissez la matière et la quantité : estimation immédiate. Au-delà de 100 pièces, demande personnalisée.", "devis.html", 760)
 (OUT / "merci").mkdir(exist_ok=True)
-(OUT / "merci/index.html").write_text(gen_simple("merci", "Demande envoyée", 'Merci, on s\'en occupe.', "Votre demande est bien arrivée : réponse technique sous 24 h."), encoding="utf-8")
+def gen_merci():
+    d = 1
+    ok = '<div class="ty-ok" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7.5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'
+    steps = "".join(f'<div class="panel rv"><h3>{a}</h3><p>{t}</p></div>' for a, t in [
+        ("Analyse de votre demande", "Un technicien étudie votre fichier ou votre description : géométrie, usage, contraintes."),
+        ("Réponse sous 24 h", "Vous recevez une recommandation de technologie et de matière, avec un devis détaillé."),
+        ("Fabrication", "Après votre accord, nous lançons la production dans notre atelier de Welkenraedt.")])
+    more = "".join(f'<a class="panel spot lcard rv" href="{rel(d, u)}"><span class="k">{k}</span><h3>{t}</h3><p>{s}</p><span class="go">{g} →</span></a>' for u, k, t, s, g in [
+        ("réalisations", "Projets", "Nos réalisations", "Des pièces réelles sorties de l'atelier, du prototype à la série.", "Voir les projets"),
+        ("technologies-materiaux-impression-3d", "Guide", "Guide des matériaux", "Comparez les matières pendant que nous préparons votre devis.", "Lire le guide"),
+        ("machines-materiaux", "Atelier", "Le parc machines", "SLS, FDM, résine, métal et CNC : les machines qui fabriqueront votre pièce.", "Découvrir")])
+    body = (f'<section class="phero ty"><div class="wrap">{ok}<div class="hud eyebrow">Demande envoyée</div><h1>Merci, votre demande est bien arrivée.</h1>'
+            f'<p class="lead">Nous revenons vers vous sous 24 h avec une réponse technique et un devis. Un e-mail de notre part peut arriver dans vos courriers indésirables : pensez à y jeter un œil.</p>'
+            f'<div class="ty-steps">{steps}</div>'
+            f'<div class="ty-contact"><span>Projet urgent ? Appelez-nous directement :</span><a href="tel:+32471686653">0471 68 66 53</a><a href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></div>'
+            f'<div class="ty-more">{more}</div>'
+            f'<div class="cta-row" style="margin-top:2rem"><a class="btn btn-p" href="{rel(d, "")}">Retour à l\'accueil <span class="a">→</span></a><a class="btn btn-g" href="{rel(d, "devis-instantane")}">Nouvelle demande</a></div></div></section>')
+    return head("merci", d, "Demande envoyée | O&D Impression 3D", "Votre demande est bien arrivée : réponse technique sous 24 h.") + chrome("merci", d) + body + footer(d)
+(OUT / "merci/index.html").write_text(gen_merci(), encoding="utf-8")
 (OUT / "404.html").write_text(gen_simple("", "Page introuvable", "Cette page n'existe pas.", "Elle a été déplacée ou supprimée. Retournez à l'accueil ou passez par le menu.").replace("<head>", f'<head>\n<base href="{BASE}">').replace('href="./static', 'href="' + BASE + 'static').replace('src="./static', 'src="' + BASE + 'static').replace('href="./"', 'href="' + BASE + '"'), encoding="utf-8")
 # sitemap / robots
 urls = [""] + [p["path"] for p in P if p["path"] and p["path"] != LIEGE_OLD] + ["devis-instantane"]
