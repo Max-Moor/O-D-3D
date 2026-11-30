@@ -221,7 +221,9 @@ def main():
             def scr(m):
                 tag, body = m.group(1), m.group(2)
                 if "ld+json" in tag: body = tr_ld(body, LDD, l, fix_url)
-                elif "src=" not in tag: body = tr_js(body, jm, l, priv)
+                elif "src=" not in tag:
+                    body = tr_js(body, jm, l, priv)
+                    body = re.sub(r'href="(?:\.\./)+(?:contact|' + re.escape(out_dir(l, "contact").split("/")[-1]) + r')/?"', f'href="/{out_dir(l, "contact")}"', body)
                 return tag + body + "</script>"
             out = re.sub(r"(<script\b[^>]*>)([\s\S]*?)</script>", scr, out)
             out = out.replace('static/apps/devis.html"', f'static/apps/devis.{l}.html"')
