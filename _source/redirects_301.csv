@@ -182,7 +182,6 @@ from,to
 /filaments/pekk,/machines-materiaux/pekk
 /matieres/sls-pa12-grade-alimentaire,/machines-materiaux/sls-pa12-grade-alimentaire
 /machines/anycubic-photon-m7-max,/machines-materiaux/anycubic-photon-m7-max
-/a-propos/ou,/a-propos/impression-3d-ville-liege
 /donate,/
 /donation-thank-you-page,/
 /en/a-propos,/en/about
@@ -313,4 +312,3 @@ from,to
 /en/impression-3d-huy,/en/about/3d-printing-huy
 /en/impression-3d-ville-liege,/en/about/3d-printing-liege-city
 /en/technologies-materiaux-impression-3d-1,/en/3d-printing-materials-technologies
-/en/about/location,/en/about/3d-printing-liege-city

@@ -733,3 +733,4 @@ for u in urls:
 print("pages:", len(list(OUT.rglob("index.html"))))
 import subprocess; subprocess.run([sys.executable, str(ROOT / "i18n.py")], check=True)
 subprocess.run([sys.executable, str(ROOT / "geo.py")] + (["--prod"] if PROD else []), check=True)
+if PROD: subprocess.run([sys.executable, str(ROOT / "cfprod.py")], check=True)

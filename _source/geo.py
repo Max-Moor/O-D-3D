@@ -192,16 +192,30 @@ for a, b in RJ["en"]:
 stub = '''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Redirection</title><meta name="robots" content="noindex">
 <link rel="canonical" href="{abs}"><meta http-equiv="refresh" content="0; url={rel}"></head>
 <body><p><a href="{rel}">Cette page a été déplacée.</a></p></body></html>'''
-csv = ["from,to"]; made = 0; bad = []
+csv = ["from,to"]; made = 0; bad = []; relays = set(); cf = {}; shadow = []
 for a, b in pairs:
     if not is_page(b) or b.startswith(("http",)):
         bad.append((a, b)); continue
-    csv.append(f"/{a},/{b}")
+    if a == b: continue
     d = OUT / a
+    if (d / "index.html").exists() and a not in relays:
+        shadow.append(a); continue          # une vraie page existe déjà à cette adresse : pas de redirection
+    csv.append(f"/{a},/{b}")
+    dst = "/" + (b + "/" if b else "")
+    for src in ("/" + a, "/" + a + "/"):
+        for v in dict.fromkeys((src, urllib.parse.quote(src))):
+            cf.setdefault(v, dst)
     if (d / "index.html").exists(): continue
+    relays.add(a)
     d.mkdir(parents=True, exist_ok=True)
     r = posixpath.relpath("/" + b, "/" + a) if b else posixpath.relpath("/", "/" + a)
     r = urllib.parse.quote(r) + "/"
     (d / "index.html").write_text(stub.format(abs=url_of(b), rel=r), encoding="utf-8"); made += 1
 (ROOT / "redirects_301.csv").write_text("\n".join(dict.fromkeys(csv)) + "\n", encoding="utf-8")
-print(f"redirections: {len(csv)-1} règles · {made} pages relais créées" + (f" · cibles absentes: {bad[:5]}" if bad else ""))
+if PROD:
+    # Cloudflare Pages : vraies redirections 301 (prioritaires sur les fichiers) + en-têtes de cache
+    lines = [f"{s} {d} 301" for s, d in cf.items()]
+    (OUT / "_redirects").write_text("# Redirections 301 : anciennes URL du site Wix -> nouvelles pages\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    (OUT / "_headers").write_text("/static/*\n  Cache-Control: public, max-age=604800\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
+    print(f"_redirects Cloudflare : {len(lines)} lignes (limite 2000)")
+print(f"redirections: {len(csv)-1} règles · {made} pages relais créées · {len(shadow)} ignorées (vraie page)" + (f" · cibles absentes: {bad[:5]}" if bad else ""))
