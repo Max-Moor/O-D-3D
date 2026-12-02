@@ -561,7 +561,7 @@ def mat_ring(d):
         for k, t in TECH.items():
             if s in t["mats"]: tk = k
         if not tk: continue
-        im = pic(d, x["path"], label(x), "mc-pic")
+        im = pic(d, x["path"], "", "mc-pic")
         if im: im = f'<span class="mc-img">{im}</span>'
         else:
             sym = CNC_MATS[s][7] if s in CNC_MATS else label(x).split()[0]
@@ -622,13 +622,13 @@ def gen_home():
              + htile("SLA", "services/impression-3d-resine", "Impression 3D résine", "machines-materiaux/anycubic-photon-m7-max")
              + htile("SLM", "services/impression-3d-metal", "Impression 3D métal", "machines-materiaux/snowx-snowpod")
              + htile("CNC", "services/usinage-cnc", "Usinage CNC", "machines-materiaux/tooldance-x1-cnc"))
-    hero = f'''<section class="hero hv" data-vid><video class="hv-bg" id="atelierVid" muted loop playsinline autoplay preload="auto" poster="static/video/atelier-od3d-poster.jpg" aria-label="Vidéo de l'atelier O&amp;D Impression 3D"><source src="static/video/atelier-od3d.mp4" type="video/mp4"></video><div class="hv-shade"></div>
+    hero = f'''<section class="hero hv" data-vid><video class="hv-bg" id="atelierVid" muted loop playsinline preload="none" poster="static/video/atelier-od3d-poster.webp" aria-label="Vidéo de l'atelier O&amp;D Impression 3D"><source src="static/video/atelier-od3d.mp4" type="video/mp4"></video><div class="hv-shade"></div>
 <div class="wrap"><div class="hv-txt"><div class="hud eyebrow">Atelier de fabrication · Welkenraedt, Belgique</div>
 <h1><span class="ln">Impression 3D</span><span class="ln">&amp; usinage CNC</span></h1>
 <p class="lead">Prototypes, pièces techniques et petites séries, de la pièce unique à la production. Impression 3D <strong>SLS, FDM, SLA et métal</strong>, <strong>fraisage CNC</strong>, scan 3D et modélisation : tout est fait dans notre atelier. Devis sous 24 h.</p>
 <div class="cta-row"><a class="btn btn-p" href="devis-instantane/">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="contact/">Envoyer un fichier</a></div></div>
 <div class="htiles">{tiles}</div>
-<div class="hv-ctl"><button type="button" class="vbtn" data-act="play" aria-label="Lecture / pause"><span class="ic-pause">❚❚</span><span class="ic-play">▶</span></button><button type="button" class="vbtn" data-act="sound" aria-label="Activer / couper le son"><span class="ic-mute">Son coupé</span><span class="ic-snd">Son activé</span></button><a class="vyt" href="https://youtu.be/kWaspuGcDJc" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>
+<div class="hv-ctl"><button type="button" class="vbtn" data-act="play" aria-label="Lecture / pause"><span class="ic-pause">❚❚</span><span class="ic-play">▶</span></button><button type="button" class="vbtn" data-act="sound"><span class="ic-mute">Son coupé</span><span class="ic-snd">Son activé</span></button><a class="vyt" href="https://youtu.be/kWaspuGcDJc" target="_blank" rel="noopener">Voir sur YouTube ↗</a></div>
 </div></section>'''
     secs = f'''
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Technologies</div><h2>Nos procédés de fabrication</h2></div><p class="lead">Le procédé se choisit selon votre cahier des charges : résistance, précision, état de surface, quantité, budget.</p></div><div class="tech-lay"><div class="grid g2">{tcards}</div><div class="tech-scan">{cloud("flange", "Bride percée Ø80", "", "ink")}</div></div></div></section>
@@ -643,7 +643,7 @@ def gen_home():
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Outils</div><h2>Préparer votre projet</h2></div></div><div class="grid g4">{tools}</div></div></section>
 '''
     m = build_model(p) if p.get("native") is not None else None
-    write("", head("", d, "O&D Impression 3D | Impression 3D SLS, FDM & CNC à Liège", "Impression 3D SLS, FDM et SLA, usinage CNC et scan 3D à Welkenraedt (Liège). Prototypes, pièces techniques et petites séries. Devis sous 24 h.") + chrome("", d) + hero + secs + cta(d) + footer(d))
+    write("", head("", d, "O&D Impression 3D | Impression 3D SLS, FDM & CNC à Liège", "Impression 3D SLS, FDM et SLA, usinage CNC et scan 3D à Welkenraedt (Liège). Prototypes, pièces techniques et petites séries. Devis sous 24 h.").replace("</head>", '<link rel="preload" as="image" href="static/video/atelier-od3d-poster.webp" fetchpriority="high"></head>', 1) + chrome("", d) + hero + secs + cta(d) + footer(d))
 
 def gen_app(path, title, desc, h1, lead, src, height=1100):
     d = depth_of(path); p = {"path": path, "desc": desc}
@@ -687,7 +687,7 @@ def gen_contact():
 <div class="field"><label for="dl">Délai</label><select id="dl" name="delai"><option value="">Choisir…</option><option>Urgent</option><option>2 semaines</option><option>1 mois</option><option>Flexible</option></select></div>
 <div class="field full"><label for="m">Votre projet *</label><textarea id="m" name="message" required placeholder="Usage, contraintes (température, efforts, chimie), matière, dimensions…"></textarea></div>
 <div class="field full"><label for="f">Fichier 3D ou plan</label><input id="f" type="file" name="fichier" accept=".step,.stp,.stl,.3mf,.obj,.pdf,.jpg,.png"></div>
-<div class="field full"><button class="btn btn-p" type="submit">Envoyer ma demande <span class="a">→</span></button></div></form>
+<div class="field full"><button class="btn btn-p" type="submit">Envoyer ma demande <span class="a">→</span></button><p class="form-note">Vos données servent uniquement à traiter votre demande. Voir notre <a href="{rel(d, "politique-de-confidentialité")}">politique de confidentialité</a>.</p></div></form>
 </div></section>'''
     info = ('<section style="padding:40px 0 0"><div class="wrap"><div class="grid g4">'
             '<div class="panel rv"><span class="k hud">Atelier</span><p style="color:var(--t)">Rue Trois Bourdons 52E<br>4840 Welkenraedt, Belgique</p></div>'
@@ -765,6 +765,7 @@ if(any)document.querySelector('.ty-recap').hidden=false;})();</script>"""
     return head("merci", d, "Demande envoyée | O&D Impression 3D", "Votre demande est bien arrivée : réponse technique sous 24 h.") + chrome("merci", d) + body + footer(d)
 (OUT / "merci/index.html").write_text(gen_merci(), encoding="utf-8")
 (OUT / "404.html").write_text(gen_simple("", "Page introuvable", "Cette page n'existe pas.", "Elle a été déplacée ou supprimée. Retournez à l'accueil ou passez par le menu.").replace("<head>", f'<head>\n<base href="{BASE}">').replace('href="./static', 'href="' + BASE + 'static').replace('src="./static', 'src="' + BASE + 'static').replace('href="./"', 'href="' + BASE + '"'), encoding="utf-8")
+_p404 = OUT / "404.html"; _p404.write_text(re.sub(r"<title>.*?</title>", "<title>Page introuvable | O&amp;D Impression 3D</title>", _p404.read_text(encoding="utf-8"), count=1), encoding="utf-8")
 # sitemap / robots
 urls = [""] + [p["path"] for p in P if p["path"] and p["path"] != LIEGE_OLD] + ["devis-instantane"]
 seen = []

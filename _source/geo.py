@@ -230,6 +230,6 @@ if PROD:
     # Cloudflare Pages : vraies redirections 301 (prioritaires sur les fichiers) + en-têtes de cache
     lines = [f"{s} {d} 301" for s, d in cf.items()]
     (OUT / "_redirects").write_text("# Redirections 301 : anciennes URL du site Wix -> nouvelles pages\n" + "\n".join(lines) + "\n", encoding="utf-8")
-    (OUT / "_headers").write_text("/static/*\n  Cache-Control: public, max-age=604800\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n", encoding="utf-8")
+    (OUT / "_headers").write_text("/static/*\n  Cache-Control: public, max-age=604800\n\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: SAMEORIGIN\n  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'\n  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()\n  Strict-Transport-Security: max-age=31536000\n", encoding="utf-8")
     print(f"_redirects Cloudflare : {len(lines)} lignes (limite 2000)")
 print(f"redirections: {len(csv)-1} règles · {made} pages relais créées · {len(shadow)} ignorées (vraie page)" + (f" · cibles absentes: {bad[:5]}" if bad else ""))

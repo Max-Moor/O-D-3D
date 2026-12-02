@@ -91,3 +91,17 @@ if rf.exists():
     rf.write_text("\n".join(lines) + "\n", encoding="utf-8")
     n = sum(1 for l in lines if l and not l.startswith("#"))
     print(f"cfprod: {moved} pages en URL sans barre · _redirects {n} lignes (limite 2000)")
+
+# images : sert la version WebP (bien plus légère) quand elle existe à côté du PNG/JPG
+IMG = re.compile(r'(\b(?:src|data-full|srcset)="[^"]*?)(/static/img/[^"\s,]+?)\.(png|jpe?g)')
+def webp(m):
+    w = OUT / (m.group(2).lstrip("/") + ".webp")
+    return m.group(1) + m.group(2) + (".webp" if w.exists() else "." + m.group(3))
+nw = 0
+for f in OUT.rglob("*.html"):
+    if f.relative_to(OUT).as_posix().startswith("static/"):
+        continue
+    t = f.read_text(encoding="utf-8"); t2 = IMG.sub(webp, t)
+    if t2 != t:
+        f.write_text(t2, encoding="utf-8"); nw += 1
+print(f"cfprod: WebP servi sur {nw} pages")

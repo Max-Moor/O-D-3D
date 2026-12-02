@@ -130,7 +130,9 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
   const sync = () => f.classList.toggle('paused', v.paused);
   v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
-  new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !userPaused) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause(); }), { threshold: .2 }).observe(v);
+  // la vidéo ne démarre qu'une fois la page chargée : l'affiche (poster) s'affiche d'abord, sans ralentir le chargement
+  const go = () => new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !userPaused) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause(); }), { threshold: .2 }).observe(v);
+  if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
   const pb = f.querySelector('[data-act="play"]'), sb = f.querySelector('[data-act="sound"]');
   if (pb) pb.addEventListener('click', () => { if (v.paused) { userPaused = false; v.play(); } else { userPaused = true; v.pause(); } });
   if (sb) sb.addEventListener('click', () => { v.muted = !v.muted; f.classList.toggle('sound', !v.muted); if (!v.muted && v.paused) { userPaused = false; v.play(); } });

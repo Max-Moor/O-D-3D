@@ -80,9 +80,11 @@
         btn.disabled = true;
         btn.textContent = "Envoi…";
 
+        state.leadFail = false;
         try {
-            await fetch("/api/devis", { method: "POST", body: f, headers: { "Accept": "application/json" } });
-        } catch (e) { /* on affiche le résultat quoi qu'il arrive */ }
+            const r = await fetch("/api/devis", { method: "POST", body: f, headers: { "Accept": "application/json" } });
+            if (!r.ok) state.leadFail = true;
+        } catch (e) { state.leadFail = true; /* on affiche le résultat quoi qu'il arrive */ }
 
         state.sending = false;
         state.lead = true;
@@ -365,8 +367,9 @@
             </div>
 
             <div class="qz-card qz-thanks">
-                <div class="qz-cardTitle">Merci, c'est noté</div>
-                <div class="qz-why">Nous avons bien reçu vos coordonnées et vous rappelons rapidement pour valider la technologie et le matériau avec vous.</div>
+                ${state.leadFail ? `<div class="qz-cardTitle">Votre demande n'a pas pu être transmise</div>
+                <div class="qz-why">Voici votre recommandation. Pour en parler avec nous, appelez le <a href="tel:+32471686653">0471 68 66 53</a> ou écrivez via la page contact.</div>` : `<div class="qz-cardTitle">Merci, c'est noté</div>
+                <div class="qz-why">Nous avons bien reçu vos coordonnées et vous rappelons rapidement pour valider la technologie et le matériau avec vous.</div>`}
             </div>
 
             <div class="qz-card">

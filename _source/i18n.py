@@ -144,7 +144,7 @@ def main():
             href = rel_link(tgt, here)
             cls = ' aria-current="true"' if l == cur else ""
             items.append(f'<a href="{href}" hreflang="{l}" lang="{l}"{cls}><b>{code}</b> {name}</a>')
-        return (f'<details class="lang-sw"><summary aria-label="Langue / Language"><span>{cur.upper()}</span></summary>'
+        return (f'<details class="lang-sw"><summary aria-label="{cur.upper()} · Langue / Language"><span>{cur.upper()}</span></summary>'
                 f'<div class="lang-pop">{"".join(items)}</div></details>')
 
     def alternates(rel):
@@ -192,16 +192,20 @@ def main():
                 parts[0] = newp
                 return f'{attr}="{" ".join(parts)}"'
 
-            out = re.sub(r'\b(href|src|data-full|poster)="([^"]*)"', fix, t)
+            stash = []  # corps des scripts : traités une seule fois, par fixjs
+            def keep(m):
+                stash.append(m.group(2)); return m.group(1) + f"\x00{len(stash) - 1}\x00</script>"
+            t2 = re.sub(r"(<script\b[^>]*>)([\s\S]*?)</script>", keep, t)
+            out = re.sub(r'\b(href|src|data-full|poster)="([^"]*)"', fix, t2)
             def fixjs(m):  # chemins relatifs dans les données JSON des scripts (ex. comparateur)
-                u = m.group(1); path, _, frag = u.partition("#")
+                u = m.group(1); path, _, frag = u.partition("#"); path, q, query = path.partition("?")
                 full = posixpath.normpath((pathlib.PurePosixPath(str(base)) / urllib.parse.unquote(path)).as_posix()).lstrip("/")
                 full = "" if full == "." else full
                 if (D / full / "index.html").exists() if full else True:
                     target = out_dir(l, full) if full in done[l] else full
-                    return '"' + rel_link(target, here) + ('#' + frag if frag else '') + '"'
-                return '"' + rel_link(full, here, is_dir=False) + '"'
-            out = re.sub(r'<script\b[\s\S]*?</script>', lambda sm: re.sub(r'"((?:\.\./)+[^"\s<>]*)"', fixjs, sm.group(0)), out)
+                    return '"' + rel_link(target, here) + (q + query if q else '') + ('#' + frag if frag else '') + '"'
+                return '"' + rel_link(full, here, is_dir=False) + (q + query if q else '') + '"'
+            out = re.sub(r"\x00(\d+)\x00", lambda sm: re.sub(r'"((?:\.\./)+[^"\s<>]*)"', fixjs, stash[int(sm.group(1))]), out)
             def fixset(m):
                 outp = []
                 for x in m.group(1).split(","):

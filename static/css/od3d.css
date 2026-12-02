@@ -722,3 +722,6 @@ html{color-scheme:light}
 @media (prefers-reduced-motion:reduce){.ty-ok,.ty-ok path{animation:none;stroke-dashoffset:0}}
 .ty [hidden]{display:none!important}
 body:has(.ty) .dock{display:none}
+
+.form-note{margin:.8rem 0 0;font-size:.85rem;color:var(--m)}
+.ctab thead th.ca,.ctab thead th.cb{color:inherit;font-weight:600;font-size:.93rem;width:auto}.ctab thead th.ca{text-align:right}.chip i,.cmp-quick .chip i{color:inherit}

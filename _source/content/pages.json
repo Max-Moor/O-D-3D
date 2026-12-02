@@ -20414,7 +20414,7 @@
    },
    {
     "t": "p",
-    "v": "Ce site n'utilise aucun cookie publicitaire ni outil de mesure d'audience. Il enregistre uniquement dans votre navigateur (stockage local) votre préférence d'affichage clair ou sombre, sous le nom « od3d-theme ». Cette information reste sur votre appareil et ne nous est jamais transmise. Les liens vers des sites externes, comme YouTube, ne déposent des cookies que si vous ouvrez ces sites."
+    "v": "Ce site n'utilise aucun cookie publicitaire ni outil de mesure d'audience. Il enregistre uniquement dans votre navigateur (stockage local) votre préférence d'affichage clair ou sombre, sous le nom « od3d-theme ». Lorsque vous envoyez une demande de devis, un résumé de celle-ci est gardé le temps de la session (stockage de session « od3d-demande ») pour l'afficher sur la page de confirmation ; il s'efface à la fermeture de l'onglet. Cette information reste sur votre appareil et ne nous est jamais transmise. Les liens vers des sites externes, comme YouTube, ne déposent des cookies que si vous ouvrez ces sites."
    },
    {
     "t": "h2",
@@ -20502,7 +20502,7 @@
    },
    {
     "t": "p",
-    "v": "Le site est hébergé par Wix.com Ltd., 40 Namal Tel Aviv St., 6350671 Tel Aviv, Israël (www.wix.com)."
+    "v": "Le site est hébergé par Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, États-Unis (www.cloudflare.com)."
    },
    {
     "t": "h2",

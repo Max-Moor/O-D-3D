@@ -51,13 +51,13 @@ function run(){var ka=A.value,kb=B.value,a=M[ka],b=M[kb];if(!a||!b)return;var wa
 Object.keys(L).forEach(function(s){var va=a.scores[s]||0,vb=b.scores[s]||0;if(va>vb)wa++;else if(vb>va)wb++;
 rows+='<div class="sc"><span class="lab">'+e(L[s])+'</span><div class="duo"><div class="bar a'+(va>vb?' win':'')+'"><i style="width:'+va+'%"></i><em>'+va+'</em></div><div class="bar b'+(vb>va?' win':'')+'"><i style="width:'+vb+'%"></i><em>'+vb+'</em></div></div></div>'});
 var keys=[];[a.specs,b.specs].forEach(function(o){Object.keys(o||{}).forEach(function(k){if(keys.indexOf(k)<0)keys.push(k)})});
-var spec=keys.map(function(k){return '<tr><td>'+e((a.specs||{})[k]||'—')+'</td><th>'+e(k)+'</th><td>'+e((b.specs||{})[k]||'—')+'</td></tr>'}).join('');
+var spec=keys.map(function(k){return '<tr><td>'+e((a.specs||{})[k]||'—')+'</td><th scope="row">'+e(k)+'</th><td>'+e((b.specs||{})[k]||'—')+'</td></tr>'}).join('');
 function lst(m){return (m.usages||[]).map(function(u){return '<li>'+e(u)+'</li>'}).join('')}
 function mach(m){return (m.machines||[]).map(function(x){return D.mach[x]?'<a href="'+D.mach[x]+'">'+e(x)+'</a>':'<span>'+e(x)+'</span>'}).join('')}
 var n=Object.keys(L).length,verdict=wa===wb?'Égalité : '+wa+' critère'+(wa>1?'s':'')+' chacun':(wa>wb?e(ka):e(kb))+' l\\u2019emporte sur '+Math.max(wa,wb)+' critère'+(Math.max(wa,wb)>1?'s':'')+' sur '+n;
 O.innerHTML='<div class="cmp-heads">'+head(ka,a,'a')+head(kb,b,'b')+'</div>'+
 '<div class="cmp-block"><div class="cmp-t"><span class="hud">Scores atelier /100</span><span class="verdict">'+verdict+'</span></div><div class="legend"><span class="ca">'+e(ka)+'</span><span class="cb">'+e(kb)+'</span></div>'+rows+'</div>'+
-'<div class="cmp-block"><div class="cmp-t"><span class="hud">Caractéristiques</span></div><div class="tbl"><table class="ctab"><thead><tr><td class="ca">'+e(ka)+'</td><th></th><td class="cb">'+e(kb)+'</td></tr></thead><tbody>'+spec+'</tbody></table></div></div>'+
+'<div class="cmp-block"><div class="cmp-t"><span class="hud">Caractéristiques</span></div><div class="tbl"><table class="ctab"><thead><tr><th scope="col" class="ca">'+e(ka)+'</th><th scope="col"><span class="sr">Critère</span></th><th scope="col" class="cb">'+e(kb)+'</th></tr></thead><tbody>'+spec+'</tbody></table></div></div>'+
 '<div class="cmp-block two"><div><span class="hud ca">Usages · '+e(ka)+'</span><ul>'+lst(a)+'</ul><div class="mach">'+mach(a)+'</div></div><div><span class="hud cb">Usages · '+e(kb)+'</span><ul>'+lst(b)+'</ul><div class="mach">'+mach(b)+'</div></div></div>';
 document.querySelectorAll('.cmp-quick .chip').forEach(function(c){c.classList.toggle('on',c.dataset.a===ka&&c.dataset.b===kb)})}
 A.onchange=run;B.onchange=run;document.getElementById('swap').onclick=function(){var t=A.value;A.value=B.value;B.value=t;run()};

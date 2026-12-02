@@ -35,6 +35,10 @@ export async function onRequestPost({ request, env }) {
   const lang = (new URL(ref || request.url).pathname.match(/^\/(en|nl|de)\//) || [])[1];
   const thanks = new URL(lang ? `/${lang}/merci` : "/merci", request.url);
 
+  // Refuse les envois depuis un autre site (formulaire copié ailleurs, robots)
+  const origin = request.headers.get("origin");
+  if (origin && new URL(origin).host !== new URL(request.url).host) return fail(403, "Demande refusée", "Envoyez votre demande depuis od3d.be.");
+
   // Pot de miel anti-robots : on fait semblant d'avoir reçu
   if ((f.get("bot") || "").trim()) return ok();
 
