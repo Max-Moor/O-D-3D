@@ -134,11 +134,14 @@ def chrome(p, depth):
 def footer(depth):
     pre = "../" * depth
     def ul(items): return "".join(f'<li><a href="{rel(depth, x["path"])}">{E(label(x))}</a></li>' for x in items)
+    def fcol(t, items): return f'<details class="fcol" open><summary><h2 class="h4">{t}</h2></summary><ul>{ul(items)}</ul></details>'
     return f'''</main>
 <footer class="foot"><div class="wrap">
-<div class="big"><div><img src="{pre}static/img/logo-od-large.png" alt="O&amp;D Impression 3D" width="180" height="97" loading="lazy"><p style="margin-top:1rem">Fabrication additive et usinage pour l'industrie. Rue Trois Bourdons 52E, 4840 Welkenraedt, Belgique. Depuis 2021.</p></div>
-<div class="map"><div><h2 class="h4">Services</h2><ul>{ul(SERVICES)}</ul></div><div><h2 class="h4">Machines</h2><ul>{ul(MACH)}</ul><h2 class="h4" style="margin-top:1.4rem">Comparatifs</h2><ul>{ul(COMP)}</ul></div>
-<div><h2 class="h4">Matériaux</h2><ul>{ul(MATS)}</ul></div><div><h2 class="h4">Réalisations</h2><ul>{ul(REAL)}</ul><h2 class="h4" style="margin-top:1.4rem">Zones</h2><ul>{ul(ZONES)}</ul></div></div></div>
+<div class="big"><div><img src="{pre}static/img/logo-od-large.png" alt="O&amp;D Impression 3D" width="180" height="97" loading="lazy"><p style="margin-top:1rem">Fabrication additive et usinage pour l'industrie. Rue Trois Bourdons 52E, 4840 Welkenraedt, Belgique. Depuis 2021.</p>
+<ul class="fcontact"><li><a href="tel:+32471686653">0471 68 66 53</a></li><li><a href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></li><li>Visites uniquement sur rendez-vous</li></ul>
+<p><a class="btn btn-g fbtn" href="{rel(depth, "contact")}">Nous contacter <span class="a">→</span></a></p></div>
+<div class="map"><div>{fcol("Services", SERVICES)}</div><div>{fcol("Machines", MACH)}{fcol("Comparatifs", COMP)}</div>
+<div>{fcol("Matériaux", MATS)}</div><div>{fcol("Réalisations", REAL)}{fcol("Zones", ZONES)}</div></div></div>
 <div class="base"><span>© <span data-year>2026</span> O&amp;D Impression 3D</span><span><a href="{rel(depth,"mentions-légales")}">Mentions légales</a> · <a href="{rel(depth,"politique-de-confidentialité")}">Confidentialité</a> · <a href="{rel(depth,"politique-de-cookies")}">Cookies</a> · <a href="{rel(depth,"faq")}">FAQ</a></span></div>
 </div></footer>
 <div class="dock"><a class="btn btn-p" href="{rel(depth, "devis-instantane")}">Devis instantané <span class="a">→</span></a></div>
@@ -173,7 +176,7 @@ def quiz_btn(depth):
     return f'<a class="btn btn-g" href="{rel(depth, "quiz-technologie-impression-3d")}">Quiz : la bonne matière ? <span class="a">→</span></a>'
 
 # ---------------------------------------------------------------- rendu générique
-DROP = re.compile(r"^(Autres articles|Plus de détails|Lire plus|En savoir plus|O&D Impression 3D ·.*|O&D 3D|Contactez-nous|Demander un devis|Lancer mon projet|Voir .*)$", re.I)
+DROP = re.compile(r"^(-+wix-+|Autres articles|Plus de détails|Lire plus|En savoir plus|O&D Impression 3D ·.*|O&D 3D|Contactez-nous|Demander un devis|Lancer mon projet|Voir .*)$", re.I)
 CTA_SEC = re.compile(r"(parlons-en|un projet \?|passez à l'action|demandez votre devis|prêt à|contactez-nous)", re.I)
 LABEL = re.compile(r"^(Matériaux disponibles|Avantages( & limites)?|Limites|Inconvénients|Points forts|Points faibles|Idéal pour|À éviter|Applications?|Cas d'usage.*|Usages?|Points clés|Atouts?)$", re.I)
 NEG = re.compile(r"^(Limites|Inconvénients|Points faibles|À éviter)$", re.I)
@@ -199,6 +202,37 @@ def short(s, n=150):
     if len(s) <= n: return s
     c = s[:n].rsplit(" ", 1)[0].rstrip(" ,;:—-")
     return c + "…"
+
+# listes « à plat » héritées de Wix (services, machines, villes) : transformées en vrais liens
+FLATMAP = [
+ ("Impression 3D industrielle", "services/impression-3d-industrielle-belgique"), ("Prototypage rapide", "services/prototypage-rapide"),
+ ("Petite série", "services/production-petite-serie"), ("Fabrication additive", "services/fabrication-additive"),
+ ("Scan 3D", "services/scan-3d"), ("Rétroconception", "services/retroconception-reverse-engineering"),
+ ("Grand format (1m³)", "services/impression-3d-grand-format"), ("Grand format 1m³", "services/impression-3d-grand-format"), ("Grand format", "services/impression-3d-grand-format"),
+ ("Impression résine", "services/impression-3d-resine"), ("Résine SLA", "services/impression-3d-resine"),
+ ("Impression SLS", "services/impression-3d-sls"), ("SLS frittage", "services/impression-3d-sls"),
+ ("Modélisation 3D", "services/modelisation-3d"), ("Comparateur matériaux", "comparateur-materiaux"), ("Comparer les matériaux", "comparateur-materiaux"),
+ ("Bambu Lab X1C", "machines-materiaux/bambu-lab-x1c"), ("Bambu Lab H2C", "machines-materiaux/bambu-lab-h2c"), ("Prusa Core One", "machines-materiaux/prusa-core-one"),
+ ("Modix Big Meter (1m³)", "machines-materiaux/modix-big-meter"), ("SuperMaker SLS 1518", "machines-materiaux/supermaker-sls1518"),
+ ("SuperMaker SLS 3540 Pro", "machines-materiaux/supermaker-sls3540-pro"), ("Anycubic Photon M7 Max", "machines-materiaux/anycubic-photon-m7-max"),
+ ("INTAMSYS Funmat HT", "machines-materiaux/intamsys-funmat-ht"),
+ ("Impression 3D Liège", "a-propos/impression-3d-ville-liege"), ("Impression 3D Liege", "a-propos/impression-3d-ville-liege"),
+ ("Impression 3D Verviers", "a-propos/impression-3d-verviers"), ("Impression 3D Belgique", "a-propos/impression-3d-belgique"),
+ ("Impression 3D Eupen", "a-propos/impression-3d-eupen"), ("Impression 3D Seraing", "a-propos/impression-3d-seraing"),
+ ("Impression 3D Spa", "a-propos/impression-3d-spa"), ("Impression 3D Huy", "a-propos/impression-3d-huy"),
+]
+FLATLAB = {"Impression 3D Liege": "Impression 3D Liège", "Grand format 1m³": "Grand format (1m³)"}
+def flat_links(v):
+    s = v.replace("→", " ").strip(); out = []
+    while s:
+        s = s.lstrip()
+        if not s: break
+        for lab, href in sorted(FLATMAP, key=lambda x: -len(x[0])):
+            if s.startswith(lab):
+                out.append((FLATLAB.get(lab, lab), href)); s = s[len(lab):]; break
+        else: return None
+    return out if len(out) >= 3 else None
+ZONEMAP = re.compile(r"^Welkenraedt .*~\d+ min.*Zone de service$")
 def normalize(blocks, page_h1=None):
     conv = []
     blocks = [{k: _fix(x) for k, x in b.items()} for b in blocks]
@@ -219,6 +253,10 @@ def normalize(blocks, page_h1=None):
     for b in blocks:
         v = b.get("v")
         if b["t"] == "link": continue
+        if b["t"] in ("txt", "p") and isinstance(v, str):
+            if ZONEMAP.match(v): continue
+            fl = flat_links(v)
+            if fl: out.append({"t": "links", "v": fl}); continue
         if b["t"] == "kv" and b["k"] == b["v"]: continue
         if isinstance(v, str) and DROP.match(v): continue
         if b["t"] in ("txt", "p") and v and v.startswith("© "): continue
@@ -322,9 +360,10 @@ def render_items(items):
                 kick = None
                 if items[i]["t"] == "txt": kick = items[i]["v"]; i += 1
                 c = {"k": kick, "h": items[i]["v"], "body": [], "chips": [], "list": [], "kv": []}; i += 1
-                while i < n and items[i]["t"] in ("p", "txt", "ul", "kv") and not (items[i]["t"] == "txt" and i + 1 < n and items[i + 1]["t"] == "h3" and len(items[i]["v"]) < 45):
+                while i < n and items[i]["t"] in ("p", "txt", "ul", "kv", "links") and not (items[i]["t"] == "txt" and i + 1 < n and items[i + 1]["t"] == "h3" and len(items[i]["v"]) < 45):
                     x = items[i]
-                    if x["t"] == "ul": c["list"] += x["v"]
+                    if x["t"] == "links": c.setdefault("links", []).extend(x["v"])
+                    elif x["t"] == "ul": c["list"] += x["v"]
                     elif x["t"] == "kv": c["kv"].append((x["k"], x["v"]))
                     elif x["v"].startswith("✓"): c["chips"] += [s.strip() for s in x["v"].lstrip("✓ ").split("·")]
                     elif x["t"] == "txt" and c["body"] and len(x["v"]) < 70: c["chips"].append(x["v"])
@@ -338,9 +377,12 @@ def render_items(items):
                 lst = ('<ul class="list" style="margin-top:.8rem">' + "".join(f"<li>{E(x)}</li>" for x in c["list"]) + "</ul>") if c["list"] else ""
                 kv = ('<table class="specs" style="margin-top:.6rem">' + "".join(f"<tr><th>{E(a)}</th><td>{E(b)}</td></tr>" for a, b in c["kv"]) + "</table>") if c["kv"] else ""
                 chips = ('<div class="chips">' + "".join((f'<span class="chip tech">{E(x)}</span>' if x.startswith("→") else f'<span class="chip">{E(x)}</span>') for x in c["chips"] if x) + "</div>") if c["chips"] else ""
-                h.append(f'<article class="panel spot card rv">{f'<span class="k">{E(c["k"])}</span>' if c["k"] else ""}<h3>{E(c["h"])}</h3>{body}{lst}{kv}{chips}</article>')
+                lk = ('<div class="chips">' + "".join(f'<a class="chip chip-link" href="~/{u}/">{E(t_)}</a>' for t_, u in c.get("links", [])) + "</div>") if c.get("links") else ""
+                h.append(f'<article class="panel spot card rv">{f'<span class="k">{E(c["k"])}</span>' if c["k"] else ""}<h3>{E(c["h"])}</h3>{body}{lst}{kv}{chips}{lk}</article>')
             out.append(f'<div class="grid {cls}">' + "".join(h) + "</div>")
             continue
+        if t == "links":
+            out.append('<div class="chips rv" style="margin-top:1rem">' + "".join(f'<a class="chip chip-link" href="~/{u}/">{E(t_)}</a>' for t_, u in b["v"]) + "</div>"); i += 1; continue
         if t == "kv":
             rows = []
             while i < n and items[i]["t"] == "kv": rows.append((items[i]["k"], items[i]["v"])); i += 1
@@ -477,6 +519,7 @@ def dedash(h):
 def write(path, html_):
     d = OUT / path if path else OUT
     d.mkdir(parents=True, exist_ok=True)
+    html_ = html_.replace('href="~/', 'href="' + ("../" * (len(path.split("/")) if path else 0) or "./"))
     if "Nos techniciens vous conseillent</h2>" in html_:
         up = "../" * (len(path.split("/")) if path else 0)
         html_ = re.sub(r"(Nos techniciens vous conseillent</h2>[\s\S]*?</p>)", lambda m: m.group(1) +
@@ -511,11 +554,27 @@ def gen_generic(p):
     body = page_hero(p, d, m) + hub + render_sections(m) + (events_section(d) if p["path"] == "a-propos" else "") + sib + (quiz_band(d, "Encore un doute entre deux matières ?") if p["path"].startswith("comparateur-materiaux/") or p["path"] in ("technologies-materiaux-impression-3d", "filaments", "comparatif-matériaux-3d") else "") + cta(d)
     write(p["path"], head(p["path"], d, p["title"], p["desc"], faq_ld(p)) + chrome(p["path"], d) + body + footer(d))
 
+def figure(depth, c, caption="", more="", lazy=True, cls="photo-fig"):
+    pre = "../" * depth
+    img = (f'<picture><source srcset="{pre}{c["src"]}.webp" type="image/webp"><img src="{pre}{c["src"]}.jpg" alt="{E(c["alt"])}" width="{c["w"]}" height="{c["h"]}"'
+           + (' loading="lazy" decoding="async"' if lazy else ' fetchpriority="high"') + '></picture>')
+    cap = f'<figcaption><span>{E(caption)}</span>{more}</figcaption>' if caption or more else ""
+    return f'<figure class="{cls}">{img}{cap}</figure>'
+def _ptext(x): return " ".join(" ".join(b["v"]) if isinstance(b.get("v"), list) else str(b.get("v", "")) for b in x["native"])
+def _ws(s): return re.sub(r"\s+", " ", s).strip()
+def strip_excerpts(p, blocks):
+    """Retire, en fin d'article, les extraits tronqués d'autres articles importés par le widget « articles récents » de Wix."""
+    others = [_ws(_ptext(x)) for x in POSTS if x is not p]
+    while blocks and blocks[-1]["t"] in ("p", "txt"):
+        v = _ws(blocks[-1]["v"])
+        if 60 <= len(v) <= 240 and v[-1] not in ".!?:»)…" and any(v[:70] in o for o in others): blocks.pop(); continue
+        break
+    return blocks
 def gen_post(p):
     d = depth_of(p["path"]); m = build_model(p)
     date = p.get("date", "")[:10]
     content = []
-    for b in normalize(p["native"]):
+    for b in strip_excerpts(p, normalize(p["native"])):
         t = b["t"]
         if t in ("h1",) and b["v"] == m["title"]: continue
         if t in ("h1", "h2"): content.append(f"<h2>{E(b['v'])}</h2>")
@@ -527,8 +586,14 @@ def gen_post(p):
     title = p["title"].split(" | ")[0]
     cov = next((rp for rp, (src, *_x) in NEW_REAL.items() if src == p["path"]), None)
     covimg = (f'<div class="post-cover">{rimg(d, REALIMG[cov][0][0], REALIMG[cov][0][1], title, lazy=False)}</div><p><a class="btn btn-g" href="{rel(d, cov)}">Voir la réalisation en photos <span class="a">→</span></a></p>') if cov and REALIMG.get(cov) else ""
+    if p.get("cover"): covimg = figure(d, p["cover"], lazy=False)
     hero = f'<section class="phero"><div class="wrap">{crumbs(p["path"], d)}<div class="post-meta">Article · {date}</div><h1 style="text-transform:none;font-size:clamp(2rem,4.6vw,3.6rem)">{E(title)}</h1><p class="lead">{E(p["desc"])}</p>{covimg}</div></section>'
-    body = hero + f'<section><div class="wrap"><article class="prose">{"".join(content)}</article></div></section>' + cta(d)
+    if not any(c.startswith("<h2>") for c in content): content = [("<h2>" + c[4:-5] + "</h2>") if c.startswith("<h3>") else c for c in content]
+    more = [x for x in sorted(POSTS, key=lambda x: x.get("date", ""), reverse=True) if x is not p][:3]
+    rel_ = ('<section style="padding-top:10px"><div class="wrap"><div class="sec-no">À lire aussi</div><div class="grid g3">' + "".join(
+        f'<a class="panel spot lcard rv" href="{rel(d, x["path"])}"><span class="k">{x.get("date","")[:10] or "Article"}</span><h3>{E(x["title"].split(" | ")[0])}</h3><p>{E(short(x["desc"], 120))}</p><span class="go">Lire →</span></a>' for x in more) +
+        f'</div><p style="margin-top:1.4rem"><a class="btn btn-g" href="{rel(d, "actualites")}">Tous les articles <span class="a">→</span></a></p></div></section>')
+    body = hero + f'<section><div class="wrap"><article class="prose">{"".join(content)}</article></div></section>' + rel_ + cta(d)
     write(p["path"], head(p["path"], d, p["title"], p["desc"], ld) + chrome(p["path"], d) + body + footer(d))
 
 def gen_blog_index():
@@ -679,23 +744,32 @@ def gen_contact():
 <form class="panel form" name="devis" method="POST" action="{"/api/devis" if PROD else "../merci/"}" enctype="multipart/form-data">
 <p class="sr" aria-hidden="true"><label>Ne pas remplir <input name="bot" tabindex="-1" autocomplete="off"></label></p>
 <div class="field full"><label>Technologie envisagée</label><div class="opts">{"".join(f'<label><input type="checkbox" name="techno" value="{t}"><span>{t}</span></label>' for t in ["SLS","FDM","SLA","SLM","CNC","Scan 3D","Gravure laser","Je ne sais pas"])}</div></div>
-<div class="field"><label for="n">Nom *</label><input id="n" name="nom" required autocomplete="name"></div>
-<div class="field"><label for="s">Société</label><input id="s" name="societe" autocomplete="organization"></div>
+<div class="field"><label for="n">Nom *</label><input id="n" name="nom" required autocomplete="family-name"></div>
+<div class="field"><label for="pn">Prénom</label><input id="pn" name="prenom" autocomplete="given-name"></div>
 <div class="field"><label for="e">E-mail *</label><input id="e" type="email" name="email" required autocomplete="email"></div>
-<div class="field"><label for="t">Téléphone</label><input id="t" type="tel" name="tel" autocomplete="tel"></div>
+<div class="field"><label for="t">Téléphone *</label><input id="t" type="tel" name="tel" required autocomplete="tel" pattern="[0-9+ ./()-]{8,}"></div>
+<div class="field"><label for="s">Société</label><input id="s" name="societe" autocomplete="organization"></div>
+<div class="field"><label for="ad">Adresse</label><input id="ad" name="adresse" autocomplete="street-address"></div>
+<div class="field"><label for="cp">Code postal</label><input id="cp" name="cp" autocomplete="postal-code" inputmode="numeric"></div>
+<div class="field"><label for="vi">Ville</label><input id="vi" name="ville" autocomplete="address-level2"></div>
 <div class="field"><label for="q">Quantité</label><input id="q" name="quantite" inputmode="numeric"></div>
 <div class="field"><label for="dl">Délai</label><select id="dl" name="delai"><option value="">Choisir…</option><option>Urgent</option><option>2 semaines</option><option>1 mois</option><option>Flexible</option></select></div>
-<div class="field full"><label for="m">Votre projet *</label><textarea id="m" name="message" required placeholder="Usage, contraintes (température, efforts, chimie), matière, dimensions…"></textarea></div>
-<div class="field full"><label for="f">Fichier 3D ou plan</label><input id="f" type="file" name="fichier" accept=".step,.stp,.stl,.3mf,.obj,.pdf,.jpg,.png"></div>
+<div class="field full"><label for="m">Votre demande concerne *</label><textarea id="m" name="message" required placeholder="Usage, contraintes (température, efforts, chimie), matière, dimensions…"></textarea></div>
+<div class="field"><label for="f">Pièce jointe (fichier 3D ou plan)</label><input id="f" type="file" name="fichier" accept=".step,.stp,.stl,.3mf,.obj,.zip,.pdf,.jpg,.jpeg,.png" aria-describedby="f-note"></div>
+<div class="field"><label for="f2">Pièce jointe 2</label><input id="f2" type="file" name="fichier2" accept=".step,.stp,.stl,.3mf,.obj,.zip,.pdf,.jpg,.jpeg,.png" aria-describedby="f-note"></div>
+<div class="field full"><p class="form-note" id="f-note">15 Mo maximum par fichier. Si votre fichier .STL est volumineux, compressez-le en .ZIP avant de l'envoyer (clic droit sur le fichier → Compresser). Si le fichier vient d'un site de modèles 3D, il est sûrement déjà au format .ZIP.</p><p class="form-note form-err" id="f-err" hidden>Ce fichier dépasse 15 Mo : compressez-le en .ZIP ou envoyez-le par e-mail à o.d3dindustrie@gmail.com.</p></div>
 <div class="field full"><button class="btn btn-p" type="submit">Envoyer ma demande <span class="a">→</span></button><p class="form-note">Vos données servent uniquement à traiter votre demande. Voir notre <a href="{rel(d, "politique-de-confidentialité")}">politique de confidentialité</a>.</p></div></form>
 </div></section>'''
     info = ('<section style="padding:40px 0 0"><div class="wrap"><div class="grid g4">'
-            '<div class="panel rv"><span class="k hud">Atelier</span><p style="color:var(--t)">Rue Trois Bourdons 52E<br>4840 Welkenraedt, Belgique</p></div>'
-            '<div class="panel rv"><span class="k hud">Téléphone</span><p><a style="color:var(--t)" href="tel:+32471686653">0471 68 66 53</a></p></div>'
-            '<div class="panel rv"><span class="k hud">E-mail</span><p><a style="color:var(--t)" href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></p></div>'
+            '<div class="panel rv"><span class="k hud">Atelier</span><p style="color:var(--t)">Rue Trois Bourdons 52E<br>4840 Welkenraedt, Belgique</p><p style="margin-top:.5rem"><a class="ulink" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Trois+Bourdons+52E+4840+Welkenraedt" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>'
+            '<div class="panel rv"><span class="k hud">Téléphone</span><p><a class="ulink" style="color:var(--t)" href="tel:+32471686653">0471 68 66 53</a></p></div>'
+            '<div class="panel rv"><span class="k hud">E-mail</span><p><a class="ulink" style="color:var(--t)" href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></p></div>'
             '<div class="panel rv"><span class="k hud">Horaires</span><p style="color:var(--t)">Uniquement sur rendez-vous</p></div>'
             '</div></div></section>')
-    body = page_hero(p, d, m) + info + form + render_sections(m) + cta(d)
+    pjk = BY.get("post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure")
+    showcase = (f'<section style="padding:40px 0 0"><div class="wrap">' + figure(d, pjk["cover"], "Notre pièce de réglage chez un fabricant de mécanique de précision : imprimée en 3D, elle sert à régler ses machines de mesure équipées d’un palpeur Renishaw, sans immobiliser une vraie pièce de production.",
+                f' <a class="ulink" href="{rel(d, pjk["path"])}">Lire l’histoire de cette pièce →</a>', cls="photo-fig wide") + '</div></section>') if pjk and pjk.get("cover") else ""
+    body = page_hero(p, d, m) + info + showcase + form
     write("contact", head("contact", d, p["title"], p["desc"]) + chrome("contact", d) + body + footer(d))
 
 def gen_simple(path, title, h1, text):
@@ -764,7 +838,21 @@ if(any)document.querySelector('.ty-recap').hidden=false;})();</script>"""
             f'<div class="cta-row" style="margin-top:2rem"><a class="btn btn-g" href="{rel(d, "")}">Retour à l\'accueil <span class="a">→</span></a></div></div></section>' + js)
     return head("merci", d, "Demande envoyée | O&D Impression 3D", "Votre demande est bien arrivée : réponse technique sous 24 h.") + chrome("merci", d) + body + footer(d)
 (OUT / "merci/index.html").write_text(gen_merci(), encoding="utf-8")
-(OUT / "404.html").write_text(gen_simple("", "Page introuvable", "Cette page n'existe pas.", "Elle a été déplacée ou supprimée. Retournez à l'accueil ou passez par le menu.").replace("<head>", f'<head>\n<base href="{BASE}">').replace('href="./static', 'href="' + BASE + 'static').replace('src="./static', 'src="' + BASE + 'static').replace('href="./"', 'href="' + BASE + '"'), encoding="utf-8")
+def gen_404():
+    L = {
+     "fr": ("Page introuvable", "Cette page n'existe pas.", "Elle a été déplacée ou supprimée. Voici les pages les plus utiles :", "", ["Services", "Machines & matières", "Quiz matière", "Devis instantané", "Contact"], ["services", "machines-materiaux", "quiz-technologie-impression-3d", "devis-instantane", "contact"], "Retour à l'accueil"),
+     "en": ("Page not found", "This page does not exist.", "It has been moved or deleted. Here are the most useful pages:", "en/", ["Services", "Machines & materials", "Material quiz", "Instant quote", "Contact"], ["services", "machines-materials", "3d-printing-technology-quiz", "instant-quote", "contact"], "Back to home"),
+     "nl": ("Pagina niet gevonden", "Deze pagina bestaat niet.", "Ze werd verplaatst of verwijderd. Dit zijn de nuttigste pagina’s:", "nl/", ["Diensten", "Machines & materialen", "Materiaalquiz", "Directe offerte", "Contact"], ["diensten", "machines-materialen", "quiz-3d-printtechnologie", "directe-offerte", "contact"], "Terug naar home"),
+     "de": ("Seite nicht gefunden", "Diese Seite existiert nicht.", "Sie wurde verschoben oder gelöscht. Hier die wichtigsten Seiten:", "de/", ["Leistungen", "Maschinen & Werkstoffe", "Werkstoff-Quiz", "Sofortangebot", "Kontakt"], ["leistungen", "maschinen-werkstoffe", "quiz-3d-drucktechnologie", "sofortangebot", "kontakt"], "Zur Startseite"),
+    }
+    blocks = ""
+    for lg, (ey, h1, txt, pre, labs, slugs, home) in L.items():
+        links = "".join(f'<a class="chip chip-link" href="/{pre}{sl}">{E(lb)}</a>' for lb, sl in zip(labs, slugs))
+        blocks += f'<div class="e404" data-l="{lg}"{"" if lg == "fr" else " hidden"}><div class="hud eyebrow">{E(ey)}</div><h1>{E(h1)}</h1><p class="lead">{E(txt)}</p><div class="chips" style="margin:1.4rem 0 1.8rem">{links}</div><div class="cta-row"><a class="btn btn-p" href="/{pre}">{E(home)} <span class="a">→</span></a></div></div>'
+    js = "<script>(function(){var m=location.pathname.match(/^\\/(en|nl|de)(\\/|$)/);if(!m)return;var l=m[1];document.documentElement.lang=l;document.querySelectorAll('.e404').forEach(function(e){e.hidden=e.getAttribute('data-l')!==l});var t={en:'Page not found',nl:'Pagina niet gevonden',de:'Seite nicht gefunden'}[l];document.title=t+' | O&D Impression 3D';})();</script>"
+    body = f'<section class="phero" style="min-height:60vh"><div class="wrap">{blocks}</div></section>' + js
+    return head("", 0, "Page introuvable | O&D Impression 3D", "Cette page n'existe pas.") + chrome("", 0) + body + footer(0)
+(OUT / "404.html").write_text(gen_404().replace("<head>", f'<head>\n<base href="{BASE}">').replace('href="./static', 'href="' + BASE + 'static').replace('src="./static', 'src="' + BASE + 'static').replace('href="./"', 'href="' + BASE + '"'), encoding="utf-8")
 _p404 = OUT / "404.html"; _p404.write_text(re.sub(r"<title>.*?</title>", "<title>Page introuvable | O&amp;D Impression 3D</title>", _p404.read_text(encoding="utf-8"), count=1), encoding="utf-8")
 # sitemap / robots
 urls = [""] + [p["path"] for p in P if p["path"] and p["path"] != LIEGE_OLD] + ["devis-instantane"]

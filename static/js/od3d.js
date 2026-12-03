@@ -146,10 +146,19 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
     try {
       const v = n => (f.elements[n] && f.elements[n].value || '').trim();
       const techs = [...f.querySelectorAll('input[name="techno"]:checked')].map(i => i.closest('label').textContent.trim()).join(', ');
-      const file = f.elements.fichier && f.elements.fichier.files && f.elements.fichier.files[0] ? f.elements.fichier.files[0].name : '';
+      const file = ['fichier', 'fichier2'].map(n => f.elements[n] && f.elements[n].files && f.elements[n].files[0] ? f.elements[n].files[0].name : '').filter(Boolean).join(', ');
       const sel = f.elements.delai; const delai = sel && sel.value ? sel.options[sel.selectedIndex].text : '';
       const msg = v('message');
-      sessionStorage.setItem('od3d-demande', JSON.stringify({ nom: v('nom'), email: v('email'), societe: v('societe'), techno: techs, quantite: v('quantite'), delai, fichier: file, message: msg.length > 220 ? msg.slice(0, 220) + '…' : msg }));
+      sessionStorage.setItem('od3d-demande', JSON.stringify({ nom: [v('prenom'), v('nom')].filter(Boolean).join(' '), email: v('email'), societe: v('societe'), techno: techs, quantite: v('quantite'), delai, fichier: file, message: msg.length > 220 ? msg.slice(0, 220) + '…' : msg }));
     } catch (e) {}
   });
+})();
+
+// fichiers joints : prévient tout de suite si un fichier dépasse 15 Mo
+(() => {
+  const ins = ["f", "f2"].map(id => document.getElementById(id)).filter(Boolean), err = document.getElementById("f-err");
+  if (!ins.length || !err) return;
+  const tooBig = () => ins.find(f => f.files[0] && f.files[0].size > 15 * 1024 * 1024);
+  ins.forEach(f => f.addEventListener("change", () => { err.hidden = !tooBig(); }));
+  ins[0].form && ins[0].form.addEventListener("submit", e => { const b = tooBig(); if (b) { e.preventDefault(); err.hidden = false; b.focus(); } });
 })();

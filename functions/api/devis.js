@@ -4,7 +4,8 @@
 //   DEVIS_TO                  adresse qui reçoit les demandes
 //   MAIL_FROM       (option)  expéditeur, ex. "Site O&D <site@od3d.be>" une fois le domaine vérifié
 
-const MAX_FILE = 15 * 1024 * 1024; // 15 Mo en pièce jointe
+const MAX_FILE = 15 * 1024 * 1024; // 15 Mo par pièce jointe
+const MAX_TOTAL = 25 * 1024 * 1024; // 25 Mo au total (limite d'envoi de l'e-mail)
 
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
@@ -46,14 +47,15 @@ export async function onRequestPost({ request, env }) {
   const email = (f.get("email") || "").trim();
   const message = (f.get("message") || "").trim();
   const tel = (f.get("tel") || "").trim();
-  if (!nom || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message || (quiz && tel.replace(/\D/g, "").length < 8))
-    return fail(400, "Champs manquants", "Merci d'indiquer votre nom, une adresse e-mail valide et votre projet.");
+  if (!nom || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !message || tel.replace(/\D/g, "").length < 8)
+    return fail(400, "Champs manquants", "Merci d'indiquer votre nom, une adresse e-mail valide, un numéro de téléphone et votre demande.");
 
   if (!env.RESEND_API_KEY || !env.DEVIS_TO)
     return fail(500, "Envoi impossible", "Le formulaire n'est pas encore configuré. Appelez-nous au 0471 68 66 53.");
 
   const rows = [
-    ["Nom", nom], ["Société", f.get("societe")], ["E-mail", email], ["Téléphone", f.get("tel")],
+    ["Nom", nom], ["Prénom", f.get("prenom")], ["Société", f.get("societe")], ["E-mail", email], ["Téléphone", f.get("tel")],
+    ["Adresse", [f.get("adresse"), [f.get("cp"), f.get("ville")].filter(Boolean).join(" ")].filter(Boolean).join(", ")],
     ["Technologie", f.getAll("techno").join(", ")], ["Quantité", f.get("quantite")], ["Délai", f.get("delai")],
     ["Page", ref],
   ];
@@ -63,17 +65,22 @@ export async function onRequestPost({ request, env }) {
   );
 
   const attachments = [];
-  let fileNote = "";
-  const file = f.get("fichier");
-  if (file && typeof file === "object" && file.size > 0) {
-    if (file.size <= MAX_FILE) attachments.push({ filename: file.name || "fichier", content: b64(await file.arrayBuffer()) });
-    else fileNote = `Fichier trop lourd pour être joint (${file.name}, ${(file.size / 1048576).toFixed(1)} Mo) : demandez-le au client.`;
+  const notes = [];
+  let total = 0;
+  for (const key of ["fichier", "fichier2"]) {
+    const file = f.get(key);
+    if (!file || typeof file !== "object" || !file.size) continue;
+    if (file.size <= MAX_FILE && total + file.size <= MAX_TOTAL) {
+      attachments.push({ filename: file.name || key, content: b64(await file.arrayBuffer()) });
+      total += file.size;
+    } else notes.push(`Fichier trop lourd pour être joint (${file.name}, ${(file.size / 1048576).toFixed(1)} Mo) : demandez-le au client.`);
   }
+  const fileNote = notes.join(" ");
 
   const html =
     `<h2>Nouvelle demande depuis od3d.be</h2><table cellpadding="6" style="border-collapse:collapse">` +
     rows.filter(([, v]) => v).map(([k, v]) => `<tr><td style="color:#666">${k}</td><td><b>${esc(v)}</b></td></tr>`).join("") +
-    `</table><h3>Projet</h3><p style="white-space:pre-wrap">${esc(message)}</p>` +
+    `</table><h3>Demande</h3><p style="white-space:pre-wrap">${esc(message)}</p>` +
     (quiz && f.get("quiz_answers") ? `<h3>Réponses au quiz</h3><p style="white-space:pre-wrap">${esc(f.get("quiz_answers"))}</p>` : "") +
     (fileNote ? `<p style="color:#b00">${esc(fileNote)}</p>` : "");
 
@@ -84,7 +91,7 @@ export async function onRequestPost({ request, env }) {
       from: env.MAIL_FROM || "Site O&D <onboarding@resend.dev>",
       to: env.DEVIS_TO.split(",").map((s) => s.trim()),
       reply_to: email,
-      subject: `${quiz ? "Lead quiz à rappeler" : "Demande de devis"} : ${nom}${f.get("societe") ? " (" + f.get("societe") + ")" : ""}${quiz && tel ? " · " + tel : ""}`,
+      subject: `${quiz ? "Lead quiz à rappeler" : "Demande de devis"} : ${[f.get("prenom"), nom].filter(Boolean).join(" ")}${f.get("societe") ? " (" + f.get("societe") + ")" : ""}${tel ? " · " + tel : ""}`,
       html,
       attachments,
     }),

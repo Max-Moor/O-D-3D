@@ -115,5 +115,6 @@
  "technologies-materiaux-impression-3d": "3d-printing-materials-technologies",
  "services/impression-3d-metal": "services/metal-3d-printing",
  "machines-materiaux/snowx-snowpod": "machines-materials/snowx-snowpod",
- "machines-materiaux/metal-inox-316l": "machines-materials/316l-stainless-steel"
+ "machines-materiaux/metal-inox-316l": "machines-materials/316l-stainless-steel",
+ "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-printed-setup-part-for-measuring-machines"
 }

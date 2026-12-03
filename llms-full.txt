@@ -9866,31 +9866,32 @@ Guide officiel · O&D Impression 3D Liège
 ## Matériaux & Technologies d'impression 3D
 FDM, SLS, Résine, CNC, 30+ matériaux disponibles dans notre atelier de Welkenraedt. Ce guide vous aide à choisir la bonne combinaison technologie + matériau pour votre projet.
 
-FDM / FFF SLS Frittage Résine SLA/MSLA Usinage CNC Tableau synthèse
-
 Technologie 01 · FDM / FFF
 
 ### Fused Deposition Modeling
 Dépôt de filament fondu couche par couche. Notre technologie la plus polyvalente, du PLA grand public au PEEK industriel. Idéale pour le prototypage fonctionnel, les pièces mécaniques et le grand format jusqu'à 1m³.
-FDM : Fused Deposition Modeling
 Technologie additive par dépôt de filament fondu. Couvre 90% des besoins en fabrication additive, du prototype visuel aux pièces de haute performance industrielle.
-Coût abordable, large choix de matériaux techniques
-Idéal pour des pièces de grandes dimensions (jusqu'à 1m³)
-Bonne résistance mécanique selon orientation
-50+ matériaux disponibles, du PLA au PEEK
-Aspect de couche visible (anisotropie)
-Supports nécessaires pour les formes complexes
 
+Points forts
+
+- Coût abordable, large choix de matériaux techniques
+- Idéal pour des pièces de grandes dimensions (jusqu'à 1m³)
+- Bonne résistance mécanique selon orientation
+- 50+ matériaux disponibles, du PLA au PEEK
+Limites
+
+- Aspect de couche visible (anisotropie)
+- Supports nécessaires pour les formes complexes
 Matériaux disponibles
 
-- PLA PETG ABS ASA TPU PP PC PA12-CF PA12-GF PPS-CF PEEK PEEK-CF PEKK Ultem
+- PLA · PETG · ABS · ASA · TPU · PP · PC · PA12-CF · PA12-GF · PPS-CF · PEEK · PEEK-CF · PEKK · Ultem
 
 Idéal pour | Prototypage rapide · Pièces fonctionnelles · Grand format · Petite série · Matériaux haute performance |
 
-#### PLA
-Matériaux FDM standards
-Facile à imprimer, biodégradable, idéal pour le prototypage visuel et les maquettes. Excellente qualité de surface.
+Standard
 
+#### PLA
+Facile à imprimer, biodégradable, idéal pour le prototypage visuel et les maquettes. Excellente qualité de surface.
 Polyvalent
 
 #### PETG
@@ -9911,9 +9912,6 @@ Chimique
 
 #### PP (Polypropylène)
 Résistance chimique exceptionnelle aux acides et solvants. Souple, charnières vivantes intégrables. Contact alimentaire possible.
-
-Matériaux FDM composites & haute performance
-
 Composite
 
 #### PA12-CF
@@ -9947,22 +9945,23 @@ Technologie 02 · SLS
 
 ### Selective Laser Sintering : Frittage laser
 Frittage laser de poudre polyamide. Aucun support nécessaire, la poudre environnante fait office de support naturel. Idéal pour les géométries complexes, les pièces fonctionnelles robustes et la production en petite série.
-SLS : Selective Laser Sintering
 Frittage laser sélectif de poudre polyamide. La poudre agit comme support naturel, aucun support à retirer. Pièces quasi-isotropes avec d'excellentes propriétés mécaniques dans toutes les directions.
-Géométries complexes sans aucun support
-Excellente résistance mécanique, comportement quasi-isotrope
-Idéal pour les petites séries fonctionnelles
-Charnières vivantes, canaux internes, assemblages monoblocs possibles
-Aspect de surface légèrement granuleux (teinte ou imprégnation possible)
-Coût plus élevé que le FDM pour des pièces uniques
 
+Points forts
+
+- Géométries complexes sans aucun support
+- Excellente résistance mécanique, comportement quasi-isotrope
+- Idéal pour les petites séries fonctionnelles
+- Charnières vivantes, canaux internes, assemblages monoblocs possibles
+Limites
+
+- Aspect de surface légèrement granuleux (teinte ou imprégnation possible)
+- Coût plus élevé que le FDM pour des pièces uniques
 Matériaux disponibles
 
-- PA12 PA12-GF PA11 PA11-CF PA11-ESD PA2210 FR PA12 Alimentaire TPU 88A
+- PA12 · PA12-GF · PA11 · PA11-CF · PA11-ESD · PA2210 FR · PA12 Alimentaire · TPU 88A
 
 Idéal pour | Géométries complexes · Petite série · Pièces fonctionnelles · Assemblages monoblocs · Charnières intégrées |
-
-Matériaux SLS disponibles
 
 Standard
 
@@ -9972,23 +9971,25 @@ Composite
 
 #### PA12-GF
 PA12 renforcé fibre de verre. Stabilité dimensionnelle accrue, résistance à l'usure supérieure. Idéal pour pièces sous charge continue.
+Biosourcé
 
+#### PA11
 Polyamide biosourcé (huile de ricin). Ductilité supérieure et meilleure résistance aux chocs que le PA12. Pièces souples et résilientes.
-
 Composite
 
 #### PA11-CF
 PA11 renforcé fibre de carbone. Allie résilience du PA11 et légèreté/rigidité du carbone. Haute performance mécanique.
-PA2210 FR
 
 #### PA11-ESD
 Propriétés électrostatiques dissipatives. Spécifiquement conçu pour la manipulation de composants électroniques sensibles et environnements ATEX.
+Ignifuge
 
+#### PA2210 FR
 Polyamide certifié ignifuge (Flame Retardant). Conforme aux normes de sécurité incendie, aéronautique, ferroviaire, naval.
 
 #### PA12 Alimentaire
-Ignifuge
 Certifié pour le contact alimentaire direct. Outillages, guides, pièces de machines pour l'industrie agroalimentaire.
+Flexible
 
 #### TPU 88A (SLS)
 Élastomère flexible fritté. Géométries flexibles complexes impossibles en FDM, lattices, structures alvéolaires, amortisseurs anatomiques.
@@ -9997,17 +9998,24 @@ Technologie 03 · Résine
 
 ### Résine SLA / MSLA
 Polymérisation de résine liquide par source lumineuse UV. La technologie de référence pour la précision extrême et les finitions de surface parfaites. Résolution jusqu'à 0.025mm.
-
-#### Résine SLA / MSLA
 Polymérisation UV couche par couche. La reine de la précision, détails sub-millimétriques, surface quasi-injection, idéale pour le dentaire, la bijouterie et les prototypes visuels premium.
-Détails extrêmement précis (±0.025–0.1mm) Excellente finition de surface, lisse quasi-injection Idéal pour prototypes esthétiques et moules Grades biocompatibles et dentaires disponibles Matériaux parfois fragiles aux chocs selon la résine Post-traitement nécessaire (lavage + cuisson UV) Volume de fabrication plus limité qu'en FDM ou SLS Grades disponibles Standard Castable Biocompatible Dentaire Haute T°
+
+Points forts
+
+- Détails extrêmement précis (±0.025–0.1mm)
+- Excellente finition de surface, lisse quasi-injection
+- Idéal pour prototypes esthétiques et moules
+- Grades biocompatibles et dentaires disponibles
+Limites
+
+- Matériaux parfois fragiles aux chocs selon la résine
+- Post-traitement nécessaire (lavage + cuisson UV)
+- Volume de fabrication plus limité qu'en FDM ou SLS
 
 Idéal pour | Bijouterie · Dentaire · Prototypes visuels · Masters fonderie · Pièces sub-millimétriques |
 
-Grades de résine disponibles
-Résine Standard
+#### Résine Standard
 Usage général, excellente finition de surface. Prototypes visuels, figurines, maquettes détaillées. Surface quasi-injection après post-traitement.
-
 Bijouterie
 
 #### Résine Castable
@@ -10025,7 +10033,21 @@ Technologie 04 · CNC
 ### Usinage CNC : Fraisage
 Technologie soustractive par enlèvement de matière. Utilisé pour des pièces en matériaux pleins, une précision dimensionnelle supérieure et une excellente qualité de finition. Complémentaire à l'impression 3D.
 Technologie soustractive par fraisage. Notre fraiseuse CNC permet d'usiner plastiques techniques, bois et matériaux composites avec une précision mécanique inégalée. Complémentaire à l'impression 3D pour les finitions critiques.
-Précision mécanique inégalée par l'impression 3D Large gamme de matériaux usinables (plastiques, bois, composites) Propriétés matière identiques aux pièces injectées ou massives Idéal en post-traitement d'une pièce imprimée pour les surfaces critiques Coût plus élevé pour les géométries complexes Limitations géométriques liées à l'accès de l'outil Production de déchets (copeaux) Matériaux typiques POM Nylon Aluminium Bois Composites HDPE
+
+Points forts
+
+- Précision mécanique inégalée par l'impression 3D
+- Large gamme de matériaux usinables (plastiques, bois, composites)
+- Propriétés matière identiques aux pièces injectées ou massives
+- Idéal en post-traitement d'une pièce imprimée pour les surfaces critiques
+Limites
+
+- Coût plus élevé pour les géométries complexes
+- Limitations géométriques liées à l'accès de l'outil
+- Production de déchets (copeaux)
+Matériaux disponibles
+
+- POM · Nylon · Aluminium · Bois · Composites · HDPE
 
 Idéal pour | Précision extrême · Matériau massif · Finitions critiques · Post-traitement impression 3D |
 
@@ -10966,6 +10988,7 @@ Nos services disponibles
 
 ### Services d'impression 3D pour toute la Belgique
 FDM, SLS, résine, haute température, notre gamme complète est accessible à l'ensemble des acteurs économiques belges.
+
 Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception Grand format (1m³) Impression résine Impression SLS Modélisation 3D
 
 Références
@@ -10993,6 +11016,7 @@ Nos machines
 
 ### Le parc machine disponible pour votre projet
 Un parc de machines professionnelles haut de gamme au service de vos commandes belges.
+
 Bambu Lab X1C Bambu Lab H2C Prusa Core One Modix Big Meter (1m³) SuperMaker SLS 1518 SuperMaker SLS 3540 Pro Anycubic Photon M7 Max INTAMSYS Funmat HT
 
 FAQ
@@ -11017,10 +11041,10 @@ Réseau National
 Découvrez nos services d'impression 3D ciblés par localité et par grande expertise technique.
 
 #### Villes & Régions desservies
-→ Impression 3D Liège → Impression 3D Verviers → Impression 3D Seraing → Impression 3D Eupen → Impression 3D Spa → Impression 3D Huy
+Impression 3D Liège Impression 3D Verviers Impression 3D Seraing Impression 3D Eupen Impression 3D Spa Impression 3D Huy
 
 #### Nos Expertises & Solutions
-→ Impression 3D industrielle → Prototypage rapide → Scan 3D → Modélisation 3D → Grand format → Petite série → Impression résine → Impression SLS → Comparateur matériaux
+Impression 3D industrielle Prototypage rapide Scan 3D Modélisation 3D Grand format Petite série Impression résine Impression SLS Comparateur matériaux
 
 Passez à l'action
 
@@ -11079,7 +11103,6 @@ O&D Impression 3D et Eupen
 ### Eupen et l'impression 3D : pourquoi nous choisir ?
 Eupen, capitale de la Communauté germanophone de Belgique, est notre ville la plus proche, à 10 minutes à peine de notre atelier de Welkenraedt. Avec près de 20 000 habitants et un tissu économique dynamique, Eupen regroupe des entreprises industrielles, des ateliers artisanaux, des PME technologiques et un secteur administratif important lié aux institutions de la Communauté germanophone.
 Notre atelier est naturellement le partenaire d'impression 3D le plus proche pour les entreprises et particuliers d'Eupen. Nous proposons un service entièrement bilingue français/allemand pour faciliter la communication avec nos clients germanophones. Les délais pour Eupen sont parmi les plus courts de notre zone de service.
-Welkenraedt Eupen Welkenraedt ~0 min (atelier) Lontzen ~5 min Raeren ~12 min Aix-la-Chapelle (DE) ~25 min Herve ~20 min O&D Impression 3D · Zone de service
 
 Zone de service
 
@@ -11119,6 +11142,7 @@ Nos services disponibles
 
 ### Services d'impression 3D pour Eupen et sa région
 FDM, SLS, résine, haute température, notre gamme complète est disponible pour les clients de Eupen.
+
 Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception Grand format (1m³) Impression résine Impression SLS Modélisation 3D
 
 Références
@@ -11146,6 +11170,7 @@ Nos machines
 
 ### Le parc machine disponible pour votre projet
 Toutes nos machines sont disponibles pour les commandes en provenance de Eupen.
+
 Bambu Lab X1C Bambu Lab H2C Prusa Core One Modix Big Meter (1m³) SuperMaker SLS 1518 SuperMaker SLS 3540 Pro Anycubic Photon M7 Max INTAMSYS Funmat HT
 
 FAQ
@@ -11169,10 +11194,10 @@ Réseau Local
 Nous sommes le partenaire impression 3D de référence pour toute la province et au-delà.
 
 #### Villes & Localités desservies
-→ Impression 3D Liege → Impression 3D Verviers → Impression 3D Belgique → Impression 3D Seraing → Impression 3D Spa → Impression 3D Huy
+Impression 3D Liège Impression 3D Verviers Impression 3D Belgique Impression 3D Seraing Impression 3D Spa Impression 3D Huy
 
 #### Nos Expertises & Solutions
-→ Impression 3D industrielle → Prototypage rapide → Scan 3D → Modélisation 3D → Grand format → Petite série → Impression résine → Impression SLS → Comparateur matériaux
+Impression 3D industrielle Prototypage rapide Scan 3D Modélisation 3D Grand format Petite série Impression résine Impression SLS Comparateur matériaux
 
 Passez à l'action
 
@@ -11231,7 +11256,6 @@ O&D Impression 3D et Huy
 ### Huy et l'impression 3D : pourquoi nous choisir ?
 Huy, ville de 22 000 habitants sur les rives de la Meuse, est le chef-lieu de l'arrondissement de Huy-Waremme. Centre commercial et industriel de la Hesbaye, Huy accueille des entreprises dans les secteurs de l'alimentation, de la chimie, du métal et des services. La ville est aussi connue pour la Flèche Wallonne cycliste et son patrimoine historique remarquable.
 Notre atelier de Welkenraedt dessert régulièrement des clients de l'arrondissement de Huy : PME industrielles, artisans, professionnels libéraux. La livraison vers Huy est organisée via transporteur express avec un délai de J+7 pour les petites commandes.
-Welkenraedt Huy Waremme ~50 min Amay ~42 min Hannut ~55 min Flémalle ~35 min Namur ~40 min O&D Impression 3D · Zone de service
 
 Zone de service
 
@@ -11271,6 +11295,7 @@ Nos services disponibles
 
 ### Services d'impression 3D pour Huy et sa région
 FDM, SLS, résine, haute température, notre gamme complète est disponible pour les clients de Huy.
+
 Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception Grand format (1m³) Impression résine Impression SLS Modélisation 3D
 
 Références
@@ -11297,6 +11322,7 @@ Nos machines
 
 ### Le parc machine disponible pour votre projet
 Toutes nos machines sont disponibles pour les commandes en provenance de Huy.
+
 Bambu Lab X1C Bambu Lab H2C Prusa Core One Modix Big Meter (1m³) SuperMaker SLS 1518 SuperMaker SLS 3540 Pro Anycubic Photon M7 Max INTAMSYS Funmat HT
 
 FAQ
@@ -11320,10 +11346,10 @@ Réseau Local
 Nous sommes le partenaire impression 3D de référence pour toute la province et au-delà.
 
 #### Villes & Localités desservies
-→ Impression 3D Liege → Impression 3D Verviers → Impression 3D Belgique → Impression 3D Eupen → Impression 3D Seraing → Impression 3D Spa
+Impression 3D Liège Impression 3D Verviers Impression 3D Belgique Impression 3D Eupen Impression 3D Seraing Impression 3D Spa
 
 #### Nos Expertises & Solutions
-→ Impression 3D industrielle → Prototypage rapide → Scan 3D → Modélisation 3D → Grand format → Petite série → Impression résine → Impression SLS → Comparateur matériaux
+Impression 3D industrielle Prototypage rapide Scan 3D Modélisation 3D Grand format Petite série Impression résine Impression SLS Comparateur matériaux
 
 Passez à l'action
 
@@ -11382,7 +11408,6 @@ O&D Impression 3D et Seraing
 ### Seraing et l'impression 3D : pourquoi nous choisir ?
 Seraing est la troisième ville de la province de Liège avec plus de 62 000 habitants. Berceau historique de l'industrie lourde belge, avec John Cockerill fondé en 1817 : la ville a su se réinventer autour de l'industrie du verre (AGC Glass), des technologies vertes et de la reconversion industrielle. Le tissu économique seraingien reste profondément industriel, avec de nombreux sous-traitants et équipementiers qui bénéficient de notre service d'impression 3D.
 L'impression 3D répond à des besoins très concrets dans l'industrie seraingienne : pièces de rechange pour équipements en cours de démantèlement ou de reconversion, outillage léger pour lignes de production, prototypage de nouveaux produits dans le cadre de la diversification économique de la ville.
-Welkenraedt Seraing Ougrée ~32 min Boncelles ~38 min Jemeppe-sur-Meuse ~38 min Liège ~30 min Flémalle ~40 min O&D Impression 3D · Zone de service
 
 Zone de service
 
@@ -11422,6 +11447,7 @@ Nos services disponibles
 
 ### Services d'impression 3D pour Seraing et sa région
 FDM, SLS, résine, haute température, notre gamme complète est disponible pour les clients de Seraing.
+
 Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception Grand format (1m³) Impression résine Impression SLS Modélisation 3D
 
 Références
@@ -11449,6 +11475,7 @@ Nos machines
 
 ### Le parc machine disponible pour votre projet
 Toutes nos machines sont disponibles pour les commandes en provenance de Seraing.
+
 Bambu Lab X1C Bambu Lab H2C Prusa Core One Modix Big Meter (1m³) SuperMaker SLS 1518 SuperMaker SLS 3540 Pro Anycubic Photon M7 Max INTAMSYS Funmat HT
 
 FAQ
@@ -11473,10 +11500,10 @@ Réseau Local
 Nous sommes le partenaire impression 3D de référence pour toute la province et au-delà.
 
 #### Villes & Localités desservies
-→ Impression 3D Liege → Impression 3D Verviers → Impression 3D Belgique → Impression 3D Eupen → Impression 3D Spa → Impression 3D Huy
+Impression 3D Liège Impression 3D Verviers Impression 3D Belgique Impression 3D Eupen Impression 3D Spa Impression 3D Huy
 
 #### Nos Expertises & Solutions
-→ Impression 3D industrielle → Prototypage rapide → Scan 3D → Modélisation 3D → Grand format → Petite série → Impression résine → Impression SLS → Comparateur matériaux
+Impression 3D industrielle Prototypage rapide Scan 3D Modélisation 3D Grand format Petite série Impression résine Impression SLS Comparateur matériaux
 
 Passez à l'action
 
@@ -11535,7 +11562,6 @@ O&D Impression 3D et Spa
 ### Spa et l'impression 3D : pourquoi nous choisir ?
 Spa est une ville emblématique de la province de Liège, connue dans le monde entier pour son circuit de Formule 1 de Francorchamps, ses eaux thermales et son tourisme haut de gamme. Mais Spa est aussi une ville économiquement active, avec des entreprises dans les domaines de l'hôtellerie, du wellness, de la maintenance d'équipements spécialisés et du tourisme industriel lié au circuit.
 Le milieu motorsport en particulier génère une demande croissante en impression 3D : pièces aérodynamiques, protections, composants de carrosserie, outillage de pit-stop, pièces légères en ASA ou PA12-CF. Notre atelier répond à ces besoins avec des matériaux adaptés aux contraintes automobiles.
-Welkenraedt Spa Theux ~22 min Stavelot ~40 min Malmedy ~35 min Francorc. ~28 min Aywaille ~35 min O&D Impression 3D · Zone de service
 
 Zone de service
 
@@ -11575,6 +11601,7 @@ Nos services disponibles
 
 ### Services d'impression 3D pour Spa et sa région
 FDM, SLS, résine, haute température, notre gamme complète est disponible pour les clients de Spa.
+
 Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception Grand format (1m³) Impression résine Impression SLS Modélisation 3D
 
 Références
@@ -11600,6 +11627,7 @@ Nos machines
 
 ### Le parc machine disponible pour votre projet
 Toutes nos machines sont disponibles pour les commandes en provenance de Spa.
+
 Bambu Lab X1C Bambu Lab H2C Prusa Core One Modix Big Meter (1m³) SuperMaker SLS 1518 SuperMaker SLS 3540 Pro Anycubic Photon M7 Max INTAMSYS Funmat HT
 
 FAQ
@@ -11624,10 +11652,10 @@ Réseau Local
 Nous sommes le partenaire impression 3D de référence pour toute la province et au-delà.
 
 #### Villes & Localités desservies
-→ Impression 3D Liege → Impression 3D Verviers → Impression 3D Belgique → Impression 3D Eupen → Impression 3D Seraing → Impression 3D Huy
+Impression 3D Liège Impression 3D Verviers Impression 3D Belgique Impression 3D Eupen Impression 3D Seraing Impression 3D Huy
 
 #### Nos Expertises & Solutions
-→ Impression 3D industrielle → Prototypage rapide → Scan 3D → Modélisation 3D → Grand format → Petite série → Impression résine → Impression SLS → Comparateur matériaux
+Impression 3D industrielle Prototypage rapide Scan 3D Modélisation 3D Grand format Petite série Impression résine Impression SLS Comparateur matériaux
 
 Passez à l'action
 
@@ -11686,7 +11714,6 @@ O&D Impression 3D et Verviers
 ### Verviers et l'impression 3D : pourquoi nous choisir ?
 Verviers, avec ses 56 000 habitants, est la deuxième ville de la province de Liège et la capitale de la région verviétoise. Historiquement connue pour son industrie lainière, la ville a su se réinventer autour de secteurs d'activité diversifiés : industrie alimentaire, services aux entreprises, technologies, et artisanat de précision.
 La proximité de Verviers avec Welkenraedt : seulement 15 minutes : fait d'O&D Impression 3D le partenaire naturel des entreprises et particuliers verviétois qui ont besoin d'un service d'impression 3D réactif. Nous intervenons régulièrement pour des PME de la région, des artisans, des bureaux d'études et des porteurs de projets basés dans l'arrondissement de Verviers.
-Welkenraedt Verviers Dison ~12 min Pepinster ~18 min Theux ~20 min Spa ~30 min Limbourg ~15 min O&D Impression 3D · Zone de service
 
 Zone de service
 
@@ -11726,6 +11753,7 @@ Nos services disponibles
 
 ### Services d'impression 3D pour Verviers et sa région
 FDM, SLS, résine, haute température, notre gamme complète est disponible pour les clients de Verviers.
+
 Prototypage rapide Petite série Fabrication additive Scan 3D Rétroconception Grand format (1m³) Impression résine Impression SLS Modélisation 3D
 
 Références
@@ -11753,6 +11781,7 @@ Nos machines
 
 ### Le parc machine disponible pour votre projet
 Toutes nos machines sont disponibles pour les commandes en provenance de Verviers.
+
 Bambu Lab X1C Bambu Lab H2C Prusa Core One Modix Big Meter (1m³) SuperMaker SLS 1518 SuperMaker SLS 3540 Pro Anycubic Photon M7 Max INTAMSYS Funmat HT
 
 FAQ
@@ -11777,10 +11806,10 @@ Réseau Local
 Nous sommes le partenaire impression 3D de référence pour toute la province et au-delà.
 
 #### Villes & Localités desservies
-→ Impression 3D Liege → Impression 3D Belgique → Impression 3D Eupen → Impression 3D Seraing → Impression 3D Spa → Impression 3D Huy
+Impression 3D Liège Impression 3D Belgique Impression 3D Eupen Impression 3D Seraing Impression 3D Spa Impression 3D Huy
 
 #### Nos Expertises & Solutions
-→ Impression 3D industrielle → Prototypage rapide → Scan 3D → Modélisation 3D → Grand format → Petite série → Impression résine → Impression SLS → Comparateur matériaux
+Impression 3D industrielle Prototypage rapide Scan 3D Modélisation 3D Grand format Petite série Impression résine Impression SLS Comparateur matériaux
 
 Passez à l'action
 
@@ -11836,7 +11865,6 @@ O&D Impression 3D et Liège
 ### Liège et l'impression 3D : pourquoi nous choisir ?
 Liège est la première agglomération wallonne avec près de 200 000 habitants et une zone urbaine de 650 000 personnes. Capitale économique de la Wallonie, elle concentre un tissu dense d'entreprises industrielles, de bureaux d'études, de startups technologiques et d'institutions académiques, dont l'Université de Liège (ULiège) et ses nombreux spin-offs.
 Ce contexte économique génère une forte demande en fabrication additive : prototypage pour les startups, pièces de rechange pour les industries de la métallurgie et de l'agroalimentaire, modèles anatomiques pour le secteur médical universitaire, outillage pour les ateliers de production. O&D Impression 3D répond à l'ensemble de ces besoins depuis notre atelier de Welkenraedt, à 30 minutes du centre de Liège.
-Welkenraedt Liège Seraing ~25 min Herstal ~35 min Ans ~30 min Flémalle ~30 min Chênée ~28 min O&D Impression 3D · Zone de service
 
 Nos services
 
@@ -12002,6 +12030,7 @@ URL : https://www.od3d.be/contact
 Contactez O&D Impression 3D pour un devis rapide : impression 3D industrielle, prototypage et pièces sur mesure. Atelier à Welkenraedt, province de Liège.
 
 Atelier Rue Trois Bourdons 52E4840 Welkenraedt, Belgique
+Itinéraire ↗
 
 Téléphone: 0471 68 66 53
 
@@ -12009,39 +12038,42 @@ E-mail: o.d3dindustrie@gmail.com
 
 Horaires Uniquement sur rendez-vous
 
+Notre pièce de réglage chez un fabricant de mécanique de précision : imprimée en 3D, elle sert à régler ses machines de mesure équipées d’un palpeur Renishaw, sans immobiliser une vraie pièce de production. Lire l’histoire de cette pièce →
+
 Ne pas remplir
 
 Technologie envisagéeSLS FDM SLA SLM CNC Scan 3D Gravure laser Je ne sais pas
 
 Nom *
 
-Société
+Prénom
 
 E-mail *
 
-Téléphone
+Téléphone *
+
+Société
+
+Adresse
+
+Code postal
+
+Ville
 
 Quantité
 
 DélaiChoisir…Urgent2 semaines1 moisFlexible
 
-Votre projet *
+Votre demande concerne *
 
-Fichier 3D ou plan
+Pièce jointe (fichier 3D ou plan)
+
+Pièce jointe 2
+
+15 Mo maximum par fichier. Si votre fichier .STL est volumineux, compressez-le en .ZIP avant de l'envoyer (clic droit sur le fichier → Compresser). Si le fichier vient d'un site de modèles 3D, il est sûrement déjà au format .ZIP.
+Ce fichier dépasse 15 Mo : compressez-le en .ZIP ou envoyez-le par e-mail à o.d3dindustrie@gmail.com.
 
 Vos données servent uniquement à traiter votre demande. Voir notre politique de confidentialité .
-
-### Nous contacter
-Pour toute question ou demande, n’hésitez pas à nous contacter.
-Nous vous répondrons dans les plus brefs délais.
-Horaires Uniquement sur rendez-vous
-
-Prochaine étape
-
-### Une pièce à fabriquer ?
-Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
-
-Devis instantané → Demande personnalisée →
 
 ---
 

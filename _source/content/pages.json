@@ -11450,10 +11450,6 @@
   "embed": [
    {
     "t": "txt",
-    "v": "HERO"
-   },
-   {
-    "t": "txt",
     "v": "Guide officiel · O&D Impression 3D Liège"
    },
    {
@@ -11463,14 +11459,6 @@
    {
     "t": "p",
     "v": "FDM, SLS, Résine, CNC — 30+ matériaux disponibles dans notre atelier de Welkenraedt. Ce guide vous aide à choisir la bonne combinaison technologie + matériau pour votre projet."
-   },
-   {
-    "t": "txt",
-    "v": "FDM / FFF SLS Frittage Résine SLA/MSLA Usinage CNC Tableau synthèse"
-   },
-   {
-    "t": "txt",
-    "v": "FDM"
    },
    {
     "t": "txt",
@@ -11486,11 +11474,11 @@
    },
    {
     "t": "txt",
-    "v": "FDM — Fused Deposition Modeling"
+    "v": "Technologie additive par dépôt de filament fondu. Couvre 90% des besoins en fabrication additive, du prototype visuel aux pièces de haute performance industrielle."
    },
    {
     "t": "txt",
-    "v": "Technologie additive par dépôt de filament fondu. Couvre 90% des besoins en fabrication additive, du prototype visuel aux pièces de haute performance industrielle."
+    "v": "Points forts"
    },
    {
     "t": "txt",
@@ -11510,6 +11498,10 @@
    },
    {
     "t": "txt",
+    "v": "Limites"
+   },
+   {
+    "t": "txt",
     "v": "Aspect de couche visible (anisotropie)"
    },
    {
@@ -11522,7 +11514,7 @@
    },
    {
     "t": "txt",
-    "v": "PLA PETG ABS ASA TPU PP PC PA12-CF PA12-GF PPS-CF PEEK PEEK-CF PEKK Ultem"
+    "v": "PLA · PETG · ABS · ASA · TPU · PP · PC · PA12-CF · PA12-GF · PPS-CF · PEEK · PEEK-CF · PEKK · Ultem"
    },
    {
     "t": "kv",
@@ -11531,10 +11523,10 @@
    },
    {
     "t": "txt",
-    "v": "Matériaux FDM standards"
+    "v": "Standard"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PLA"
    },
    {
@@ -11543,10 +11535,10 @@
    },
    {
     "t": "txt",
-    "v": "Standard"
+    "v": "Polyvalent"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PETG"
    },
    {
@@ -11555,10 +11547,10 @@
    },
    {
     "t": "txt",
-    "v": "Polyvalent"
+    "v": "Flexible"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "TPU"
    },
    {
@@ -11567,10 +11559,10 @@
    },
    {
     "t": "txt",
-    "v": "Flexible"
+    "v": "Technique"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "ABS"
    },
    {
@@ -11579,10 +11571,10 @@
    },
    {
     "t": "txt",
-    "v": "Technique"
+    "v": "Extérieur"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "ASA"
    },
    {
@@ -11591,10 +11583,10 @@
    },
    {
     "t": "txt",
-    "v": "Extérieur"
+    "v": "Chimique"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PP (Polypropylène)"
    },
    {
@@ -11603,14 +11595,10 @@
    },
    {
     "t": "txt",
-    "v": "Chimique"
+    "v": "Composite"
    },
    {
-    "t": "txt",
-    "v": "Matériaux FDM composites & haute performance"
-   },
-   {
-    "t": "txt",
+    "t": "h3",
     "v": "PA12-CF"
    },
    {
@@ -11622,7 +11610,7 @@
     "v": "Composite"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA12-GF"
    },
    {
@@ -11631,10 +11619,10 @@
    },
    {
     "t": "txt",
-    "v": "Composite"
+    "v": "Haute T°"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PAHT-CF"
    },
    {
@@ -11646,7 +11634,7 @@
     "v": "Haute T°"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PPS-CF"
    },
    {
@@ -11655,10 +11643,10 @@
    },
    {
     "t": "txt",
-    "v": "Haute T°"
+    "v": "Premium"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PEEK / PEEK-CF / PEEK-GF"
    },
    {
@@ -11670,7 +11658,7 @@
     "v": "Premium"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PEKK / PEKK-CF / PEKK-GF"
    },
    {
@@ -11679,23 +11667,15 @@
    },
    {
     "t": "txt",
-    "v": "Premium"
+    "v": "Certifié"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "Ultem (PEI)"
    },
    {
     "t": "p",
     "v": "Haute performance, tenue au feu certifiée UL94-V0, résistance chimique. Grade aérospatial. Certifié FAR selon grade."
-   },
-   {
-    "t": "txt",
-    "v": "Certifié"
-   },
-   {
-    "t": "txt",
-    "v": "SLS"
    },
    {
     "t": "txt",
@@ -11711,11 +11691,11 @@
    },
    {
     "t": "txt",
-    "v": "SLS — Selective Laser Sintering"
+    "v": "Frittage laser sélectif de poudre polyamide. La poudre agit comme support naturel — aucun support à retirer. Pièces quasi-isotropes avec d'excellentes propriétés mécaniques dans toutes les directions."
    },
    {
     "t": "txt",
-    "v": "Frittage laser sélectif de poudre polyamide. La poudre agit comme support naturel — aucun support à retirer. Pièces quasi-isotropes avec d'excellentes propriétés mécaniques dans toutes les directions."
+    "v": "Points forts"
    },
    {
     "t": "txt",
@@ -11735,6 +11715,10 @@
    },
    {
     "t": "txt",
+    "v": "Limites"
+   },
+   {
+    "t": "txt",
     "v": "Aspect de surface légèrement granuleux (teinte ou imprégnation possible)"
    },
    {
@@ -11747,7 +11731,7 @@
    },
    {
     "t": "txt",
-    "v": "PA12 PA12-GF PA11 PA11-CF PA11-ESD PA2210 FR PA12 Alimentaire TPU 88A"
+    "v": "PA12 · PA12-GF · PA11 · PA11-CF · PA11-ESD · PA2210 FR · PA12 Alimentaire · TPU 88A"
    },
    {
     "t": "kv",
@@ -11756,10 +11740,10 @@
    },
    {
     "t": "txt",
-    "v": "Matériaux SLS disponibles"
+    "v": "Standard"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "Nylon PA12"
    },
    {
@@ -11768,10 +11752,10 @@
    },
    {
     "t": "txt",
-    "v": "Standard"
+    "v": "Composite"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA12-GF"
    },
    {
@@ -11780,10 +11764,10 @@
    },
    {
     "t": "txt",
-    "v": "Composite"
+    "v": "Biosourcé"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA11"
    },
    {
@@ -11792,10 +11776,10 @@
    },
    {
     "t": "txt",
-    "v": "Biosourcé"
+    "v": "Composite"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA11-CF"
    },
    {
@@ -11804,10 +11788,10 @@
    },
    {
     "t": "txt",
-    "v": "Composite"
+    "v": "ESD"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA11-ESD"
    },
    {
@@ -11816,10 +11800,10 @@
    },
    {
     "t": "txt",
-    "v": "ESD"
+    "v": "Ignifuge"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA2210 FR"
    },
    {
@@ -11828,10 +11812,10 @@
    },
    {
     "t": "txt",
-    "v": "Ignifuge"
+    "v": "Alimentaire"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "PA12 Alimentaire"
    },
    {
@@ -11840,23 +11824,15 @@
    },
    {
     "t": "txt",
-    "v": "Alimentaire"
+    "v": "Flexible"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "TPU 88A (SLS)"
    },
    {
     "t": "p",
     "v": "Élastomère flexible fritté. Géométries flexibles complexes impossibles en FDM — lattices, structures alvéolaires, amortisseurs anatomiques."
-   },
-   {
-    "t": "txt",
-    "v": "Flexible"
-   },
-   {
-    "t": "txt",
-    "v": "RÉSINE"
    },
    {
     "t": "txt",
@@ -11872,11 +11848,11 @@
    },
    {
     "t": "txt",
-    "v": "Résine SLA / MSLA"
+    "v": "Polymérisation UV couche par couche. La reine de la précision — détails sub-millimétriques, surface quasi-injection, idéale pour le dentaire, la bijouterie et les prototypes visuels premium."
    },
    {
     "t": "txt",
-    "v": "Polymérisation UV couche par couche. La reine de la précision — détails sub-millimétriques, surface quasi-injection, idéale pour le dentaire, la bijouterie et les prototypes visuels premium."
+    "v": "Points forts"
    },
    {
     "t": "txt",
@@ -11896,6 +11872,10 @@
    },
    {
     "t": "txt",
+    "v": "Limites"
+   },
+   {
+    "t": "txt",
     "v": "Matériaux parfois fragiles aux chocs selon la résine"
    },
    {
@@ -11907,24 +11887,16 @@
     "v": "Volume de fabrication plus limité qu'en FDM ou SLS"
    },
    {
-    "t": "txt",
-    "v": "Grades disponibles"
-   },
-   {
-    "t": "txt",
-    "v": "Standard Castable Biocompatible Dentaire Haute T°"
-   },
-   {
     "t": "kv",
     "k": "Idéal pour",
     "v": "Bijouterie · Dentaire · Prototypes visuels · Masters fonderie · Pièces sub-millimétriques"
    },
    {
     "t": "txt",
-    "v": "Grades de résine disponibles"
+    "v": "Standard"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "Résine Standard"
    },
    {
@@ -11933,10 +11905,10 @@
    },
    {
     "t": "txt",
-    "v": "Standard"
+    "v": "Bijouterie"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "Résine Castable"
    },
    {
@@ -11945,10 +11917,10 @@
    },
    {
     "t": "txt",
-    "v": "Bijouterie"
+    "v": "Médical"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "Résine Biocompatible"
    },
    {
@@ -11957,23 +11929,15 @@
    },
    {
     "t": "txt",
-    "v": "Médical"
+    "v": "Haute T°"
    },
    {
-    "t": "txt",
+    "t": "h3",
     "v": "Résine Haute T°"
    },
    {
     "t": "p",
     "v": "Résistance thermique jusqu'à 200–220°C. Moules de thermoformage, inserts résistants à la chaleur, outillage."
-   },
-   {
-    "t": "txt",
-    "v": "Haute T°"
-   },
-   {
-    "t": "txt",
-    "v": "CNC"
    },
    {
     "t": "txt",
@@ -11989,11 +11953,11 @@
    },
    {
     "t": "txt",
-    "v": "Usinage CNC — Makera Carvera"
+    "v": "Technologie soustractive par fraisage. Notre Makera Carvera permet d'usiner plastiques techniques, bois et matériaux composites avec une précision mécanique inégalée. Complémentaire à l'impression 3D pour les finitions critiques."
    },
    {
     "t": "txt",
-    "v": "Technologie soustractive par fraisage. Notre Makera Carvera permet d'usiner plastiques techniques, bois et matériaux composites avec une précision mécanique inégalée. Complémentaire à l'impression 3D pour les finitions critiques."
+    "v": "Points forts"
    },
    {
     "t": "txt",
@@ -12013,6 +11977,10 @@
    },
    {
     "t": "txt",
+    "v": "Limites"
+   },
+   {
+    "t": "txt",
     "v": "Coût plus élevé pour les géométries complexes"
    },
    {
@@ -12025,20 +11993,16 @@
    },
    {
     "t": "txt",
-    "v": "Matériaux typiques"
+    "v": "Matériaux disponibles"
    },
    {
     "t": "txt",
-    "v": "POM Nylon Aluminium Bois Composites HDPE"
+    "v": "POM · Nylon · Aluminium · Bois · Composites · HDPE"
    },
    {
     "t": "kv",
     "k": "Idéal pour",
     "v": "Précision extrême · Matériau massif · Finitions critiques · Post-traitement impression 3D"
-   },
-   {
-    "t": "txt",
-    "v": "SYNTHÈSE"
    },
    {
     "t": "txt",
@@ -12155,10 +12119,6 @@
    },
    {
     "t": "txt",
-    "v": "CTA"
-   },
-   {
-    "t": "txt",
     "v": "Besoin d'un conseil?"
    },
    {
@@ -12168,10 +12128,6 @@
    {
     "t": "p",
     "v": "Décrivez votre application et vos contraintes — matériau, température, résistance, budget. Nous recommandons la meilleure combinaison technologie + matériau avec votre devis."
-   },
-   {
-    "t": "txt",
-    "v": "O&D Impression 3D · Welkenraedt · Province de Liège · Belgique · 0471 68 66 53"
    }
   ],
   "embeds": [
@@ -20954,7 +20910,7 @@
  },
  {
   "path": "post/simplifiez-vos-commandes-avec-un-service-impression-3d-sls",
-  "title": "Simplifiez vos commandes avec un service impression 3d sls",
+  "title": "Simplifiez vos commandes avec un service d’impression 3D SLS",
   "desc": "",
   "native": [
    {
@@ -21357,7 +21313,7 @@
  },
  {
   "path": "post/recevez-un-devis-impression-3d-rapide-avec-o-d",
-  "title": "Recevez un devis impression 3d rapide avec O&D",
+  "title": "Recevez un devis d’impression 3D rapide avec O&D",
   "desc": "",
   "native": [
    {
@@ -21691,7 +21647,7 @@
    },
    {
     "t": "p",
-    "v": "L’impression 3D peut être plus durable, à condition d’être utilisée intelligemment. En intégrant des pratiques responsables, elle peut devenir un atout pour l'environnement. Pense à explorer des solutions innovantes pour réduire ton empreinte écologique."
+    "v": "L’impression 3D peut être plus durable, à condition d’être utilisée intelligemment. En intégrant des pratiques responsables, elle peut devenir un atout pour l'environnement. Pensez à explorer des solutions innovantes pour réduire votre empreinte écologique."
    },
    {
     "t": "h2",
@@ -21703,7 +21659,7 @@
    },
    {
     "t": "p",
-    "v": "L'impression 3D est une technologie prometteuse. En l'utilisant de manière réfléchie, tu peux contribuer à un avenir plus vert. N'hésite pas à nous contacter pour en savoir plus sur nos services et comment nous pouvons t'aider à réaliser tes projets."
+    "v": "L'impression 3D est une technologie prometteuse. En l'utilisant de manière réfléchie, vous pouvez contribuer à un avenir plus vert. N'hésitez pas à nous contacter pour en savoir plus sur nos services et sur la façon dont nous pouvons vous aider à réaliser vos projets."
    }
   ],
   "embed": [],
@@ -23001,7 +22957,7 @@
  },
  {
   "path": "post/obtenez-un-devis-rapide-avec-o-d-impression-3d-devis-impression-3d-personnalisé",
-  "title": "Obtenez un devis rapide avec O&D impression 3D : devis impression 3d personnalisé",
+  "title": "Obtenez un devis rapide avec O&D impression 3D : devis d’impression 3D personnalisé",
   "desc": "",
   "native": [
    {
@@ -23834,7 +23790,7 @@
   "native": [
    {
     "t": "p",
-    "v": "L'impression 3D SLS (Selective Laser Sintering) est une technologie de pointe qui révolutionne la fabrication de pièces sur mesure. Tu envisages d’utiliser cette méthode pour tes projets professionnels ? Il est essentiel de comprendre les facteurs qui influencent le prix impression 3d sls. Ce guide te donnera toutes les clés pour maîtriser les coûts et optimiser tes investissements."
+    "v": "L'impression 3D SLS (Selective Laser Sintering) est une technologie de pointe qui révolutionne la fabrication de pièces sur mesure. Vous envisagez d’utiliser cette méthode pour vos projets professionnels ? Il est essentiel de comprendre les facteurs qui influencent le prix d’une impression 3D SLS. Ce guide vous donne toutes les clés pour maîtriser les coûts et optimiser vos investissements."
    },
    {
     "t": "h2",
@@ -23872,7 +23828,7 @@
    },
    {
     "t": "p",
-    "v": "Le prix d’une impression 3D SLS à l’heure est une donnée importante pour estimer ton budget. En général, il varie entre 50 € et 150 € par heure en Belgique. Ce tarif inclut :"
+    "v": "Le prix d’une impression 3D SLS à l’heure est une donnée importante pour estimer votre budget. En général, il varie entre 50 € et 150 € par heure en Belgique. Ce tarif inclut :"
    },
    {
     "t": "ul",
@@ -23889,7 +23845,7 @@
    },
    {
     "t": "p",
-    "v": "Il est conseillé de demander un devis précis à ton prestataire. Ainsi, tu éviteras les mauvaises surprises et pourras planifier ton projet sereinement."
+    "v": "Il est conseillé de demander un devis précis à votre prestataire. Ainsi, vous éviterez les mauvaises surprises et pourrez planifier votre projet sereinement."
    },
    {
     "t": "h2",
@@ -23897,21 +23853,21 @@
    },
    {
     "t": "p",
-    "v": "Pour maîtriser ton budget, il faut agir sur plusieurs leviers. Voici quelques conseils pratiques :"
+    "v": "Pour maîtriser votre budget, il faut agir sur plusieurs leviers. Voici quelques conseils pratiques :"
    },
    {
     "t": "ul",
     "v": [
-     "Optimise ton design Simplifie les formes inutiles. Moins de complexité signifie moins de temps d’impression et moins de matière consommée.",
+     "Optimisez votre design Simplifiez les formes inutiles. Moins de complexité signifie moins de temps d’impression et moins de matière consommée.",
      "Choisis le bon matériau Le nylon standard est souvent suffisant. Les matériaux techniques ou colorés coûtent plus cher.",
-     "Regroupe tes impressions Imprimer plusieurs pièces en une seule fois réduit le coût horaire.",
-     "Anticipe le post-traitement Certaines finitions sont coûteuses. Privilégie les options simples si elles répondent à tes besoins.",
+     "Regroupez vos impressions Imprimer plusieurs pièces en une seule fois réduit le coût horaire.",
+     "Anticipez le post-traitement Certaines finitions sont coûteuses. Privilégiez les options simples si elles répondent à vos besoins.",
      "Compare les offres En Belgique, plusieurs acteurs proposent des services d’impression 3D SLS. N’hésite pas à comparer les devis."
     ]
    },
    {
     "t": "p",
-    "v": "En appliquant ces astuces, tu pourras réduire significativement le coût impression 3d sls belgique sans sacrifier la qualité."
+    "v": "En appliquant ces astuces, vous pourrez réduire significativement le coût d’une impression 3D SLS en Belgique sans sacrifier la qualité."
    },
    {
     "t": "txt",
@@ -23919,7 +23875,7 @@
    },
    {
     "t": "h2",
-    "v": "Les avantages économiques de l’impression 3D SLS pour ton entreprise"
+    "v": "Les avantages économiques de l’impression 3D SLS pour votre entreprise"
    },
    {
     "t": "p",
@@ -23943,7 +23899,7 @@
    },
    {
     "t": "p",
-    "v": "Plus besoin de stocker des pièces, tu produis uniquement ce dont tu as besoin."
+    "v": "Plus besoin de stocker des pièces : vous produisez uniquement ce dont vous avez besoin."
    },
    {
     "t": "ul",
@@ -23967,7 +23923,7 @@
    },
    {
     "t": "p",
-    "v": "Ces avantages compensent souvent le prix unitaire plus élevé par rapport aux méthodes traditionnelles. En choisissant un partenaire fiable, tu maximises ton retour sur investissement."
+    "v": "Ces avantages compensent souvent le prix unitaire plus élevé par rapport aux méthodes traditionnelles. En choisissant un partenaire fiable, vous maximisez votre retour sur investissement."
    },
    {
     "t": "h2",
@@ -23995,7 +23951,7 @@
    },
    {
     "t": "p",
-    "v": "Le prestataire comprend mieux tes contraintes et attentes."
+    "v": "Le prestataire comprend mieux vos contraintes et vos attentes."
    },
    {
     "t": "ul",
@@ -24019,28 +23975,28 @@
    },
    {
     "t": "p",
-    "v": "Pour toutes ces raisons, O&D 3D souhaite devenir ton partenaire incontournable en impression 3D SLS. Leur expertise te garantit un service sur mesure, réactif et fiable."
+    "v": "Pour toutes ces raisons, O&D 3D souhaite devenir votre partenaire incontournable en impression 3D SLS. Notre expertise vous garantit un service sur mesure, réactif et fiable."
    },
    {
     "t": "h2",
-    "v": "Prépare-toi à maîtriser ton budget impression 3D SLS"
+    "v": "Préparez-vous à maîtriser votre budget d’impression 3D SLS"
    },
    {
     "t": "p",
-    "v": "Maintenant que tu connais les facteurs qui influencent le prix impression 3d sls, tu peux mieux planifier tes projets. N’oublie pas de :"
+    "v": "Maintenant que vous connaissez les facteurs qui influencent le prix d’une impression 3D SLS, vous pouvez mieux planifier vos projets. N’oubliez pas de :"
    },
    {
     "t": "ul",
     "v": [
-     "Définir précisément tes besoins",
+     "Définir précisément vos besoins",
      "Demander plusieurs devis détaillés",
-     "Optimiser ton design pour réduire les coûts",
+     "Optimiser votre design pour réduire les coûts",
      "Choisir un partenaire local et expérimenté"
     ]
    },
    {
     "t": "p",
-    "v": "L’impression 3D SLS est une opportunité formidable pour innover et produire des pièces techniques de qualité. En maîtrisant le coût, tu assures la réussite de tes projets et la compétitivité de ton entreprise."
+    "v": "L’impression 3D SLS est une opportunité formidable pour innover et produire des pièces techniques de qualité. En maîtrisant le coût, vous assurez la réussite de vos projets et la compétitivité de votre entreprise."
    },
    {
     "t": "p",
@@ -24048,7 +24004,7 @@
    },
    {
     "t": "p",
-    "v": "Tu es prêt à franchir le pas ? L’impression 3D SLS t’attend pour transformer tes idées en réalité. Ose l’innovation, maîtrise ton budget et donne vie à tes projets les plus ambitieux !"
+    "v": "Vous êtes prêt à franchir le pas ? L’impression 3D SLS vous attend pour transformer vos idées en réalité. Osez l’innovation, maîtrisez votre budget et donnez vie à vos projets les plus ambitieux !"
    },
    {
     "t": "txt",
@@ -24194,5 +24150,58 @@
   "date": "2026-04-11T17:06:38.073Z",
   "image": "https://static.wixstatic.com/media/a52055_48483726f8af4e83a8809d287c7b94ab~mv2.jpg/v1/fill/w_1119,h_2000,al_c,q_90,usm_0.66_1.00_0.01/a52055_48483726f8af4e83a8809d287c7b94ab~mv2.jpg",
   "blog": true
+ },
+ {
+  "path": "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure",
+  "title": "Une pièce de réglage imprimée en 3D pour des machines de mesure | O&D Impression 3D",
+  "desc": "Pour un fabricant de mécanique de précision, nous avons imprimé en 3D une pièce qui sert à régler ses machines de mesure équipées d’un palpeur Renishaw.",
+  "native": [
+   {
+    "t": "h1",
+    "v": "Une pièce de réglage imprimée en 3D pour des machines de mesure"
+   },
+   {
+    "t": "p",
+    "v": "Un fabricant de mécanique de précision nous a confié une pièce un peu particulière : une pièce qui sert à régler ses machines de mesure. Le projet est couvert par la confidentialité : nous ne citons donc pas le nom du client."
+   },
+   {
+    "t": "h2",
+    "v": "À quoi sert cette pièce ?"
+   },
+   {
+    "t": "p",
+    "v": "Dans un atelier de mécanique de précision, les pièces sont contrôlées sur des machines de mesure équipées d’un palpeur, ici une tête Renishaw. Avant de contrôler les pièces de production, le technicien doit régler la machine."
+   },
+   {
+    "t": "p",
+    "v": "Cette pièce sert à ces réglages. Le technicien peut préparer et vérifier son réglage sur elle, sans immobiliser une vraie pièce de production."
+   },
+   {
+    "t": "h2",
+    "v": "Pourquoi l’impression 3D ?"
+   },
+   {
+    "t": "p",
+    "v": "Une pièce de réglage n’est pas vendue : elle doit simplement être disponible vite et avoir la bonne forme. L’impression 3D s’y prête bien : pas d’outillage à fabriquer, une pièce unique possible, et des formes qu’un usinage rendrait longues ou coûteuses."
+   },
+   {
+    "t": "h2",
+    "v": "Vous avez un besoin similaire ?"
+   },
+   {
+    "t": "p",
+    "v": "Pièces de réglage, gabarits de contrôle, supports de mesure ou montages d’atelier : envoyez-nous votre fichier 3D, un plan ou même une photo. Nous vous répondons sous 24 h avec une solution et un devis."
+   }
+  ],
+  "embed": [],
+  "date": "2026-12-03T09:00:00.000Z",
+  "image": "",
+  "blog": true,
+  "cover": {
+   "src": "static/img/blog/piece-reglage-machine-mesure",
+   "w": 726,
+   "h": 339,
+   "alt": "Pièce de réglage imprimée en 3D, posée sous le palpeur Renishaw d’une machine de mesure"
+  }
  }
 ]
