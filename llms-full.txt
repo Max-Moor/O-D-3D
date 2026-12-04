@@ -323,6 +323,15 @@ Ouvrir la fiche → Projet
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
+À lire sur ce sujet
+Article
+
+#### Résine vs FDM : quelle technologie d’impression 3D choisir ?
+Lire → Article
+
+#### Pièces Audi S3 en impression 3D
+Lire →
+
 Prochaine étape
 
 ### Une pièce à fabriquer ?
@@ -332,12 +341,12 @@ Devis instantané → Demande personnalisée →
 
 ---
 
-# Impression 3D grand format
+# Impression 3D grand format et grande dimension
 URL : https://www.od3d.be/services/impression-3d-grand-format
 
 Grand Format · Volume jusqu'à 1m³
 
-## Impression 3D grand format
+## Impression 3D grand format et grande dimension
 Maquettes architecturales à grande échelle, prototypes industriels surdimensionnés, décors et installations, notre équipement grand format repousse les limites de ce qu'on peut imprimer.
 1m³Volume de fabrication
 1000mmLongueur max. en une passe
@@ -460,6 +469,15 @@ Ouvrir la fiche → Fiche
 #### Scan 3D Belgique
 Service de scan 3D en Belgique : numérisation haute précision ±0.05mm, rétroconception et archivage numérique. Atelier Welkenraedt, province de Liège.
 Ouvrir la fiche →
+
+À lire sur ce sujet
+Article
+
+#### Impression 3D grand format : ce qu’il faut savoir
+Lire → Article
+
+#### Coffrets électriques impression 3D
+Lire →
 
 Prochaine étape
 
@@ -636,6 +654,18 @@ Ouvrir la fiche → Fiche
 #### Modélisation 3D & CAO sur Mesure Belgique
 Service de modélisation 3D en Belgique : conception CAO sur-mesure, de l'esquisse au fichier imprimable en 48h. 3 révisions incluses. Welkenraedt…
 Ouvrir la fiche →
+
+À lire sur ce sujet
+Article
+
+#### Impression 3D pour l’industrie : quels avantages concrets ?
+Lire → Article
+
+#### Quand choisir le PEEK plutôt que l’ABS ?
+Lire → Article
+
+#### Impression 3D grand format : ce qu’il faut savoir
+Lire →
 
 Prochaine étape
 
@@ -842,6 +872,12 @@ Matériau SLM
 
 Voir la fiche →
 
+À lire sur ce sujet
+Article
+
+#### Gravure laser sur métal en Belgique : applications et possibilités
+Lire →
+
 Prochaine étape
 
 ### Une pièce à fabriquer ?
@@ -998,6 +1034,18 @@ Ce processus est inclus dans notre tarif standard. Pour les pièces nécessitant
 #### Résine et secteurs réglementés
 Pour les applications médicales et dentaires, nous utilisons exclusivement des résines certifiées biocompatibles (classe IIa). Ces résines font l'objet de fiches de données de sécurité et de certifications que nous pouvons fournir sur demande pour vos dossiers de conformité réglementaire.
 Pour la bijouterie et la fonderie, nos résines castables présentent un taux de cendres inférieur à 0.01%, compatible avec toutes les fonderies professionnelles européennes. Nous pouvons fournir les fiches techniques fabricant pour validation par votre fondeur.
+
+À lire sur ce sujet
+Article
+
+#### Résine vs FDM : quelle technologie d’impression 3D choisir ?
+Lire → Article
+
+#### Maquettes Infrabel 3D précision
+Lire → Article
+
+#### Devis impression 3D en ligne Belgique
+Lire →
 
 Prochaine étape
 
@@ -1206,6 +1254,18 @@ Notre technicien analyse votre fichier avant production et vous signale tout poi
 La chambre SLS peut contenir plusieurs dizaines de pièces simultanément. Plus la chambre est bien remplie, plus le coût unitaire ést faible. Pour les clients ayant plusieurs références à produire, nous optimisons le placement des pièces dans la chambre pour maximiser la densité de fabrication et minimiser le coût par pièce.
 Cette optimisation peut représenter une économie de 20 à 40% par rapport à des impressions individuelles. Contactez-nous avec l'ensemble de vos références pour un devis guichet unique optimisé.
 
+À lire sur ce sujet
+Article
+
+#### Comprendre la technologie SLS fonctionnement étapes applications avantages et limites
+Lire → Article
+
+#### Services d'impression 3D SLS en ligne pour la Belgique : votre allié pour des pièces sur mesure
+Lire → Article
+
+#### Prix impression 3D SLS en province de Liège
+Lire →
+
 Prochaine étape
 
 ### Une pièce à fabriquer ?
@@ -1341,6 +1401,12 @@ Ouvrir la fiche → Fiche
 #### Scan 3D Belgique
 Service de scan 3D en Belgique : numérisation haute précision ±0.05mm, rétroconception et archivage numérique. Atelier Welkenraedt, province de Liège.
 Ouvrir la fiche →
+
+À lire sur ce sujet
+Article
+
+#### Maquettes Infrabel 3D précision
+Lire →
 
 Prochaine étape
 
@@ -1479,6 +1545,18 @@ Ouvrir la fiche → Fiche
 #### Scan 3D Belgique
 Service de scan 3D en Belgique : numérisation haute précision ±0.05mm, rétroconception et archivage numérique. Atelier Welkenraedt, province de Liège.
 Ouvrir la fiche →
+
+À lire sur ce sujet
+Article
+
+#### Comprendre la technologie SLS fonctionnement étapes applications avantages et limites
+Lire → Article
+
+#### Simplifiez vos commandes avec un service d’impression 3D SLS
+Lire → Article
+
+#### 200 wagons miniatures imprimés en 3D pour l'attraction Loup Garou de Walibi
+Lire →
 
 Prochaine étape
 
@@ -1619,6 +1697,18 @@ Ouvrir la fiche → Fiche
 Service de modélisation 3D en Belgique : conception CAO sur-mesure, de l'esquisse au fichier imprimable en 48h. 3 révisions incluses. Welkenraedt…
 Ouvrir la fiche →
 
+À lire sur ce sujet
+Article
+
+#### Prix impression 3D SLS en province de Liège
+Lire → Article
+
+#### Sculpture PLA impression 3D à Welkenraedt
+Lire → Article
+
+#### Devis impression 3D en ligne Belgique
+Lire →
+
 Prochaine étape
 
 ### Une pièce à fabriquer ?
@@ -1628,12 +1718,12 @@ Devis instantané → Demande personnalisée →
 
 ---
 
-# Rétroconception Reverse Engineering
+# Rétroconception et reverse engineering
 URL : https://www.od3d.be/services/retroconception-reverse-engineering
 
 Reverse Engineering · Pièces obsolètes
 
-## Rétroconception Reverse Engineering
+## Rétroconception et reverse engineering
 Machine arrêtée, pièce discontinuée, plan perdu ? Nous scannons, modélisons et reproduisons fidèlement n'importe quelle pièce, même sans documentation d'origine.
 72hDélai typique
 ±0.05mmFidélité de scan
@@ -1757,6 +1847,12 @@ Ouvrir la fiche → Fiche
 Service de scan 3D en Belgique : numérisation haute précision ±0.05mm, rétroconception et archivage numérique. Atelier Welkenraedt, province de Liège.
 Ouvrir la fiche →
 
+À lire sur ce sujet
+Article
+
+#### Coffrets électriques impression 3D
+Lire →
+
 Prochaine étape
 
 ### Une pièce à fabriquer ?
@@ -1766,12 +1862,12 @@ Devis instantané → Demande personnalisée →
 
 ---
 
-# Scan 3D en Belgique
+# Scan 3D et numérisation 3D en Belgique
 URL : https://www.od3d.be/services/scan-3d
 
 Numérisation 3D · Précision ±0.05mm
 
-## Scan 3D en Belgique
+## Scan 3D et numérisation 3D en Belgique
 Transformez n'importe quelle pièce physique en modèle 3D numérique exploitable. Rétroconception, copie conforme, archivage ou modification, la numérisation ouvre toutes les possibilités.
 ±0.05mmPrécision scanner
 STL/STEPFormats livrés

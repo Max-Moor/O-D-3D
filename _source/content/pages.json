@@ -2131,7 +2131,7 @@
    },
    {
     "t": "h1",
-    "v": "Scan 3D en Belgique"
+    "v": "Scan 3D et numérisation 3D en Belgique"
    },
    {
     "t": "p",
@@ -2673,7 +2673,7 @@
    },
    {
     "t": "h1",
-    "v": "Rétroconception Reverse Engineering"
+    "v": "Rétroconception et reverse engineering"
    },
    {
     "t": "p",
@@ -2947,7 +2947,7 @@
    },
    {
     "t": "h1",
-    "v": "Impression 3D grand format"
+    "v": "Impression 3D grand format et grande dimension"
    },
    {
     "t": "p",
@@ -20405,14 +20405,6 @@
    },
    {
     "t": "p",
-    "v": "Pour refuser et empêcher que vos données soient utilisées par Google Analytics sur tous les sites Web, consultez les instructions suivantes :"
-   },
-   {
-    "t": "p",
-    "v": "https://tools.google.com/dlpage/gaoptout?hl=fr"
-   },
-   {
-    "t": "p",
     "v": "Il se peut que nous modifiions cette politique en matière de cookies. Nous vous encourageons à consulter régulièrement cette page pour obtenir les dernières informations sur les cookies."
    }
   ],
@@ -20519,6 +20511,10 @@
    },
    {
     "t": "p",
+    "v": "Responsable du traitement : O&D Impression 3D, Owen Schimmenti (BCE BE 0791.876.029), Rue du Thier 17 A1, 4837 Baelen, Belgique, o.d3dindustrie@gmail.com."
+   },
+   {
+    "t": "p",
     "v": "Cette politique de confidentialité ne s'applique qu'aux renseignements recueillis par le présent site, bien que ce dernier puisse contenir des liens vers d'autres sites externes. Vous comprenez bien que nous ne pouvons vous garantir que ces sites appliquent la même politique que nous en matière de respect de la vie privée, c'est pourquoi nous vous engageons à prendre connaissance des politiques de confidentialité des sites web que vous seriez amené(e) à visiter à partir de celui-ci avant de remettre vos données personnelles."
    },
    {
@@ -20535,11 +20531,11 @@
    },
    {
     "t": "p",
-    "v": "Lorsque vous visitez un site internet, vous demeurez anonyme. Les informations collectées au cours de votre navigations servent à analyser votre comportement sur ce site et l'usage que vous en avez afin d'améliorer votre expérience utilisateur."
+    "v": "Ce site ne mesure pas votre navigation : il n'utilise ni outil de statistiques de visite, ni cookie publicitaire. Vous restez anonyme tant que vous ne remplissez pas un formulaire."
    },
    {
     "t": "p",
-    "v": "Les autres données personnelles que nous collectons, tels que vos nom, prénom, adresse postale, numéro de téléphone ou adresse mail, ne sont collectées que si vous acceptez de nous les fournir, par exemple lorsque vous adhérez à notre newsletter, dans le cadre de la gestion de votre demande de devis ou si vous souhaitez être recontacté(e)."
+    "v": "Les données personnelles que nous collectons (nom, prénom, adresse, numéro de téléphone, adresse e-mail, société, description de votre projet et fichiers joints) ne sont collectées que si vous nous les transmettez via le formulaire de contact, le quiz matière ou par e-mail, pour le traitement de votre demande de devis ou si vous souhaitez être recontacté(e)."
    },
    {
     "t": "p",
@@ -20556,8 +20552,7 @@
    {
     "t": "ul",
     "v": [
-     "Gestion de la relation client (devis, commande, achat, demande de renseignements …)",
-     "Suivre notre information (newsletter, …)"
+     "Gestion de la relation client (devis, commande, achat, demande de renseignements …)"
     ]
    },
    {
@@ -20570,7 +20565,7 @@
    },
    {
     "t": "p",
-    "v": "Nous pouvons être amenés à les transférer à des tiers tels que notre prestataire informatique, notre hébergeur, … Nous vous garantissons cependant qu'elles seront transférées selon un protocole sécurisé et traitées par ces derniers avec le plus grand soin et le maximum de sécurité."
+    "v": "Pour fonctionner, nous faisons appel à des prestataires qui traitent ces données pour notre compte : Cloudflare (hébergement du site et des formulaires), Resend (envoi des e-mails de demande) et Google (messagerie Gmail sur laquelle nous recevons vos demandes). Vos données ne sont ni vendues ni cédées à des tiers à des fins commerciales."
    },
    {
     "t": "h2",
@@ -20578,11 +20573,11 @@
    },
    {
     "t": "p",
-    "v": "Vous avez le droit de ne pas vouloir nous communiquer de données personnelles. Dans ce cas, vous pourrez naviguer sur ce site, cependant vous n'aurez pas accès à l'ensemble de ses fonctionnalités (adhérer à la newsletter par exemple, demander à être recontacté(e), …)"
+    "v": "Vous avez le droit de ne pas vouloir nous communiquer de données personnelles. Dans ce cas, vous pourrez naviguer sur ce site, mais vous ne pourrez pas nous envoyer de demande via les formulaires (vous pouvez toujours nous appeler)."
    },
    {
     "t": "p",
-    "v": "Vous avez un droit d'accès, de correction et de retrait de vos données personnelles. Vous pouvez exercer ce droit, par exemple en les mettant à jour, en nous demandant de les rectifier, de les compléter, de les mettre à jour, de les verrouiller ou en nous demandant à ce que vos renseignements ne figurent plus sur notre liste de diffusion, en nous contactant à l'adresse suivante o.d3dindustrie@gmail.com et en joignant à votre demande une copie d'une pièce d'identité en cours de validité (carte d'identité, passeport ou permis de conduire)."
+    "v": "Vous avez un droit d'accès, de rectification et d'effacement de vos données personnelles. Vous pouvez exercer ce droit, par exemple en nous demandant de les rectifier, de les compléter, de les mettre à jour ou de les supprimer, en nous contactant à l'adresse o.d3dindustrie@gmail.com. Nous pourrons vous demander de justifier de votre identité."
    },
    {
     "t": "p",
@@ -24153,7 +24148,7 @@
  },
  {
   "path": "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure",
-  "title": "Une pièce de réglage imprimée en 3D pour des machines de mesure | O&D Impression 3D",
+  "title": "Une pièce de réglage imprimée en 3D pour des machines de mesure | O&D",
   "desc": "Pour un fabricant de mécanique de précision, nous avons imprimé en 3D une pièce qui sert à régler ses machines de mesure équipées d’un palpeur Renishaw.",
   "native": [
    {

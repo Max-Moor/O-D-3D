@@ -152,7 +152,7 @@ NICE = {"comparateur-materiaux/fdm-sls-resine": "FDM vs SLS vs SLA", "supermaker
         "pla": "PLA", "petg": "PETG", "abs": "ABS", "asa": "ASA", "tpu": "TPU", "pp": "PP", "bambu-lab-h2c": "Bambu Lab H2C", "bambu-lab-x1c": "Bambu Lab X1C",
         "prusa-core-one": "Prusa Core One", "modix-big-meter": "Modix Big Meter", "intamsys-funmat-ht": "INTAMSYS Funmat HT", "anycubic-photon-m7-max": "Anycubic Photon M7 Max",
         "makera-carvera": "Makera Carvera", "tooldance-x1-cnc": "ToolDance X1", "scanner-3devok-mt": "Scanner 3DeVOK MT", "xtool-f1": "xTool F1",
-        "services/impression-3d-sls": "Impression 3D SLS", "services/impression-3d-fdm": "Impression 3D FDM", "services/impression-3d-resine": "Impression 3D SLA", "services/impression-3d-metal": "Impression 3D métal", "services/usinage-cnc": "Usinage CNC", "snowx-snowpod": "SnowX SnowPod", "metal-inox-316l": "Inox 316L"}
+        "services/impression-3d-sls": "Impression 3D SLS", "services/impression-3d-fdm": "Impression 3D FDM", "services/impression-3d-resine": "Impression 3D résine SLA", "services/impression-3d-metal": "Impression 3D métal", "services/usinage-cnc": "Usinage CNC", "snowx-snowpod": "SnowX SnowPod", "metal-inox-316l": "Inox 316L"}
 _old_label = label
 def label(p):
     s = p["path"].split("/", 1)[-1]
@@ -397,7 +397,7 @@ def gen_eco(tk):
     if p["native"] or p["embed"]:
         m = build_model(p); m["sections"] = [x for x in m["sections"] if not any(b["t"] == "faq" for b in x["items"])]
         out += more_details(m)
-    out += cta(d)
+    out += related_posts_block(d, t["url"]) + cta(d)
     write(t["url"], head(t["url"], d, p["title"], p["desc"], faq_ld(p)) + chrome(t["url"], d) + out + footer(d))
 
 def tech_picker(depth):

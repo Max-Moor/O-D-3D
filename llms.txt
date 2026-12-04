@@ -15,7 +15,7 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 
 - [Fabrication additive en Belgique](https://www.od3d.be/services/fabrication-additive): Fabrication additive en Belgique : FDM, SLA, SLS pour pièces industrielles sans outillage. Atelier à Welkenraedt, province de Liège. Devis sous 24h.
 - [Impression 3D FDM](https://www.od3d.be/services/impression-3d-fdm): Impression 3D FDM à Welkenraedt (Liège) : prototypes, pièces techniques et grandes pièces, du PLA au PEEK et à l'ULTEM. Devis sous 24 h.
-- [Impression 3D grand format](https://www.od3d.be/services/impression-3d-grand-format): Impression 3D grand format et grande dimension en Belgique : pièces jusqu'à 1 m, maquettes, prototypes industriels, assemblage multi-sections.
+- [Impression 3D grand format et grande dimension](https://www.od3d.be/services/impression-3d-grand-format): Impression 3D grand format et grande dimension en Belgique : pièces jusqu'à 1 m, maquettes, prototypes industriels, assemblage multi-sections.
 - [Impression 3D industrielle en Belgique](https://www.od3d.be/services/impression-3d-industrielle-belgique): Impression 3D industrielle en Belgique : pièces techniques, prototypes et séries pour entreprises. Tolérance ±0,1 mm, matériaux d'ingénierie, livraison Europe.
 - [Impression 3D à Liège](https://www.od3d.be/services/impression-3d-liege): Impression 3D à Liège et province : O&D Impression 3D, atelier basé à Welkenraedt. Réponse sous 24h. FDM, résine, SLS pour particuliers et entreprises.
 - [Impression 3D métal](https://www.od3d.be/services/impression-3d-metal): Impression 3D métal à Welkenraedt (Liège) : pièces en inox 316L par fusion laser (SLM), formes complexes, pièces uniques et petites séries. Devis sous 24 h.
@@ -25,8 +25,8 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 - [Modélisation 3D sur-mesure](https://www.od3d.be/services/modelisation-3d): Modélisation 3D et conception CAO sur mesure en Belgique : de l'esquisse au fichier imprimable en 48 h, 3 révisions incluses. Atelier à Welkenraedt (Liège).
 - [Production en petite série](https://www.od3d.be/services/production-petite-serie): Production en petite série par impression 3D en Belgique : de 10 à 500 pièces identiques, contrôle qualité et prix dégressifs. Atelier à Welkenraedt (Liège).
 - [Prototypage rapide en Belgique](https://www.od3d.be/services/prototypage-rapide): Prototypage rapide en Belgique : de l'idée au prototype fonctionnel, matériaux d'ingénierie. Atelier à Welkenraedt, province de Liège.
-- [Rétroconception Reverse Engineering](https://www.od3d.be/services/retroconception-reverse-engineering): Rétroconception 3D en Belgique : reproduisez des pièces obsolètes ou cassées par scan et modélisation CAO. Sans plan d'origine. Atelier Welkenraedt, Liège.
-- [Scan 3D en Belgique](https://www.od3d.be/services/scan-3d): Service de scan 3D et de numérisation en Belgique : précision ±0,05 mm, rétroconception, contrôle et archivage numérique. Atelier à Welkenraedt (Liège).
+- [Rétroconception et reverse engineering](https://www.od3d.be/services/retroconception-reverse-engineering): Rétroconception 3D en Belgique : reproduisez des pièces obsolètes ou cassées par scan et modélisation CAO. Sans plan d'origine. Atelier Welkenraedt, Liège.
+- [Scan 3D et numérisation 3D en Belgique](https://www.od3d.be/services/scan-3d): Service de scan 3D et de numérisation 3D en Belgique : précision ±0,05 mm, rétroconception, contrôle et archivage numérique. Atelier à Welkenraedt (Liège).
 - [Usinage CNC](https://www.od3d.be/services/usinage-cnc): Usinage CNC à Welkenraedt (Liège) : aluminium, laiton, cuivre, bronze, titane, POM, Ertalon. Pièces précises à l'unité ou en petite série.
 
 ## Machines de l'atelier
@@ -155,5 +155,5 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 
 ## Optional
 
-- [Impression 3D& usinage CNC](https://www.od3d.be/): Service d'impression 3D SLS, FDM et SLA et d'usinage CNC en Belgique, à Welkenraedt (Liège). Prototypes, pièces techniques et petites séries. Devis sous 24 h.
+- [Impression 3D& usinage CNC](https://www.od3d.be/): Service d'impression 3D à la demande : SLS, FDM, SLA et usinage CNC à Welkenraedt, près de Liège. Prototypes, pièces techniques et petites séries. Devis sous 24 h.
 - [Plan du site](https://www.od3d.be/sitemap.xml): toutes les pages et leurs versions linguistiques

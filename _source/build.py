@@ -551,7 +551,7 @@ def gen_generic(p):
         others = [x for x in pool if x["path"] != p["path"]][:6]
         if others:
             sib = f'<section style="padding-top:30px"><div class="wrap"><div class="sec-no">À voir aussi</div>{hub_grid(d, others, "Fiche")}</div></section>'
-    body = page_hero(p, d, m) + hub + render_sections(m) + (events_section(d) if p["path"] == "a-propos" else "") + sib + (quiz_band(d, "Encore un doute entre deux matières ?") if p["path"].startswith("comparateur-materiaux/") or p["path"] in ("technologies-materiaux-impression-3d", "filaments", "comparatif-matériaux-3d") else "") + cta(d)
+    body = page_hero(p, d, m) + hub + render_sections(m) + (events_section(d) if p["path"] == "a-propos" else "") + sib + (related_posts_block(d, p["path"]) if p["path"].startswith("services/") else "") + (quiz_band(d, "Encore un doute entre deux matières ?") if p["path"].startswith("comparateur-materiaux/") or p["path"] in ("technologies-materiaux-impression-3d", "filaments", "comparatif-matériaux-3d") else "") + cta(d)
     write(p["path"], head(p["path"], d, p["title"], p["desc"], faq_ld(p)) + chrome(p["path"], d) + body + footer(d))
 
 def figure(depth, c, caption="", more="", lazy=True, cls="photo-fig"):
@@ -570,6 +570,41 @@ def strip_excerpts(p, blocks):
         if 60 <= len(v) <= 240 and v[-1] not in ".!?:»)…" and any(v[:70] in o for o in others): blocks.pop(); continue
         break
     return blocks
+
+# maillage interne : articles <-> pages de service, selon les sujets réellement traités dans l'article
+SVC_KW = {
+ "services/impression-3d-sls": ["SLS", "frittage"], "services/impression-3d-fdm": ["FDM", "filament"],
+ "services/impression-3d-resine": ["résine", "SLA", "stéréolithographie"], "services/impression-3d-metal": ["métal", "SLM"],
+ "services/usinage-cnc": ["CNC", "usinage CNC"], "services/scan-3d": ["scan 3D", "scanner", "numérisation"],
+ "services/retroconception-reverse-engineering": ["rétroconception", "reverse engineering", "pièce cassée", "reproduction"],
+ "services/modelisation-3d": ["modélisation", "CAO"], "services/prototypage-rapide": ["prototype", "prototypage"],
+ "services/production-petite-serie": ["petite série", "petites séries"], "services/impression-3d-grand-format": ["grand format", "grande dimension"],
+ "services/impression-3d-industrielle-belgique": ["industrie", "industriel"],
+}
+def _kw_score(text, title, kws):
+    n = 0
+    for k in kws:
+        pat = re.compile(r"(?<![\w-])" + re.escape(k) + r"(?![\w-])", 0 if k.isupper() else re.I)
+        n += len(pat.findall(text)) + 3 * len(pat.findall(title))
+    return n
+_REL = {}
+def _rel_scores():
+    if not _REL:
+        for x in POSTS:
+            txt = _ptext(x)
+            _REL[x["path"]] = {sv: _kw_score(txt, x["title"], kw) for sv, kw in SVC_KW.items() if sv in BY}
+    return _REL
+def services_for_post(p, n=4):
+    sc = _rel_scores().get(p["path"], {})
+    return [BY[sv] for sv, v in sorted(sc.items(), key=lambda kv: -kv[1]) if v >= 2][:n]
+def posts_for_service(path, n=3):
+    rows = [(v.get(path, 0), x) for x in POSTS for v in [_rel_scores()[x["path"]]]]
+    return [x for v, x in sorted(rows, key=lambda r: (-r[0], r[1].get("date", "")), reverse=False) if v >= 2][:n]
+def related_posts_block(d, path):
+    ps = posts_for_service(path)
+    if not ps: return ""
+    return ('<section style="padding-top:10px"><div class="wrap"><div class="sec-no">À lire sur ce sujet</div><div class="grid g3">' + "".join(
+        f'<a class="panel spot lcard rv" href="{rel(d, x["path"])}"><span class="k">Article</span><h3>{E(x["title"].split(" | ")[0])}</h3><span class="go">Lire →</span></a>' for x in ps) + '</div></div></section>')
 def gen_post(p):
     d = depth_of(p["path"]); m = build_model(p)
     date = p.get("date", "")[:10]
@@ -593,7 +628,9 @@ def gen_post(p):
     rel_ = ('<section style="padding-top:10px"><div class="wrap"><div class="sec-no">À lire aussi</div><div class="grid g3">' + "".join(
         f'<a class="panel spot lcard rv" href="{rel(d, x["path"])}"><span class="k">{x.get("date","")[:10] or "Article"}</span><h3>{E(x["title"].split(" | ")[0])}</h3><p>{E(short(x["desc"], 120))}</p><span class="go">Lire →</span></a>' for x in more) +
         f'</div><p style="margin-top:1.4rem"><a class="btn btn-g" href="{rel(d, "actualites")}">Tous les articles <span class="a">→</span></a></p></div></section>')
-    body = hero + f'<section><div class="wrap"><article class="prose">{"".join(content)}</article></div></section>' + rel_ + cta(d)
+    svs = services_for_post(p)
+    svc_ = ('<section style="padding-top:0"><div class="wrap"><div class="sec-no">Nos services liés</div><div class="chips">' + "".join(f'<a class="chip chip-link" href="{rel(d, x["path"])}">{E(label(x))}</a>' for x in svs) + '</div></div></section>') if svs else ""
+    body = hero + f'<section><div class="wrap"><article class="prose">{"".join(content)}</article></div></section>' + svc_ + rel_ + cta(d)
     write(p["path"], head(p["path"], d, p["title"], p["desc"], ld) + chrome(p["path"], d) + body + footer(d))
 
 def gen_blog_index():
@@ -708,7 +745,7 @@ def gen_home():
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Outils</div><h2>Préparer votre projet</h2></div></div><div class="grid g4">{tools}</div></div></section>
 '''
     m = build_model(p) if p.get("native") is not None else None
-    write("", head("", d, "O&D Impression 3D | Impression 3D SLS, FDM & CNC à Liège", "Impression 3D SLS, FDM et SLA, usinage CNC et scan 3D à Welkenraedt (Liège). Prototypes, pièces techniques et petites séries. Devis sous 24 h.").replace("</head>", '<link rel="preload" as="image" href="static/video/atelier-od3d-poster.webp" fetchpriority="high"></head>', 1) + chrome("", d) + hero + secs + cta(d) + footer(d))
+    write("", head("", d, "Impression 3D industrielle en Belgique – Liège | O&D", "Service d'impression 3D à la demande : SLS, FDM, SLA et usinage CNC à Welkenraedt, près de Liège. Prototypes, pièces techniques et petites séries. Devis sous 24 h.").replace("</head>", '<link rel="preload" as="image" href="static/video/atelier-od3d-poster.webp" fetchpriority="high"></head>', 1) + chrome("", d) + hero + secs + cta(d) + footer(d))
 
 def gen_app(path, title, desc, h1, lead, src, height=1100):
     d = depth_of(path); p = {"path": path, "desc": desc}
