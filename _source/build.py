@@ -699,6 +699,29 @@ def brief_section(d):
             '<p class="lead">Les informations essentielles sur notre atelier, en un coup d\'œil.</p></div>' + body + '</div></section>'
             '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>')
 
+
+# avis Google réels (repris du site Wix, initiales uniquement) — note et nombre d'avis à tenir à jour
+GPLACE = "ChIJ7ReL9RePwEcRx-Sx6hBoSUs"
+REVIEWS = [
+ ("JL", "septembre 2025", "Superbe impression 3D, service qualité au top du top ! Je retournerais les yeux fermés !"),
+ ("CW", "février 2025", "Bouddha d'1 mètre imprimé en une seule pièce. Service très rapide, équipe au top."),
+ ("EB", "février 2025", "Très sympathiques, très à l'écoute. Prototype offert avant production. Vivement recommandé !!"),
+ ("SB", "janvier 2025", "Impression parfaitement lisse, super conseil filament, délai très court, prix correct, équipe sympa."),
+ ("VA", "avril 2024", "Fabrication industrielle de très bonne qualité, réactivité appréciable, livraisons ponctuelles."),
+ ("DS", "décembre 2024", "Super sérieux, souriant, dynamique et ponctuel. J'espère que ça deviendra une grande entreprise !"),
+]
+def reviews_section():
+    cards = "".join(f'<figure class="panel rv rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote>« {E(t)} »</blockquote>'
+                    f'<figcaption><span class="ini">{E(a)}</span><span>Avis Google · {E(dt)}</span></figcaption></figure>' for a, dt, t in REVIEWS)
+    return (f'<section id="avis"><div class="wrap"><div class="sec-head"><div><div class="sec-no">Avis clients</div><h2>Ce que disent nos clients</h2></div>'
+            f'<p class="lead"><strong class="rev-score">4,9/5</strong> sur Google, 35 avis</p></div><div class="grid g3">{cards}</div>'
+            f'<div class="cta-row" style="margin-top:1.8rem"><a class="btn btn-p" href="https://search.google.com/local/writereview?placeid={GPLACE}" target="_blank" rel="noopener">Laisser un avis <span class="a">→</span></a>'
+            f'<a class="btn btn-g" href="https://www.google.com/maps/place/?q=place_id:{GPLACE}" target="_blank" rel="noopener">Voir tous les avis sur Google ↗</a></div>'
+            f'<p class="form-note" style="margin-top:1rem">Sélection d’avis publiés par nos clients sur Google, reproduits sans modification de fond. Tous les avis, y compris les critiques, restent visibles sur notre fiche Google.</p></div></section>')
+def reviews_mini(d):
+    cards = "".join(f'<figure class="panel rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote>« {E(t)} »</blockquote><figcaption><span class="ini">{E(a)}</span><span>Avis Google · {E(dt)}</span></figcaption></figure>' for a, dt, t in REVIEWS[:3])
+    return (f'<section id="avis" style="padding-top:40px"><div class="wrap"><div class="sec-head"><div><div class="sec-no">Avis clients</div><h2>Ils nous ont fait confiance</h2></div>'
+            f'<p class="lead"><strong class="rev-score">4,9/5</strong> sur Google, 35 avis · <a class="ulink" href="https://www.google.com/maps/place/?q=place_id:{GPLACE}" target="_blank" rel="noopener">Voir tous les avis ↗</a></p></div><div class="grid g3">{cards}</div></div></section>')
 def gen_home():
     p = BY[""] if "" in BY else {"path": "", "title": "O&D Impression 3D", "desc": ""}
     d = 0
@@ -728,7 +751,7 @@ def gen_home():
 <div class="wrap"><div class="hv-txt"><div class="hud eyebrow">Atelier de fabrication · Welkenraedt, Belgique</div>
 <h1><span class="ln">Impression 3D</span><span class="ln">&amp; usinage CNC</span></h1>
 <p class="lead">Prototypes, pièces techniques et petites séries, de la pièce unique à la production. Impression 3D <strong>SLS, FDM, SLA et métal</strong>, <strong>fraisage CNC</strong>, scan 3D et modélisation : tout est fait dans notre atelier. Devis sous 24 h.</p>
-<div class="cta-row"><a class="btn btn-p" href="devis-instantane/">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="contact/">Envoyer un fichier</a></div></div>
+<div class="cta-row"><a class="btn btn-p" href="devis-instantane/">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="contact/">Envoyer un fichier</a></div><a class="hero-rating" href="#avis"><span class="st" aria-hidden="true">★★★★★</span> 4,9/5 · 35 avis Google</a></div>
 <div class="htiles">{tiles}</div>
 
 </div></section>'''
@@ -740,6 +763,7 @@ def gen_home():
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Méthode</div><h2>Du fichier à la pièce</h2></div></div>
 <div class="steps"><div class="panel rv n"><h3>Envoyez</h3><p>Fichier STEP, STL ou 3MF, plan, croquis… ou la pièce à scanner.</p></div><div class="panel rv n"><h3>Analyse &amp; devis</h3><p>Instantané avec fichier 3D, personnalisé sous 24 h.</p></div><div class="panel rv n"><h3>Fabrication</h3><p>Procédé et matière choisis selon vos contraintes.</p></div><div class="panel rv n"><h3>Livraison</h3><p>Envoi ou retrait à l'atelier de Welkenraedt.</p></div></div></div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Réalisations</div><h2>Nos réalisations</h2></div><p><a class="btn btn-g" href="réalisations/">Tous les projets <span class="a">→</span></a></p></div>{hub_grid(d, REAL[:6], "Projet")}</div></section>
+{reviews_section()}
 {events_section(d)}
 {brief_section(d)}
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Outils</div><h2>Préparer votre projet</h2></div></div><div class="grid g4">{tools}</div></div></section>
@@ -806,7 +830,7 @@ def gen_contact():
     pjk = BY.get("post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure")
     showcase = (f'<section style="padding:40px 0 0"><div class="wrap">' + figure(d, pjk["cover"], "Notre pièce de réglage chez un fabricant de mécanique de précision : imprimée en 3D, elle sert à régler ses machines de mesure équipées d’un palpeur Renishaw, sans immobiliser une vraie pièce de production.",
                 f' <a class="ulink" href="{rel(d, pjk["path"])}">Lire l’histoire de cette pièce →</a>', cls="photo-fig wide") + '</div></section>') if pjk and pjk.get("cover") else ""
-    body = page_hero(p, d, m) + info + showcase + form
+    body = page_hero(p, d, m) + info + showcase + form + reviews_mini(d)
     write("contact", head("contact", d, p["title"], p["desc"]) + chrome("contact", d) + body + footer(d))
 
 def gen_simple(path, title, h1, text):
