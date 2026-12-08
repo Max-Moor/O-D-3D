@@ -62,7 +62,7 @@ TECH = {
              ("La lumière durcit", "Un écran UV durcit une couche entière d'un seul coup, avec une très grande finesse."),
              ("Lavage et cuisson", "La pièce est lavée puis post-polymérisée pour atteindre ses propriétés finales.")],
    "ideal": ["Détails très fins", "Surfaces lisses dès la sortie de machine", "Maquettes, figurines, prototypes d'aspect", "Masters pour moulage"],
-   "limits": ["Plus fragile que le nylon ou les filaments techniques", "Sensible aux UV sur la durée", "Volume max. 298 × 300 × 164 mm"],
+   "limits": ["Plus fragile que le nylon ou les filaments techniques", "Sensible aux UV sur la durée", "Volume max. 298 × 164 × 300 mm"],
    "comp": ["comparateur-materiaux/fdm-sls-resine"]},
  "metal": {"name": "SLM", "long": "Impression 3D métal", "url": "services/impression-3d-metal",
    "machines": ["snowx-snowpod"], "mats": ["metal-inox-316l"],
@@ -412,7 +412,7 @@ ECO_COL = {"sls": "#00A6CC", "fdm": "#F07328", "resine": "#35A874", "metal": "#B
 ECO_TXT = {
  "sls": ("Un laser fait fondre de la poudre de nylon, couche après couche. La poudre autour soutient la pièce : aucun support.", "Pièce en nylon solide, grain fin, formes libres", "jusqu'à 350 × 350 × 430 mm"),
  "fdm": ("Une buse dépose un fil de plastique fondu, ligne par ligne, comme un stylo 3D piloté par ordinateur.", "Du PLA multicolore au PEEK haute performance", "jusqu'à 1 m (Modix Big Meter)"),
- "resine": ("Une résine liquide durcit sous la lumière UV, couche par couche, pour une finesse de détail maximale.", "Pièce lisse, ultra-détaillée", "jusqu'à 298 × 300 × 164 mm"),
+ "resine": ("Une résine liquide durcit sous la lumière UV, couche par couche, pour une finesse de détail maximale.", "Pièce lisse, ultra-détaillée", "jusqu'à 298 × 164 × 300 mm"),
  "metal": ("Un laser fait fondre une poudre d'inox, couche par couche, sous azote : la pièce est en métal plein.", "Pièce en inox 316L, formes libres", "jusqu'à 80 × 80 × 100 mm"),
  "cnc": ("Une fraise retire la matière d'un bloc plein : la pièce est usinée dans la masse, en métal ou en plastique technique.", "Pièce pleine, cotes précises, bel état de surface", "métaux & plastiques techniques")}
 ECO_NEED = [("sls", "Une pièce fonctionnelle en nylon, des formes complexes ou une petite série"),

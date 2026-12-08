@@ -781,6 +781,14 @@ def gen_app(path, title, desc, h1, lead, src, height=1100):
         body = (page_hero(p, d, m) + f'<section style="padding-top:30px"><div class="wrap"><style>{css}</style><div id="quizApp"><div class="qz-wrapper" id="quizRoot"></div></div>'
                 f'<script>{js}</script></div></section>' + cta(d))
         write(path, head(path, d, title, desc) + chrome(path, d) + body + footer(d)); return
+    if src == "devis.html":
+        css = (STATIC / "apps" / "devis_inline.css").read_text(encoding="utf-8")
+        js = (STATIC / "apps" / "devis_inline.js").read_text(encoding="utf-8")
+        data = (ROOT / "content" / "devis_tarifs.json").read_text(encoding="utf-8")
+        data = json.dumps(json.loads(data), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        body = (page_hero(p, d, m) + f'<section style="padding-top:30px"><div class="wrap"><style>{css}</style><div id="dq" class="dq"><noscript><p>Activez JavaScript pour utiliser le devis instantané, ou envoyez votre fichier via la page contact.</p></noscript></div>'
+                f'<script>window.DQ_DATA={data};</script><script>{js}</script></div></section>' + cta(d))
+        write(path, head(path, d, title, desc) + chrome(path, d) + body + footer(d)); return
     body = page_hero(p, d, m) + f'<section style="padding-top:40px"><div class="wrap"><iframe class="app" style="min-height:{height}px" src="{"../" * d}static/apps/{src}" title="{E(h1)}" loading="lazy"></iframe></div></section>' + cta(d)
     write(path, head(path, d, title, desc) + chrome(path, d) + body + footer(d))
 
@@ -808,7 +816,7 @@ def gen_contact():
 <div class="field"><label for="n">Nom *</label><input id="n" name="nom" required autocomplete="family-name"></div>
 <div class="field"><label for="pn">Prénom</label><input id="pn" name="prenom" autocomplete="given-name"></div>
 <div class="field"><label for="e">E-mail *</label><input id="e" type="email" name="email" required autocomplete="email"></div>
-<div class="field"><label for="t">Téléphone *</label><input id="t" type="tel" name="tel" required autocomplete="tel" pattern="[0-9+ ./()-]{8,}"></div>
+<div class="field"><label for="t">Téléphone *</label><input id="t" type="tel" name="tel" required autocomplete="tel" pattern="[0-9+ ./()-]{{8,}}"></div>
 <div class="field"><label for="s">Société</label><input id="s" name="societe" autocomplete="organization"></div>
 <div class="field"><label for="ad">Adresse</label><input id="ad" name="adresse" autocomplete="street-address"></div>
 <div class="field"><label for="cp">Code postal</label><input id="cp" name="cp" autocomplete="postal-code" inputmode="numeric"></div>
@@ -867,7 +875,7 @@ gen_contact(); gen_blog_index(); gen_faq()
 gen_app("quiz-technologie-impression-3d", BY["quiz-technologie-impression-3d"]["title"], BY["quiz-technologie-impression-3d"]["desc"],
         "Quelle technologie pour votre pièce ?", "Répondez à quelques questions : le quiz vous recommande le procédé le plus adapté (FDM, SLS, résine ou CNC).", "quiz.html", 1000)
 gen_app("devis-instantane", "Devis instantané impression 3D | O&D Impression 3D", "Déposez votre fichier STL, choisissez la matière et la quantité : estimation immédiate du prix de votre impression 3D.",
-        "Devis instantané", "Déposez votre fichier STL, choisissez la matière et la quantité : estimation immédiate. Au-delà de 100 pièces, demande personnalisée.", "devis.html", 760)
+        "Devis instantané", "Déposez votre fichier 3D, choisissez la matière et la quantité : vous voyez tout de suite une fourchette de prix pour chaque matière. Votre demande arrive ensuite directement à l'atelier.", "devis.html", 760)
 (OUT / "merci").mkdir(exist_ok=True)
 def gen_merci():
     d = 1

@@ -4691,7 +4691,7 @@
    {
     "t": "ul",
     "v": [
-     "298 x 300 x 164mm volume d'impression",
+     "298 x 164 x 300mm volume d'impression",
      "Recyclage automatique de la résine",
      "Cuve résine à température contrôlée",
      "Nettoyage par pulvérisation",
@@ -11065,7 +11065,7 @@
  {
   "path": "machines-materiaux/anycubic-photon-m7-max",
   "title": "Anycubic Photon M7 Max – Résine MSLA | O&D Impression 3D",
-  "desc": "Impression résine ultra-précise avec l'Anycubic Photon Mono M7 Max : volume 298×300×164 mm, recyclage automatique de la résine. Chez O&D à Liège.",
+  "desc": "Impression résine ultra-précise avec l'Anycubic Photon Mono M7 Max : volume 298×164×300 mm, recyclage automatique de la résine. Chez O&D à Liège.",
   "native": [
    {
     "t": "h2",
@@ -11077,7 +11077,7 @@
    },
    {
     "t": "p",
-    "v": "L'Anycubic Photon Mono M7 Max est notre imprimante résine MSLA grande surface. Avec un plateau d'impression de 298 x 300 mm et une hauteur de 164 mm, elle permet de produire des pièces en résine d'une précision et d'un niveau de détail exceptionnels — idéales pour la bijouterie, le médical, la figurine et le design produit."
+    "v": "L'Anycubic Photon Mono M7 Max est notre imprimante résine MSLA grande surface. Avec un plateau d'impression de 298 x 164 mm et une hauteur de 300 mm, elle permet de produire des pièces en résine d'une précision et d'un niveau de détail exceptionnels — idéales pour la bijouterie, le médical, la figurine et le design produit."
    },
    {
     "t": "p",
@@ -11167,7 +11167,7 @@
    },
    {
     "t": "txt",
-    "v": "Volume d'impression 298 × 300 × 164 mm"
+    "v": "Volume d'impression 298 × 164 × 300 mm"
    },
    {
     "t": "txt",

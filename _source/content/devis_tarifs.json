@@ -1,0 +1,610 @@
+{
+ "params": {
+  "marge": 0.45,
+  "frais": 12,
+  "min": 18,
+  "fourchette": 0.15,
+  "tva": 0.21,
+  "htva": true,
+  "qmax": 100,
+  "infill": 0.2,
+  "supports": 1.2,
+  "delai": 5,
+  "express": 0.25
+ },
+ "machines": [
+  {
+   "t": "FDM",
+   "n": "Bambu Lab H2C",
+   "x": 300,
+   "y": 320,
+   "z": 325,
+   "h": 5.5,
+   "f": 0,
+   "v": 14
+  },
+  {
+   "t": "FDM",
+   "n": "Bambu Lab X1C",
+   "x": 256,
+   "y": 256,
+   "z": 256,
+   "h": 4.5,
+   "f": 0,
+   "v": 14
+  },
+  {
+   "t": "FDM",
+   "n": "Prusa Core One",
+   "x": 250,
+   "y": 220,
+   "z": 270,
+   "h": 4.5,
+   "f": 0,
+   "v": 12
+  },
+  {
+   "t": "FDM",
+   "n": "Modix Big Meter",
+   "x": 1000,
+   "y": 1000,
+   "z": 1000,
+   "h": 9.5,
+   "f": 5,
+   "v": 18
+  },
+  {
+   "t": "FDM",
+   "n": "INTAMSYS Funmat HT",
+   "x": 260,
+   "y": 260,
+   "z": 260,
+   "h": 8.5,
+   "f": 3,
+   "v": 7.5
+  },
+  {
+   "t": "SLS",
+   "n": "Supermaker SLS1518",
+   "x": 150,
+   "y": 150,
+   "z": 180,
+   "h": 12,
+   "f": 10,
+   "v": 14
+  },
+  {
+   "t": "SLS",
+   "n": "Supermaker SLS3540 Pro",
+   "x": 350,
+   "y": 350,
+   "z": 430,
+   "h": 16,
+   "f": 15,
+   "v": 18
+  },
+  {
+   "t": "Résine SLA",
+   "n": "Anycubic Photon M7 Max",
+   "x": 298,
+   "y": 164,
+   "z": 300,
+   "h": 7,
+   "f": 5,
+   "v": 20
+  },
+  {
+   "t": "Métal",
+   "n": "SnowX SnowPod",
+   "x": 80,
+   "y": 80,
+   "z": 100,
+   "h": 22,
+   "f": 20,
+   "v": 3
+  },
+  {
+   "t": "CNC",
+   "n": "ToolDance X1",
+   "x": 400,
+   "y": 265,
+   "z": 180,
+   "h": 15,
+   "f": 15,
+   "v": 4
+  }
+ ],
+ "mats": [
+  {
+   "t": "FDM",
+   "n": "PLA",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 16.5,
+   "d": 1.24,
+   "p": 0.05,
+   "k": 1,
+   "c": "Noir, blanc, gris, couleurs standard",
+   "j": 0
+  },
+  {
+   "t": "FDM",
+   "n": "PETG",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 17,
+   "d": 1.27,
+   "p": 0.06,
+   "k": 1.05,
+   "c": "Noir, blanc, gris, translucide",
+   "j": 0
+  },
+  {
+   "t": "FDM",
+   "n": "ABS",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 19,
+   "d": 1.04,
+   "p": 0.1,
+   "k": 1.15,
+   "c": "Noir, blanc, gris",
+   "j": 0
+  },
+  {
+   "t": "FDM",
+   "n": "ASA",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 20,
+   "d": 1.07,
+   "p": 0.1,
+   "k": 1.15,
+   "c": "Noir, blanc, gris",
+   "j": 0
+  },
+  {
+   "t": "FDM",
+   "n": "TPU",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 24,
+   "d": 1.21,
+   "p": 0.08,
+   "k": 1.3,
+   "c": "Noir, blanc",
+   "j": 0
+  },
+  {
+   "t": "FDM",
+   "n": "PA12-CF (fibre de carbone)",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 85,
+   "d": 1.1,
+   "p": 0.1,
+   "k": 1.25,
+   "c": "Noir carbone",
+   "j": 6
+  },
+  {
+   "t": "FDM",
+   "n": "PA12-GF (fibre de verre)",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 65,
+   "d": 1.2,
+   "p": 0.1,
+   "k": 1.25,
+   "c": "Noir / gris naturel",
+   "j": 6
+  },
+  {
+   "t": "FDM",
+   "n": "Polypropylène (PP)",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": true,
+   "kg": 28,
+   "d": 0.9,
+   "p": 0.12,
+   "k": 1.35,
+   "c": "Naturel / noir",
+   "j": 6
+  },
+  {
+   "t": "FDM",
+   "n": "PPS-CF",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": false,
+   "kg": 140,
+   "d": 1.35,
+   "p": 0.12,
+   "k": 1.4,
+   "c": "Noir",
+   "j": 8
+  },
+  {
+   "t": "FDM",
+   "n": "PA11 Rilsan (filament)",
+   "m": [
+    "Bambu Lab H2C",
+    "Bambu Lab X1C",
+    "Prusa Core One",
+    "Modix Big Meter"
+   ],
+   "auto": false,
+   "kg": 75,
+   "d": 1.03,
+   "p": 0.1,
+   "k": 1.25,
+   "c": "Noir / naturel",
+   "j": 7
+  },
+  {
+   "t": "FDM",
+   "n": "PEEK",
+   "m": [
+    "INTAMSYS Funmat HT"
+   ],
+   "auto": false,
+   "kg": 350,
+   "d": 1.3,
+   "p": 0.15,
+   "k": 1.6,
+   "c": "Naturel (beige)",
+   "j": 10
+  },
+  {
+   "t": "FDM",
+   "n": "PEKK",
+   "m": [
+    "INTAMSYS Funmat HT"
+   ],
+   "auto": false,
+   "kg": 340,
+   "d": 1.28,
+   "p": 0.15,
+   "k": 1.6,
+   "c": "Naturel",
+   "j": 10
+  },
+  {
+   "t": "FDM",
+   "n": "ULTEM PEI 9085",
+   "m": [
+    "INTAMSYS Funmat HT"
+   ],
+   "auto": false,
+   "kg": 145,
+   "d": 1.34,
+   "p": 0.12,
+   "k": 1.45,
+   "c": "Ambre / noir",
+   "j": 8
+  },
+  {
+   "t": "SLS",
+   "n": "Nylon PA12 gris",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": true,
+   "kg": 89,
+   "d": 1.01,
+   "p": 0.15,
+   "k": 1.15,
+   "c": "Gris brut / teinté noir",
+   "j": 6
+  },
+  {
+   "t": "SLS",
+   "n": "Nylon PA12 (série)",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": true,
+   "kg": 85,
+   "d": 1.01,
+   "p": 0.12,
+   "k": 1.1,
+   "c": "Gris / noir",
+   "j": 6
+  },
+  {
+   "t": "SLS",
+   "n": "Ultrasint PA11",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": true,
+   "kg": 73,
+   "d": 1.02,
+   "p": 0.15,
+   "k": 1.2,
+   "c": "Gris naturel / noir",
+   "j": 7
+  },
+  {
+   "t": "SLS",
+   "n": "Ultrasint PA11 CF",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": false,
+   "kg": 110,
+   "d": 1.2,
+   "p": 0.15,
+   "k": 1.35,
+   "c": "Noir carbone",
+   "j": 8
+  },
+  {
+   "t": "SLS",
+   "n": "Ultrasint PA11 ESD",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": false,
+   "kg": 105,
+   "d": 1.03,
+   "p": 0.15,
+   "k": 1.3,
+   "c": "Noir ESD",
+   "j": 8
+  },
+  {
+   "t": "SLS",
+   "n": "PA12 chargé verre",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": false,
+   "kg": 95,
+   "d": 1.22,
+   "p": 0.15,
+   "k": 1.3,
+   "c": "Blanc / gris",
+   "j": 8
+  },
+  {
+   "t": "SLS",
+   "n": "PA2210 FR",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": false,
+   "kg": 115,
+   "d": 1.02,
+   "p": 0.15,
+   "k": 1.3,
+   "c": "Blanc",
+   "j": 8
+  },
+  {
+   "t": "SLS",
+   "n": "PA12 grade alimentaire",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": false,
+   "kg": 105,
+   "d": 1.01,
+   "p": 0.15,
+   "k": 1.3,
+   "c": "Blanc",
+   "j": 8
+  },
+  {
+   "t": "SLS",
+   "n": "Ultrasint TPU 88A",
+   "m": [
+    "Supermaker SLS1518",
+    "Supermaker SLS3540 Pro"
+   ],
+   "auto": true,
+   "kg": 78,
+   "d": 1.05,
+   "p": 0.15,
+   "k": 1.35,
+   "c": "Gris / noir",
+   "j": 7
+  },
+  {
+   "t": "Résine SLA",
+   "n": "Résine standard ou Tough (ABS-like)",
+   "m": [
+    "Anycubic Photon M7 Max"
+   ],
+   "auto": true,
+   "kg": 38,
+   "d": 1.15,
+   "p": 0.12,
+   "k": 1.25,
+   "c": "Gris standard, Blanc, Tough ABS-like",
+   "j": 5
+  },
+  {
+   "t": "Métal",
+   "n": "Inox 316L",
+   "m": [
+    "SnowX SnowPod"
+   ],
+   "auto": false,
+   "kg": 120,
+   "d": 7.95,
+   "p": 0.2,
+   "k": 1.5,
+   "c": "Acier brut / microbillé",
+   "j": 12
+  },
+  {
+   "t": "CNC",
+   "n": "Aluminium",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 12,
+   "d": 2.7,
+   "p": 0.35,
+   "k": 1.3,
+   "c": "Brut d'usinage",
+   "j": 8
+  },
+  {
+   "t": "CNC",
+   "n": "Laiton",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 18,
+   "d": 8.5,
+   "p": 0.35,
+   "k": 1.3,
+   "c": "Brut d'usinage",
+   "j": 8
+  },
+  {
+   "t": "CNC",
+   "n": "Cuivre",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 22,
+   "d": 8.96,
+   "p": 0.35,
+   "k": 1.35,
+   "c": "Brut d'usinage",
+   "j": 8
+  },
+  {
+   "t": "CNC",
+   "n": "Bronze",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 20,
+   "d": 8.8,
+   "p": 0.35,
+   "k": 1.35,
+   "c": "Brut d'usinage",
+   "j": 8
+  },
+  {
+   "t": "CNC",
+   "n": "Titane",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 65,
+   "d": 4.43,
+   "p": 0.4,
+   "k": 1.6,
+   "c": "Brut d'usinage",
+   "j": 10
+  },
+  {
+   "t": "CNC",
+   "n": "POM",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 14,
+   "d": 1.41,
+   "p": 0.3,
+   "k": 1.15,
+   "c": "Blanc / noir",
+   "j": 7
+  },
+  {
+   "t": "CNC",
+   "n": "Ertalon",
+   "m": [
+    "ToolDance X1"
+   ],
+   "auto": false,
+   "kg": 13,
+   "d": 1.14,
+   "p": 0.3,
+   "k": 1.15,
+   "c": "Blanc / noir",
+   "j": 7
+  }
+ ],
+ "remises": [
+  [
+   100,
+   0.18
+  ],
+  [
+   50,
+   0.12
+  ],
+  [
+   20,
+   0.07
+  ],
+  [
+   1,
+   0
+  ]
+ ]
+}

@@ -927,7 +927,7 @@ Idéal pour
 
 - Plus fragile que le nylon ou les filaments techniques
 - Sensible aux UV sur la durée
-- Volume max. 298 × 300 × 164 mm
+- Volume max. 298 × 164 × 300 mm
 
 ### Nos machines SLA
 
@@ -2105,7 +2105,7 @@ Volume d'impression | 298 × 164 × 300 mm (14,7 L) |
 Écran | 13,6" monochrome, 7K |
 Résolution XY | 46 µm |
 Technologie | MSLA (résine photopolymère) |
-298 x 300 x 164mm volume d'impression Recyclage automatique de la résine Cuve résine à température contrôlée Nettoyage par pulvérisation Séchage dimensionnel à 360°
+298 x 164 x 300mm volume d'impression Recyclage automatique de la résine Cuve résine à température contrôlée Nettoyage par pulvérisation Séchage dimensionnel à 360°
 
 Présentation
 
@@ -12190,7 +12190,9 @@ URL : https://www.od3d.be/devis-instantane
 Outil interactif
 
 ## Devis instantané
-Déposez votre fichier STL, choisissez la matière et la quantité : estimation immédiate. Au-delà de 100 pièces, demande personnalisée.
+Déposez votre fichier 3D, choisissez la matière et la quantité : vous voyez tout de suite une fourchette de prix pour chaque matière. Votre demande arrive ensuite directement à l'atelier.
+
+Activez JavaScript pour utiliser le devis instantané, ou envoyez votre fichier via la page contact.
 
 Prochaine étape
 
@@ -12227,7 +12229,7 @@ Notre parc machines comprend : Bambu Lab X1C et H2C (FDM multicolore), Prusa Cor
 Oui, c'est l'une de nos spécialités ! Nous sommes équipés de l'INTAMSYS Funmat HT, une machine haute température capable d'imprimer le PEEK (jusqu'à 420°C), le PEKK Kepstan® d'Arkema et l'Ultem/PEI (homologué FAA pour l'aéronautique). Ces matériaux sont réservés aux applications industrielles, médicales et aérospatiales.
 
 **Quelle est la taille maximale d'impression que vous pouvez réaliser ?**
-Avec notre Modix Big Meter, nous pouvons imprimer des pièces allant jusqu'à environ 1000 x 1000 x 1000 mm (1 m³) en FDM. Pour les autres technologies : résine jusqu'à 298 x 300 x 164 mm, SLS jusqu'à 350 x 350 x 430 mm. Pour les pièces encore plus grandes, nous pouvons les découper et assembler.
+Avec notre Modix Big Meter, nous pouvons imprimer des pièces allant jusqu'à environ 1000 x 1000 x 1000 mm (1 m³) en FDM. Pour les autres technologies : résine jusqu'à 298 x 164 x 300 mm, SLS jusqu'à 350 x 350 x 430 mm. Pour les pièces encore plus grandes, nous pouvons les découper et assembler.
 
 **Proposez-vous la numérisation 3D ?**
 Oui ! Nous disposons du scanner 3D professionnel 3DeVOK MT avec une précision allant jusqu'à 0,04 mm et une vitesse d'acquisition de 4,5 millions de points par seconde. Il permet la rétro-ingénierie, le contrôle qualité, la capture de pièces complexes et la création de modèles 3D à partir d'objets physiques existants.

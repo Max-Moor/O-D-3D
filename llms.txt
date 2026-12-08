@@ -31,7 +31,7 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 
 ## Machines de l'atelier
 
-- [Anycubic Photon M7 Max](https://www.od3d.be/machines-materiaux/anycubic-photon-m7-max): Impression résine ultra-précise avec l'Anycubic Photon Mono M7 Max : volume 298×300×164 mm, recyclage automatique de la résine. Chez O&D à Liège.
+- [Anycubic Photon M7 Max](https://www.od3d.be/machines-materiaux/anycubic-photon-m7-max): Impression résine ultra-précise avec l'Anycubic Photon Mono M7 Max : volume 298×164×300 mm, recyclage automatique de la résine. Chez O&D à Liège.
 - [Bambu Lab H2C](https://www.od3d.be/machines-materiaux/bambu-lab-h2c): La Bambu Lab H2C imprime en FDM jusqu'à 24 couleurs, idéale pour vos pièces multicolores et multi-matériaux. Disponible chez O&D Impression 3D à Liège.
 - [Bambu Lab X1C](https://www.od3d.be/machines-materiaux/bambu-lab-x1c): Bambu Lab X1C : impression FDM haute vitesse, volume 256×256×256 mm, idéale pour la production en série et le prototypage rapide. O&D Impression 3D, Liège.
 - [INTAMSYS Funmat HT](https://www.od3d.be/machines-materiaux/intamsys-funmat-ht): Impression 3D haute température avec l'INTAMSYS Funmat HT : PEEK, PEKK, Ultem, PPSU, PC, PA pour l'industrie, l'aérospatial et le médical. O&D, Liège.
