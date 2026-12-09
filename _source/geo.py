@@ -203,6 +203,8 @@ for fr, s in slug_en.items():  # URL anglaises du site actuel pas encore traduit
 for a, b in RJ["en"]:
     b = b.strip("/"); fr_eq = rev_en.get(b, b)
     pairs.append(("en/" + a.strip("/"), ("en/" + b) if is_page("en/" + b) else fr_eq))
+for _lg in ("nl", "de"):
+    for a, b in RJ.get(_lg, []): pairs.append((_lg + "/" + a.strip("/"), _lg + "/" + b.strip("/")))
 stub = '''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Redirection</title><meta name="robots" content="noindex">
 <link rel="canonical" href="{abs}"><meta http-equiv="refresh" content="0; url={rel}"></head>
 <body><p><a href="{rel}">Cette page a été déplacée.</a></p></body></html>'''

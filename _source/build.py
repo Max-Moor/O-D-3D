@@ -34,8 +34,10 @@ COMP = kids("comparateur-materiaux")
 ZONES = kids("a-propos")
 REAL = kids("réalisations")
 POSTS = [p for p in P if p.get("blog")]
+SECTORS = []
 
 def label(p):
+    if p.get("label"): return p["label"]
     t = p["title"].split(" | ")[0]
     t = re.sub(r"^(Impression 3D|Filament)\s+", "", t) if p["path"].startswith("machines-materiaux/") else t
     return t.split(" – ")[0].split(" : ")[0].strip()
@@ -54,7 +56,7 @@ ICON = {
  "blog": '<path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/>',
  "mail": '<path d="M3 5h18v14H3z"/><path d="M3 6l9 7 9-7"/>',
 }
-RAIL = [("services", "Services", ""), ("machines-materiaux", "Machines", ""), ("comparateur-materiaux", "Comparatifs", ""),
+RAIL = [("services", "Services", ""), ("secteurs", "Secteurs", ""), ("machines-materiaux", "Machines", ""), ("comparateur-materiaux", "Comparatifs", ""),
         ("réalisations", "Réalisations", ""), ("a-propos", "À propos", ""), ("actualites", "Blog", ""), ("contact", "Contact", "")]
 
 def section_of(path):
@@ -118,9 +120,9 @@ def chrome(p, depth):
 {col("Services", "services", SERVICES)}
 <div>{col("Machines", "machines-materiaux", MACH)[5:-6]}{col("Comparatifs", "comparateur-materiaux", COMP)[5:-6]}</div>
 {col("Matériaux", "machines-materiaux", MATS)}
-{col("Réalisations", "réalisations", REAL)}
+<div>{col("Secteurs", "secteurs", SECTORS)[5:-6]}{col("Réalisations", "réalisations", REAL)[5:-6]}</div>
 <div>{col("À propos & zones", "a-propos", ZONES)[5:-6]}<h2 class="h4"><a href="{rel(depth,"technologies-materiaux-impression-3d")}">Guide matériaux →</a></h2><h2 class="h4"><a href="{rel(depth,"quiz-technologie-impression-3d")}">Quiz technologie →</a></h2><h2 class="h4"><a href="{rel(depth,"devis-instantane")}">Devis instantané →</a></h2></div>
-<div><h2 class="h4"><a href="{rel(depth,"actualites")}">Blog →</a></h2><h2 class="h4"><a href="{rel(depth,"faq")}">FAQ →</a></h2><h2 class="h4"><a href="{rel(depth,"contact")}">Contact →</a></h2></div>
+<div><h2 class="h4"><a href="{rel(depth,"actualites")}">Blog →</a></h2><h2 class="h4"><a href="{rel(depth,"faq")}">FAQ →</a></h2><h2 class="h4"><a href="{rel(depth,"commander")}">Commander chez O&amp;D →</a></h2><h2 class="h4"><a href="{rel(depth,"guide-conception-impression-3d")}">Guide de conception →</a></h2><h2 class="h4"><a href="{rel(depth,"contact")}">Contact →</a></h2></div>
 </div></div>'''
     pre = "../" * depth
     mock = "" if PROD else '<div class="mock">Maquette · non officielle</div>'
@@ -140,7 +142,7 @@ def footer(depth):
 <div class="big"><div><img src="{pre}static/img/logo-od-large.png" alt="O&amp;D Impression 3D" width="180" height="97" loading="lazy"><p style="margin-top:1rem">Fabrication additive et usinage pour l'industrie. Rue Trois Bourdons 52E, 4840 Welkenraedt, Belgique. Depuis 2021.</p>
 <ul class="fcontact"><li><a href="tel:+32471686653">0471 68 66 53</a></li><li><a href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></li><li>Visites uniquement sur rendez-vous</li></ul>
 <p><a class="btn btn-g fbtn" href="{rel(depth, "contact")}">Nous contacter <span class="a">→</span></a></p></div>
-<div class="map"><div>{fcol("Services", SERVICES)}</div><div>{fcol("Machines", MACH)}{fcol("Comparatifs", COMP)}</div>
+<div class="map"><div>{fcol("Services", SERVICES)}{fcol("Secteurs", SECTORS)}</div><div>{fcol("Machines", MACH)}{fcol("Comparatifs", COMP)}</div>
 <div>{fcol("Matériaux", MATS)}</div><div>{fcol("Réalisations", REAL)}{fcol("Zones", ZONES)}</div></div></div>
 <div class="base"><span>© <span data-year>2026</span> O&amp;D Impression 3D</span><span><a href="{rel(depth,"mentions-légales")}">Mentions légales</a> · <a href="{rel(depth,"politique-de-confidentialité")}">Confidentialité</a> · <a href="{rel(depth,"politique-de-cookies")}">Cookies</a> · <a href="{rel(depth,"faq")}">FAQ</a></span></div>
 </div></footer>
@@ -185,7 +187,7 @@ def is_item(t): return len(t) < 75 and not t.endswith((".", ":", "?")) or (len(t
 
 ORPHAN = re.compile(r"^(Styles nécessaires.*|STYLES NÉCESSAIRES.*|Besoin d.aide pour choisir.*|BESOIN D.AIDE POUR CHOISIR.*|\d{1,2}|0\d|GROUPE\s*\d.*|STEP\s*\d.*|HEADER|FOOTER|SPECS|SELECTOR|HERO|RÉALISATION\s*\d+|/\w+|\d+ — [A-ZÉ0-9 ]+|LIGNE|Structure HTML.*|ESPACE DESTINÉ.*|.*injectés par JS.*|VS|CTA|POPULAR COMBOS|Choisissez vos deux matériaux|Comparaisons populaires|PROS / CONS|cube|gear|bolt|layers|```.*|.*id=\"[a-z0-9]+\".*)$", re.I)
 KVTAIL = re.compile(r"^(.{1,40}?) (Matériaux?|Quantité|Client|Format|Secteur|Méthode|Dimensions|Délai|Durée|Technologie|Finition|Pièces)$")
-TEXTFIX = [("FDM vs SLS vs Résine", "FDM vs SLS vs SLA"), ("O&D Impression 3D a Baelen", "O&D Impression 3D à Welkenraedt"), ("à Baelen", "à Welkenraedt"), (" a Baelen", " à Welkenraedt"), ("Usinage CNC — Makera Carvera", "Usinage CNC"), ("Notre Makera Carvera permet", "Notre fraiseuse CNC permet"), ("Makera Carvera", "fraiseuse CNC"), ("Carvera", "fraiseuse CNC")]
+TEXTFIX = [("FDM vs SLS vs Résine", "FDM vs SLS vs SLA"), ("O&D Impression 3D a Baelen", "O&D Impression 3D à Welkenraedt"), ("à Baelen", "à Welkenraedt"), (" a Baelen", " à Welkenraedt"), ("Usinage CNC — Makera Carvera", "Usinage CNC"), ("Notre Makera Carvera permet d'usiner plastiques techniques, bois et matériaux composites avec une précision mécanique inégalée.", "Notre ToolDance X1 usine l'aluminium, le laiton, le cuivre, le bronze, le titane et des plastiques techniques comme le POM et l'Ertalon."), ("Notre Makera Carvera permet", "Notre ToolDance X1 permet"), ("Makera Carvera", "fraiseuse CNC"), ("Carvera", "fraiseuse CNC")]
 def _fix(v):
     if isinstance(v, str):
         for a, b in TEXTFIX: v = v.replace(a, b)
@@ -716,12 +718,12 @@ def reviews_section():
     return (f'<section id="avis"><div class="wrap"><div class="sec-head"><div><div class="sec-no">Avis clients</div><h2>Ce que disent nos clients</h2></div>'
             f'<p class="lead"><strong class="rev-score">4,9/5</strong> sur Google, 35 avis</p></div><div class="grid g3">{cards}</div>'
             f'<div class="cta-row" style="margin-top:1.8rem"><a class="btn btn-p" href="https://search.google.com/local/writereview?placeid={GPLACE}" target="_blank" rel="noopener">Laisser un avis <span class="a">→</span></a>'
-            f'<a class="btn btn-g" href="https://www.google.com/maps/place/?q=place_id:{GPLACE}" target="_blank" rel="noopener">Voir tous les avis sur Google ↗</a></div>'
+            f'<a class="btn btn-g" href="https://www.google.com/maps/place/?q=place_id:{GPLACE}" target="_blank" rel="noopener">Voir tous les avis sur Google <span class="a">→</span></a></div>'
             f'<p class="form-note" style="margin-top:1rem">Sélection d’avis publiés par nos clients sur Google, reproduits sans modification de fond. Tous les avis, y compris les critiques, restent visibles sur notre fiche Google.</p></div></section>')
 def reviews_mini(d):
     cards = "".join(f'<figure class="panel rev"><div class="stars" aria-label="5 étoiles sur 5">★★★★★</div><blockquote>« {E(t)} »</blockquote><figcaption><span class="ini">{E(a)}</span><span>Avis Google · {E(dt)}</span></figcaption></figure>' for a, dt, t in REVIEWS[:3])
     return (f'<section id="avis" style="padding-top:40px"><div class="wrap"><div class="sec-head"><div><div class="sec-no">Avis clients</div><h2>Ils nous ont fait confiance</h2></div>'
-            f'<p class="lead"><strong class="rev-score">4,9/5</strong> sur Google, 35 avis · <a class="ulink" href="https://www.google.com/maps/place/?q=place_id:{GPLACE}" target="_blank" rel="noopener">Voir tous les avis ↗</a></p></div><div class="grid g3">{cards}</div></div></section>')
+            f'<p class="lead"><strong class="rev-score">4,9/5</strong> sur Google, 35 avis · <a class="ulink" href="https://www.google.com/maps/place/?q=place_id:{GPLACE}" target="_blank" rel="noopener">Voir tous les avis <span class="a">→</span></a></p></div><div class="grid g3">{cards}</div></div></section>')
 def gen_home():
     p = BY[""] if "" in BY else {"path": "", "title": "O&D Impression 3D", "desc": ""}
     d = 0
@@ -751,12 +753,13 @@ def gen_home():
 <div class="wrap"><div class="hv-txt"><div class="hud eyebrow">Atelier de fabrication · Welkenraedt, Belgique</div>
 <h1><span class="ln">Impression 3D</span><span class="ln">&amp; usinage CNC</span></h1>
 <p class="lead">Prototypes, pièces techniques et petites séries, de la pièce unique à la production. Impression 3D <strong>SLS, FDM, SLA et métal</strong>, <strong>fraisage CNC</strong>, scan 3D et modélisation : tout est fait dans notre atelier. Devis sous 24 h.</p>
-<div class="cta-row"><a class="btn btn-p" href="devis-instantane/">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="contact/">Envoyer un fichier</a></div><a class="hero-rating" href="#avis"><span class="st" aria-hidden="true">★★★★★</span> 4,9/5 · 35 avis Google</a></div>
+<div class="cta-row"><a class="btn btn-p" href="devis-instantane/">Devis instantané <span class="a">→</span></a><a class="btn btn-g" href="contact/">Envoyer un fichier</a></div><div class="hero-meta"><a class="hero-rating" href="#avis"><span class="st" aria-hidden="true">★★★★★</span> 4,9/5 · 35 avis Google</a><span class="hero-promise">Devis personnalisé sous 24 h · NDA sur demande</span></div></div>
 <div class="htiles">{tiles}</div>
 
 </div></section>'''
     secs = f'''
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Technologies</div><h2>Nos procédés de fabrication</h2></div><p class="lead">Le procédé se choisit selon votre cahier des charges : résistance, précision, état de surface, quantité, budget.</p></div><div class="tech-lay"><div class="grid g2">{tcards}</div><div class="tech-scan">{cloud("flange", "Bride percée Ø80", "", "ink")}</div></div></div></section>
+<section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Votre secteur</div><h2>Des solutions pour votre métier</h2></div><p><a class="btn btn-g" href="secteurs/">Tous les secteurs <span class="a">→</span></a></p></div>{hub_grid(d, SECTORS, "Secteur")}</div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Parc machines</div><h2>Les machines de l'atelier</h2></div><p><a class="btn btn-g" href="machines-materiaux/">Tout le parc <span class="a">→</span></a></p></div>{hub_grid(d, MACH[:6], "Machine")}</div></section>
 <section class="dark"><div class="wrap"><div class="sec-no">Références</div><h2>Ils nous ont confié leurs projets</h2>{hive()}</div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Bibliothèque</div><h2>Matériaux, du PLA au PEEK</h2></div><p class="lead">{len(MATS)} fiches matériaux détaillées : propriétés, avantages, limites et machines compatibles.</p></div>{mat_ring(d)}<p style="margin-top:1.4rem"><a class="btn btn-g" href="machines-materiaux/">Toute la bibliothèque <span class="a">→</span></a></p></div></section>
@@ -830,7 +833,7 @@ def gen_contact():
 <div class="field full"><button class="btn btn-p" type="submit">Envoyer ma demande <span class="a">→</span></button><p class="form-note">Vos données servent uniquement à traiter votre demande. Voir notre <a href="{rel(d, "politique-de-confidentialité")}">politique de confidentialité</a>.</p></div></form>
 </div></section>'''
     info = ('<section style="padding:40px 0 0"><div class="wrap"><div class="grid g4">'
-            '<div class="panel rv"><span class="k hud">Atelier</span><p style="color:var(--t)">Rue Trois Bourdons 52E<br>4840 Welkenraedt, Belgique</p><p style="margin-top:.5rem"><a class="ulink" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Trois+Bourdons+52E+4840+Welkenraedt" target="_blank" rel="noopener">Itinéraire ↗</a></p></div>'
+            '<div class="panel rv"><span class="k hud">Atelier</span><p style="color:var(--t)">Rue Trois Bourdons 52E<br>4840 Welkenraedt, Belgique</p><p style="margin-top:.5rem"><a class="ulink" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Trois+Bourdons+52E+4840+Welkenraedt" target="_blank" rel="noopener">Itinéraire <span class="a">→</span></a></p></div>'
             '<div class="panel rv"><span class="k hud">Téléphone</span><p><a class="ulink" style="color:var(--t)" href="tel:+32471686653">0471 68 66 53</a></p></div>'
             '<div class="panel rv"><span class="k hud">E-mail</span><p><a class="ulink" style="color:var(--t)" href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></p></div>'
             '<div class="panel rv"><span class="k hud">Horaires</span><p style="color:var(--t)">Uniquement sur rendez-vous</p></div>'
@@ -850,6 +853,7 @@ exec(open(ROOT / "eco.py", encoding="utf-8").read())
 exec(open(ROOT / "real.py", encoding="utf-8").read())
 exec(open(ROOT / "comp.py", encoding="utf-8").read())
 exec(open(ROOT / "about.py", encoding="utf-8").read())
+exec(open(ROOT / "b2b.py", encoding="utf-8").read())
 ECO_URLS = {t["url"]: k for k, t in TECH.items()}
 
 # ---------------------------------------------------------------- build
@@ -860,7 +864,8 @@ gen_home()
 for p in P:
     if p["path"] in ("", "contact", "actualites", "quiz-technologie-impression-3d", "faq"): continue
     sl = p["path"].split("/")[-1]
-    if p.get("blog"): gen_post(p)
+    if p.get("gen"): p["gen"](p)
+    elif p.get("blog"): gen_post(p)
     elif p["path"] in ECO_URLS: gen_eco(ECO_URLS[p["path"]])
     elif p["path"] == "machines-materiaux": gen_parc()
     elif p["path"] == "comparateur-materiaux": gen_comp(p)
@@ -933,6 +938,7 @@ for u in urls:
 (OUT / "robots.txt").write_text(("User-agent: *\nAllow: /\n\nSitemap: " + SITE + "/sitemap.xml\n") if PROD else "User-agent: *\nDisallow: /\n", encoding="utf-8")
 (OUT / ".nojekyll").write_text("")
 print("pages:", len(list(OUT.rglob("index.html"))))
+b2b_save()
 import subprocess; subprocess.run([sys.executable, str(ROOT / "i18n.py")], check=True)
 subprocess.run([sys.executable, str(ROOT / "geo.py")] + (["--prod"] if PROD else []), check=True)
 if PROD: subprocess.run([sys.executable, str(ROOT / "cfprod.py")], check=True)

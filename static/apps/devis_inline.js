@@ -106,12 +106,17 @@ function price(m){
   if(!mc)return {big:true};
   var days=Math.max(P.delai,m.j||0);
   if(!m.auto)return {ask:true,mc:mc,days:days};
-  var V=vol(),Ve=V,w;
+  var V=vol(),Ve=V,w,q=S.qty,r=remise(q),hours=0,cost;
   if(m.t==="FDM"){var sh=Math.min(V,area()*0.12);Ve=sh+(V-sh)*S.infill;w=Ve*m.d*P.supports;}else w=V*m.d;
-  var mat=w*(1+m.p)/1000*m.kg,hours=Ve/mc.v,piece=(mat+hours*mc.h)*m.k,q=S.qty,r=remise(q);
-  var tot=piece*q*(1-r)*(1+P.marge)+P.frais+mc.f;tot=Math.max(tot,P.min);if(S.express)tot*=1+P.express;
+  var mat=w*(1+m.p)/1000*m.kg;
+  if(m.t==="FDM"){hours=Ve/mc.v*q;cost=(mat+Ve/mc.v*mc.h)*m.k*q+(P.hFDM||0)*q;}
+  else if(mc.cm3){cost=(mat+V*mc.cm3)*m.k*q+(P.hSLS||0)*q;}
+  else if(mc.vz){var s3=d.slice().sort(function(a,b){return b-a;}),fp=s3[0]*s3[2]*1.3,n=Math.max(1,Math.floor(mc.x*mc.y/fp));
+    hours=Math.ceil(q/n)*s3[1]/mc.vz;cost=(mat*q+hours*mc.h)*m.k+(P.hSLA||0)*q;}
+  else{hours=V/mc.v*q;cost=(mat+V/mc.v*mc.h)*m.k*q;}
+  var tot=cost*(1-r)*(1+P.marge)+P.frais+mc.f;tot=Math.max(tot,P.min);if(S.express)tot*=1+P.express;
   if(!P.htva)tot*=1+P.tva;
-  return {tot:tot,lo:Math.floor(tot*(1-P.fourchette)),hi:Math.ceil(tot*(1+P.fourchette)),unit:tot/q,r:r,mc:mc,days:days,hours:hours*q,w:w};
+  return {tot:tot,lo:Math.floor(tot*(1-P.fourchette)),hi:Math.ceil(tot*(1+P.fourchette)),unit:tot/q,r:r,mc:mc,days:days,hours:hours,w:w};
 }
 function cur(){return S.sel>=0?D.mats[S.sel]:null;}
 function cards(){

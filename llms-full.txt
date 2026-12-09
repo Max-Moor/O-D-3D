@@ -299,24 +299,24 @@ Ouvrir la fiche →
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche → Projet
+
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+Ouvrir la fiche → Projet
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
@@ -1999,6 +1999,77 @@ Devis instantané → Demande personnalisée →
 
 ---
 
+# Stock numérique de pièces de rechange
+URL : https://www.od3d.be/services/stock-numerique-pieces-de-rechange
+
+Service · Pièces à la demande
+
+## Stock numérique de pièces de rechange
+Au lieu de stocker des pièces de rechange qui dorment sur une étagère, nous conservons leurs fichiers 3D et leurs réglages d'impression validés. Quand vous avez besoin d'une pièce, nous l'imprimons.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+Méthode
+
+### Comment ça marche
+
+#### Inventaire
+Vous nous indiquez les pièces critiques : celles qui cassent souvent ou qui sont difficiles à obtenir.
+
+#### Numérisation
+Nous les redessinons à partir des pièces, de photos ou de plans, et nous imprimons un premier exemplaire à valider.
+
+#### Archivage
+Le fichier validé, la matière et les réglages sont enregistrés sous une référence à votre nom.
+
+#### Commande à la demande
+Vous commandez la référence par e-mail ou par téléphone, nous l'imprimons et vous la remettons.
+
+Avantages
+
+### Pourquoi un stock numérique ?
+
+- Moins de stock immobilisé et moins de place perdue.
+- Plus de pièce obsolète : un fichier ne vieillit pas.
+- Une pièce identique à chaque commande.
+- Des fichiers confidentiels, protégés par un NDA sur demande.
+Ce service se met en place au cas par cas : contactez-nous pour en parler.
+
+Services utiles
+
+### Les services les plus demandés dans ce secteur
+
+Service
+
+#### Rétroconception & Reverse Engineering
+Rétroconception 3D en Belgique : reproduisez des pièces obsolètes ou cassées par scan et modélisation CAO. Sans plan d'origine. Atelier Welkenraedt…
+Ouvrir la fiche → Service
+
+#### Scan 3D Belgique
+Service de scan 3D en Belgique : numérisation haute précision ±0.05mm, rétroconception et archivage numérique. Atelier Welkenraedt, province de Liège.
+Ouvrir la fiche → Service
+
+#### Production Petite Série Impression 3D
+Production en petite série par impression 3D en Belgique : 10 à 500 pièces identiques, contrôle qualité, prix dégressifs. Atelier à Welkenraedt…
+Ouvrir la fiche →
+
+### Pour la maintenance industrielle
+
+Secteur
+
+#### Pièces de rechange et maintenance industrielle
+Pièce cassée, obsolète ou introuvable ? Nous la redessinons et l'imprimons en 3D dans une matière technique, à l'unité ou en petite série. Devis sous…
+Ouvrir la fiche →
+
+Prochaine étape
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
 # Usinage CNC
 URL : https://www.od3d.be/services/usinage-cnc
 
@@ -2163,6 +2234,7 @@ Bambu Lab H2C
 
 ### Fiche technique
 
+Dans notre atelier | 5 machines |
 Système Vortek | jusqu'à 7 buses |
 Volume d'impression | 330 × 320 × 325 mm (305 × 320 × 325 mm en simple buse) |
 Couleurs par pièce | Jusqu'à 24 avec AMS |
@@ -2286,6 +2358,7 @@ Bambu Lab X1C
 
 ### Fiche technique
 
+Dans notre atelier | 2 machines |
 Volume d'impression | 256 × 256 × 256 mm |
 Vitesse max | 500 mm/s · accélération 20 000 mm/s² |
 Température buse | Jusqu'à 300 °C (buse acier trempé) |
@@ -10128,7 +10201,7 @@ Technologie 04 · CNC
 
 ### Usinage CNC : Fraisage
 Technologie soustractive par enlèvement de matière. Utilisé pour des pièces en matériaux pleins, une précision dimensionnelle supérieure et une excellente qualité de finition. Complémentaire à l'impression 3D.
-Technologie soustractive par fraisage. Notre fraiseuse CNC permet d'usiner plastiques techniques, bois et matériaux composites avec une précision mécanique inégalée. Complémentaire à l'impression 3D pour les finitions critiques.
+Technologie soustractive par fraisage. Notre ToolDance X1 usine l'aluminium, le laiton, le cuivre, le bronze, le titane et des plastiques techniques comme le POM et l'Ertalon. Complémentaire à l'impression 3D pour les finitions critiques.
 
 Points forts
 
@@ -10239,28 +10312,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche → Projet
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche → Projet
 
-#### 300 porte-clés bicolores pour Lx Cars
-300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10344,28 +10417,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
+#### Rails miniatures pour la maquette Infrabel
+Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche → Projet
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
 Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
-#### Rails miniatures pour la maquette Infrabel
-Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
-Ouvrir la fiche → Projet
-
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
+Ouvrir la fiche → Projet
+
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10423,24 +10496,24 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche → Projet
+
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+Ouvrir la fiche → Projet
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
@@ -10505,28 +10578,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche → Projet
 
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche → Projet
+
+#### Pic de barrière reproduit en ASA
+Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10587,28 +10660,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche → Projet
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
 Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche → Projet
 
-#### 300 porte-clés bicolores pour Lx Cars
-300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10669,28 +10742,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche → Projet
 
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche → Projet
+
+#### Pic de barrière reproduit en ASA
+Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10751,28 +10824,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche → Projet
+
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche → Projet
+
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10833,28 +10906,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche → Projet
+
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
+Ouvrir la fiche → Projet
+
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10915,28 +10988,28 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche → Projet
+
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
 Ouvrir la fiche → Projet
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche → Projet
+
+#### Pic de barrière reproduit en ASA
+Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
 Prochaine étape
@@ -10995,34 +11068,121 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 Projet
 
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
-Ouvrir la fiche → Projet
-
-#### Engrenage de hachoir reproduit en 3D
-Engrenage de hachoir cassé reproduit en PLA : rétroconception en 1 h, pièce prête en moins de 48 h.
-Ouvrir la fiche → Projet
-
-#### Pièces d'Audi S3 reproduites en PAHT-CF
-Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche → Projet
 
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche → Projet
 
-#### Semelles de tabourets pour des gîtes à Herve
-Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+Ouvrir la fiche → Projet
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche → Projet
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
+Ouvrir la fiche → Projet
+
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 Prochaine étape
 
 ### Un projet similaire ?
 Envoyez-nous votre pièce, votre fichier ou une simple photo : réponse sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Impression 3D pour les entreprises d'Aix-la-Chapelle
+URL : https://www.od3d.be/a-propos/impression-3d-aix-la-chapelle
+
+Eurégio Meuse-Rhin · Aix-la-Chapelle
+
+## Impression 3D pour les entreprises d'Aix-la-Chapelle
+Notre atelier de Welkenraedt se trouve à une vingtaine de kilomètres d'Aix-la-Chapelle. Nous imprimons des prototypes, des pièces techniques et des petites séries pour les entreprises, les bureaux d'études et les instituts de la région.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+Eurégio
+
+### Pourquoi travailler avec nous
+
+#### Juste de l'autre côté de la frontière
+Visite de l'atelier sur rendez-vous, retrait gratuit sur place ou envoi de vos pièces.
+
+#### Échanges en allemand
+Devis et échanges techniques possibles en allemand, en français ou en anglais.
+
+#### Sans douane
+Livraisons au sein du marché unique européen. Les entreprises assujetties à la TVA reçoivent une facture en autoliquidation.
+
+#### Du prototype à la série
+FDM, SLS, résine, métal et usinage CNC, de la pièce unique à plusieurs centaines d'exemplaires.
+
+Exemples de projets
+
+### Des projets réels, réalisés dans notre atelier
+
+Projet
+
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
+Ouvrir la fiche → Projet
+
+#### Rails miniatures pour la maquette Infrabel
+Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
+Ouvrir la fiche → Projet
+
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche →
+
+Votre secteur
+
+### Secteurs
+
+Secteur
+
+#### Pièces de rechange et maintenance industrielle
+Pièce cassée, obsolète ou introuvable ? Nous la redessinons et l'imprimons en 3D dans une matière technique, à l'unité ou en petite série. Devis sous…
+Ouvrir la fiche → Secteur
+
+#### Outillage, gabarits et montages
+Gabarits de perçage, montages de contrôle, pièces de réglage et supports imprimés en 3D en quelques jours, en nylon chargé carbone ou en SLS. Devis…
+Ouvrir la fiche → Secteur
+
+#### Ferroviaire, collectivités et infrastructures
+Pièces de remplacement pour équipements publics, maquettes techniques et grandes pièces imprimées en 3D pour les communes, le ferroviaire et leurs…
+Ouvrir la fiche → Secteur
+
+#### Aéronautique, défense et naval
+Prototypes, outillages et pièces techniques imprimés en 3D en PEEK, PEKK, ULTEM 9085 et nylon chargé carbone pour bureaux d'études et sous-traitants.…
+Ouvrir la fiche → Secteur
+
+#### Automobile et mobilité
+Pièces automobiles introuvables, supports sur mesure, prototypes et objets à votre logo imprimés en 3D en nylon carbone, ASA ou ABS. Devis sous 24 h.
+Ouvrir la fiche → Secteur
+
+#### Événementiel, loisirs et objets de marque
+Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 200…
+Ouvrir la fiche →
+
+### Conditions de commande
+
+Prix, délais et livraison →
+
+Prochaine étape
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
 
 Devis instantané → Demande personnalisée →
 
@@ -11478,6 +11638,93 @@ Ouvrir la fiche → Fiche
 #### Impression 3D à Eupen
 Ihr Partner für 3D-Druck und Prototyping in Eupen: FDM, SLS, Harz, 3D-Scan und CAD. Unsere Werkstatt in Welkenraedt liegt nur wenige Minuten entfernt.
 Ouvrir la fiche →
+
+Prochaine étape
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Impression 3D pour les entreprises de Maastricht et du Limbourg
+URL : https://www.od3d.be/a-propos/impression-3d-maastricht
+
+Eurégio Meuse-Rhin · Maastricht
+
+## Impression 3D pour les entreprises de Maastricht et du Limbourg
+Notre atelier de Welkenraedt se trouve à une quarantaine de kilomètres de Maastricht. Nous imprimons des prototypes, des pièces techniques et des petites séries pour les entreprises, les bureaux d'études et les instituts du Limbourg.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+Eurégio
+
+### Pourquoi travailler avec nous
+
+#### À moins d'une heure de route
+Visite de l'atelier sur rendez-vous, retrait gratuit sur place ou envoi de vos pièces.
+
+#### Échanges en anglais
+Devis et échanges techniques en anglais, en français ou en allemand. Notre site existe aussi en néerlandais.
+
+#### Sans douane
+Livraisons au sein du marché unique européen. Les entreprises assujetties à la TVA reçoivent une facture en autoliquidation.
+
+#### Du prototype à la série
+FDM, SLS, résine, métal et usinage CNC, de la pièce unique à plusieurs centaines d'exemplaires.
+
+Exemples de projets
+
+### Des projets réels, réalisés dans notre atelier
+
+Projet
+
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
+Ouvrir la fiche → Projet
+
+#### Rails miniatures pour la maquette Infrabel
+Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
+Ouvrir la fiche → Projet
+
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche →
+
+Votre secteur
+
+### Secteurs
+
+Secteur
+
+#### Pièces de rechange et maintenance industrielle
+Pièce cassée, obsolète ou introuvable ? Nous la redessinons et l'imprimons en 3D dans une matière technique, à l'unité ou en petite série. Devis sous…
+Ouvrir la fiche → Secteur
+
+#### Outillage, gabarits et montages
+Gabarits de perçage, montages de contrôle, pièces de réglage et supports imprimés en 3D en quelques jours, en nylon chargé carbone ou en SLS. Devis…
+Ouvrir la fiche → Secteur
+
+#### Ferroviaire, collectivités et infrastructures
+Pièces de remplacement pour équipements publics, maquettes techniques et grandes pièces imprimées en 3D pour les communes, le ferroviaire et leurs…
+Ouvrir la fiche → Secteur
+
+#### Aéronautique, défense et naval
+Prototypes, outillages et pièces techniques imprimés en 3D en PEEK, PEKK, ULTEM 9085 et nylon chargé carbone pour bureaux d'études et sous-traitants.…
+Ouvrir la fiche → Secteur
+
+#### Automobile et mobilité
+Pièces automobiles introuvables, supports sur mesure, prototypes et objets à votre logo imprimés en 3D en nylon carbone, ASA ou ABS. Devis sous 24 h.
+Ouvrir la fiche → Secteur
+
+#### Événementiel, loisirs et objets de marque
+Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 200…
+Ouvrir la fiche →
+
+### Conditions de commande
+
+Prix, délais et livraison →
 
 Prochaine étape
 
@@ -12126,7 +12373,7 @@ URL : https://www.od3d.be/contact
 Contactez O&D Impression 3D pour un devis rapide : impression 3D industrielle, prototypage et pièces sur mesure. Atelier à Welkenraedt, province de Liège.
 
 Atelier Rue Trois Bourdons 52E4840 Welkenraedt, Belgique
-Itinéraire ↗
+Itinéraire →
 
 Téléphone: 0471 68 66 53
 
@@ -12175,7 +12422,7 @@ Avis clients
 
 ### Ils nous ont fait confiance
 
-4,9/5 sur Google, 35 avis · Voir tous les avis ↗
+4,9/5 sur Google, 35 avis · Voir tous les avis →
 
 ★★★★★
 « Superbe impression 3D, service qualité au top du top ! Je retournerais les yeux fermés ! »JL Avis Google · septembre 2025 ★★★★★

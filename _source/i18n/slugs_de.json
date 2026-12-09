@@ -127,5 +127,17 @@
  "post/simplifiez-vos-commandes-avec-un-service-impression-3d-sls": "post/bestellungen-vereinfachen-mit-einem-sls-3d-druckservice",
  "post/un-faucon-en-bas-relief-imprimé-en-3d-pour-l-artiste-jean-pierre-craninx": "post/ein-falke-als-flachrelief-im-3d-druck-fuer-den-kuenstler-jean-pierre-craninx",
  "": "",
- "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-gedrucktes-einstellteil-fuer-messmaschinen"
+ "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-gedrucktes-einstellteil-fuer-messmaschinen",
+ "secteurs/maintenance-pieces-de-rechange": "branchen/instandhaltung-ersatzteile",
+ "secteurs/outillage-gabarits-montages": "branchen/werkzeuge-vorrichtungen-lehren",
+ "secteurs/ferroviaire-collectivites-infrastructures": "branchen/bahn-kommunen-infrastruktur",
+ "secteurs/aeronautique-defense-naval": "branchen/luftfahrt-verteidigung-marine",
+ "secteurs/automobile-mobilite": "branchen/automobil-mobilitaet",
+ "secteurs/evenementiel-loisirs-objets-de-marque": "branchen/events-freizeit-markenartikel",
+ "secteurs": "branchen",
+ "services/stock-numerique-pieces-de-rechange": "leistungen/digitales-ersatzteillager",
+ "guide-conception-impression-3d": "konstruktionsleitfaden-3d-druck",
+ "commander": "bestellen",
+ "a-propos/impression-3d-aix-la-chapelle": "ueber-uns/3d-druck-aachen",
+ "a-propos/impression-3d-maastricht": "ueber-uns/3d-druck-maastricht"
 }

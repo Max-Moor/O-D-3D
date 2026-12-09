@@ -199,6 +199,8 @@ from,to
 /actualités/categories/conseils,/actualites
 /actualites/categories/guides,/actualites
 /actualités/categories/guides,/actualites
+/post/recevez-un-devis-impression-3d-rapide-avec-o-d,/post/obtenez-un-devis-en-ligne-pour-vos-impressions-3d
+/post/obtenez-un-devis-rapide-avec-o-d-impression-3d-devis-impression-3d-personnalisé,/post/obtenez-un-devis-en-ligne-pour-vos-impressions-3d
 /en/a-propos,/en/about
 /en/a-propos/impression-3d-belgique,/en/about/3d-printing-belgium
 /en/a-propos/impression-3d-eupen,/en/about/3d-printing-eupen
@@ -269,7 +271,6 @@ from,to
 /en/post/les-erreurs-à-éviter-en-impression-3d,/en/post/mistakes-to-avoid-in-3d-printing
 /en/post/maquettes-infrabel-en-3d-l-impression-3d-au-service-de-la-précision,/en/post/infrabel-3d-models-3d-printing-at-the-service-of-precision
 /en/post/obtenez-un-devis-en-ligne-pour-vos-impressions-3d,/en/post/get-an-online-quote-for-your-3d-printing-needs
-/en/post/obtenez-un-devis-rapide-avec-o-d-impression-3d-devis-impression-3d-personnalisé,/en/post/get-a-quick-quote-with-o-d-3d-printing-custom-3d-printing-quote
 /en/post/quand-choisir-le-peek-plutôt-que-l-abs,/en/post/when-to-choose-peek-over-abs
 /en/post/reproduction-3d-d-une-pièce-pour-une-logopède,/en/post/3d-reproduction-of-a-room-for-a-speech-therapist
 /en/post/reproduction-d-une-pièce-cassée-pour-un-hachoir,/en/post/reproduction-of-a-broken-part-for-a-meat-grinder
@@ -310,6 +311,18 @@ from,to
 /en/machines-materiaux/snowx-snowpod,/en/machines-materials/snowx-snowpod
 /en/machines-materiaux/metal-inox-316l,/en/machines-materials/316l-stainless-steel
 /en/post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure,/en/post/3d-printed-setup-part-for-measuring-machines
+/en/secteurs/maintenance-pieces-de-rechange,/en/sectors/maintenance-spare-parts
+/en/secteurs/outillage-gabarits-montages,/en/sectors/tooling-jigs-fixtures
+/en/secteurs/ferroviaire-collectivites-infrastructures,/en/sectors/rail-public-sector-infrastructure
+/en/secteurs/aeronautique-defense-naval,/en/sectors/aerospace-defence-naval
+/en/secteurs/automobile-mobilite,/en/sectors/automotive-mobility
+/en/secteurs/evenementiel-loisirs-objets-de-marque,/en/sectors/events-leisure-branded-items
+/en/secteurs,/en/sectors
+/en/services/stock-numerique-pieces-de-rechange,/en/services/digital-spare-parts-inventory
+/en/guide-conception-impression-3d,/en/3d-printing-design-guide
+/en/commander,/en/how-to-order
+/en/a-propos/impression-3d-aix-la-chapelle,/en/about/3d-printing-aachen
+/en/a-propos/impression-3d-maastricht,/en/about/3d-printing-maastricht
 /en/impression-3d-spa,/en/about/3d-printing-spa
 /en/coffrets-electriques-ville-de-spa,/en/projects/electrical-enclosures-city-of-spa
 /en/impression-3d-seraing,/en/about/3d-printing-seraing
@@ -328,3 +341,8 @@ from,to
 /en/impression-3d-huy,/en/about/3d-printing-huy
 /en/impression-3d-ville-liege,/en/about/3d-printing-liege-city
 /en/technologies-materiaux-impression-3d-1,/en/3d-printing-materials-technologies
+/en/post/get-a-quick-quote-with-o-d-3d-printing-custom-3d-printing-quote,/en/post/get-an-online-quote-for-your-3d-printing-needs
+/nl/post/snel-een-offerte-bij-o-d-impression-3d-3d-printofferte-op-maat,/nl/post/vraag-een-online-offerte-voor-uw-3d-prints
+/nl/post/snel-een-offerte-voor-3d-printen-bij-o-d,/nl/post/vraag-een-online-offerte-voor-uw-3d-prints
+/de/post/schnelles-angebot-bei-o-d-impression-3d-individuelles-3d-druck-angebot,/de/post/online-angebot-fuer-ihre-3d-drucke
+/de/post/schnelles-3d-druck-angebot-bei-o-d,/de/post/online-angebot-fuer-ihre-3d-drucke

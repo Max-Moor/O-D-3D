@@ -127,5 +127,17 @@
  "post/services-d-impression-3d-sls-en-ligne-pour-la-belgique-votre-allié-pour-des-pièces-sur-mesure": "post/online-sls-3d-printdiensten-voor-belgie-uw-partner-voor-onderdelen-op-maat",
  "post/simplifiez-vos-commandes-avec-un-service-impression-3d-sls": "post/vereenvoudig-uw-bestellingen-met-een-sls-3d-printservice",
  "post/un-faucon-en-bas-relief-imprimé-en-3d-pour-l-artiste-jean-pierre-craninx": "post/een-valk-in-bas-relief-in-3d-geprint-voor-kunstenaar-jean-pierre-craninx",
- "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-geprint-afstelonderdeel-voor-meetmachines"
+ "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-geprint-afstelonderdeel-voor-meetmachines",
+ "secteurs/maintenance-pieces-de-rechange": "sectoren/onderhoud-reserveonderdelen",
+ "secteurs/outillage-gabarits-montages": "sectoren/gereedschap-mallen-opspanningen",
+ "secteurs/ferroviaire-collectivites-infrastructures": "sectoren/spoor-overheid-infrastructuur",
+ "secteurs/aeronautique-defense-naval": "sectoren/luchtvaart-defensie-maritiem",
+ "secteurs/automobile-mobilite": "sectoren/automotive-mobiliteit",
+ "secteurs/evenementiel-loisirs-objets-de-marque": "sectoren/evenementen-vrije-tijd-merkartikelen",
+ "secteurs": "sectoren",
+ "services/stock-numerique-pieces-de-rechange": "diensten/digitale-voorraad-reserveonderdelen",
+ "guide-conception-impression-3d": "ontwerpgids-3d-printen",
+ "commander": "bestellen",
+ "a-propos/impression-3d-aix-la-chapelle": "over-ons/3d-printen-aken",
+ "a-propos/impression-3d-maastricht": "over-ons/3d-printen-maastricht"
 }

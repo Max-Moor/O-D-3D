@@ -14,6 +14,9 @@ for path, (src, title, lab, desc) in NEW_REAL.items():
     np_ = {"path": path, "title": title, "desc": desc, "native": s_["native"], "embed": [], "new": True, "from_post": src}
     P.append(np_); BY[path] = np_; NICE[path] = lab
 REAL[:] = [x for x in REAL if x["path"] not in NEW_REAL] + [BY[p] for p in NEW_REAL]
+_RORDER = ["coffrets-electriques-ville-de-spa", "infrabel-rails-maquette", "walibi-wagons-loup-garou", "audi-s3-pieces-endommagees", "porte-cles-bicolores-garage-lx-cars",
+           "pic-barriere-asa-retro-conception", "logopede-polypropylene", "hachoir-piece-cassee", "semelles-tabouret-40cm-gites-herve", "faucon-bas-relief-jean-pierre-craninx"]
+REAL.sort(key=lambda x: _RORDER.index(x["path"].split("/")[-1]) if x["path"].split("/")[-1] in _RORDER else 99)
 RDATA = json.load(open(ROOT / "content" / "realisations.json", encoding="utf-8"))
 
 def rimg(depth, base, size, alt, cls="", lazy=True, sizes=""):

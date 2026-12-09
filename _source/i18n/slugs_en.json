@@ -116,5 +116,17 @@
  "services/impression-3d-metal": "services/metal-3d-printing",
  "machines-materiaux/snowx-snowpod": "machines-materials/snowx-snowpod",
  "machines-materiaux/metal-inox-316l": "machines-materials/316l-stainless-steel",
- "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-printed-setup-part-for-measuring-machines"
+ "post/piece-de-reglage-imprimee-en-3d-pour-machines-de-mesure": "post/3d-printed-setup-part-for-measuring-machines",
+ "secteurs/maintenance-pieces-de-rechange": "sectors/maintenance-spare-parts",
+ "secteurs/outillage-gabarits-montages": "sectors/tooling-jigs-fixtures",
+ "secteurs/ferroviaire-collectivites-infrastructures": "sectors/rail-public-sector-infrastructure",
+ "secteurs/aeronautique-defense-naval": "sectors/aerospace-defence-naval",
+ "secteurs/automobile-mobilite": "sectors/automotive-mobility",
+ "secteurs/evenementiel-loisirs-objets-de-marque": "sectors/events-leisure-branded-items",
+ "secteurs": "sectors",
+ "services/stock-numerique-pieces-de-rechange": "services/digital-spare-parts-inventory",
+ "guide-conception-impression-3d": "3d-printing-design-guide",
+ "commander": "how-to-order",
+ "a-propos/impression-3d-aix-la-chapelle": "about/3d-printing-aachen",
+ "a-propos/impression-3d-maastricht": "about/3d-printing-maastricht"
 }

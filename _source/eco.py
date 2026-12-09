@@ -232,6 +232,10 @@ def gen_machine(p):
         if any(digits(v) and digits(v) == digits(hv) for _, hv in rows): continue
         rows.append((k, v))
     feats = hub.get("feat", [])
+    try:
+        _nb = {re.sub(r"[^a-z0-9]+", "-", m["n"].lower()).strip("-"): m.get("nb") for m in json.load(open(ROOT / "content/devis_tarifs.json", encoding="utf-8"))["machines"]}
+    except Exception: _nb = {}
+    if (_nb.get(s) or 0) > 1: rows.insert(0, ("Dans notre atelier", f'{_nb[s]} machines'))
     chip = tag_chip(d, tk) if tk else ""
     X = MACHX.get(s)
     lead = X["intro"] if X else (lead_of(p) if p["native"] else p["desc"])
