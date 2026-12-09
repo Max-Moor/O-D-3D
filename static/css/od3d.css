@@ -745,3 +745,4 @@ a.ulink{text-decoration:underline;text-underline-offset:3px;word-break:break-wor
 @media(min-width:1100px) and (max-width:1439px){.mainnav{gap:var(--s2)}.mainnav a:nth-child(4),.mainnav a:nth-child(7){display:none}}
 @media(min-width:1100px) and (max-width:1219px){.mainnav a:nth-child(3){display:none}}
 .gtab{min-width:560px}.gtab th,.gtab td{white-space:normal}
+@media(min-width:900px){.sec-head>p:has(>.btn:only-child),.sec-head>p:has(>a.btn){justify-self:end;text-align:right}}
