@@ -281,6 +281,33 @@ def mx_link(d, s):
     if path not in BY: return E(s)
     return f'<a href="{rel(d, path)}">{E(label(BY[path]))}</a>'
 
+
+# ---- couleurs brutes disponibles (source : content/devis_tarifs.json, rempli depuis l'Excel des tarifs)
+MAT_SLUG2DEVIS = {"pla": "PLA", "petg": "PETG", "abs": "ABS", "asa": "ASA", "tpu": "TPU", "pp": "Polypropylène (PP)", "pa12-cf": "PA12-CF (fibre de carbone)",
+  "pa12-gf": "PA12-GF (fibre de verre)", "pps-cf": "PPS-CF", "peek": "PEEK", "pekk": "PEKK", "ultem-pei": "ULTEM PEI 9085", "pa11-rilsan": "PA11 Rilsan (filament)",
+  "sls-nylon-pa12-gris": "Nylon PA12 gris", "sls-nylon-pa12-serie": "Nylon PA12 (série)", "sls-ultrasint-pa11": "Ultrasint PA11", "sls-ultrasint-pa11-cf": "Ultrasint PA11 CF",
+  "sls-ultrasint-pa11-esd": "Ultrasint PA11 ESD", "sls-pa12-charge-verre": "PA12 chargé verre", "sls-pa2210-fr": "PA2210 FR", "sls-pa12-grade-alimentaire": "PA12 grade alimentaire",
+  "sls-ultrasint-tpu-88a": "Ultrasint TPU 88A", "metal-inox-316l": "Inox 316L", "cnc-aluminium": "Aluminium", "cnc-laiton": "Laiton", "cnc-cuivre": "Cuivre", "cnc-bronze": "Bronze",
+  "cnc-titane": "Titane", "cnc-pom": "POM", "cnc-ertalon": "Ertalon"}
+COLDEF = {"noir": ("Noir", "#1f2326"), "blanc": ("Blanc", "#f5f6f7"), "blanccasse": ("Blanc cassé", "#eee8da"), "gris": ("Gris", "#9aa4b2"), "grisclair": ("Gris clair", "#c9ced6"),
+  "anthracite": ("Anthracite", "#3b4045"), "graphite": ("Graphite", "#4a4f55"), "argent": ("Argent", "#c0c4c8"), "rouge": ("Rouge", "#d32f2f"), "bleu": ("Bleu", "#1e63c6"),
+  "turquoise": ("Turquoise", "#1fb5ad"), "vert": ("Vert", "#2e8b4a"), "vertclair": ("Vert clair", "#8bc34a"), "jaune": ("Jaune", "#f4c20d"), "orange": ("Orange", "#f57c00"),
+  "violet": ("Violet", "#7b3fa0"), "lilas": ("Lilas pastel", "#c8a2e0"), "rose": ("Rose", "#f48fb1"), "rosepastel": ("Rose pastel", "#f8c8d8"), "marron": ("Marron", "#7b4a2a"),
+  "brunroux": ("Brun-roux", "#9c4a2a"), "beige": ("Beige", "#d8c7a6"), "sable": ("Sable", "#d9c79e"), "ivoire": ("Ivoire", "#f3ecd8"), "naturel": ("Naturel", "#e6dcc4"),
+  "ambre": ("Ambré", "#c98a2b"), "peau": ("Beige peau", "#e8c4a8"), "or": ("Or", "#c9a227"), "cuivre": ("Cuivre", "#b87333"), "bronze": ("Bronze", "#a97142"),
+  "pastel": ("Pastel", "linear-gradient(135deg,#f8c8d8,#c8e6f8,#d8f8c8)"), "fluo": ("Fluo", "linear-gradient(135deg,#c6ff00,#ff4fd8)"),
+  "translucide": ("Translucide", "linear-gradient(135deg,#ffffff,#cfe3f0)"), "anthrmet": ("Anthracite métallisé", "#4a4f55"), "acier": ("Gris acier", "#b9bfc5"),
+  "alu": ("Gris clair argenté", "#d5d9dd"), "laiton": ("Jaune doré", "#c9a74a"), "cuivrem": ("Orange-rouge métallisé", "#c8643c"), "bronzem": ("Brun doré", "#a97142"), "titane": ("Gris métallisé", "#8f9499")}
+try:
+    _DV = {m["n"]: m for m in json.load(open(ROOT / "content/devis_tarifs.json", encoding="utf-8"))["mats"]}
+except Exception: _DV = {}
+def colors_block(slug):
+    m = _DV.get(MAT_SLUG2DEVIS.get(slug, ""))
+    if not m or not m.get("cl"): return ""
+    chips = "".join(f'<span class="colchip"><i style="background:{COLDEF[c][1]}"></i>{E(COLDEF[c][0])}</span>' for c in m["cl"] if c in COLDEF)
+    return (f'<div class="panel rv"><div class="colchips">{chips}</div><p class="form-note" style="margin-top:1rem">'
+            'Couleurs brutes disponibles à l\'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.</p></div>')
+
 def gen_material_rich(p, s, X):
     d = depth_of(p["path"]); tk = tech_of(s); name = label(p); hub = HUBDATA.get(s, {})
     tname = TECH[tk]["name"] if tk else ""
@@ -300,6 +327,8 @@ def gen_material_rich(p, s, X):
     _nm = (name[:1].lower() + name[1:]) if name[1:2].islower() and "®" not in name else name
     _le = ("l'" + _nm) if _v else "le " + name
     _du = ("de l'" + _nm) if _v else "du " + name
+    _cb = colors_block(s)
+    if _cb: out += S("Couleurs disponibles", _cb, "Couleurs")
     out += S(f"Qu'est-ce que {E(_le)} ?", '<div class="prose rbody">' + "".join(f"<p>{E(x)}</p>" for x in X["what"]) + "</div>", "Le matériau")
     out += S("Points forts &amp; limites", pros_cons(X["strong"], X["limits"]).replace(">Avantages<", ">Points forts<"), "Pour / contre")
     out += S(f"Applications {E(_du)}", '<div class="grid g3">' + "".join(f'<div class="panel rv appc"><span class="hud">Secteur</span><h3>{E(a)}</h3><p>{E(b)}</p></div>' for a, b in X["apps"]) + "</div>", "Usages")
@@ -349,6 +378,8 @@ def gen_material(p):
     if s in CNC_MATS and p["path"] not in IMG:
         out = out.replace('<section class="phero">', '<section class="phero has-sym">', 1)
     if rows: out += sec("01", "Fiche technique", spec_table(rows), name)
+    _cb = colors_block(s)
+    if _cb: out += sec("", "Couleurs disponibles", _cb, "Couleurs")
     out += sec("02", "Avantages &amp; limites", pros_cons(adv, lim)) if (adv or lim) else ""
     if apps: out += sec("03", "Applications", '<div class="chips">' + "".join(f'<span class="chip">{E(x)}</span>' for x in apps) + "</div>")
     if tk:

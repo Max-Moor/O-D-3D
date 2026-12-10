@@ -55,6 +55,27 @@ INFO = {
  "POM": ("tech", ["frottement"], "Engrenages, bagues et pièces de glissement"),
  "Ertalon": ("tech", ["frottement"], "Pièces d'usure, galets et engrenages"),
 }
+# couleurs brutes disponibles à l'achat (codes affichés en pastilles sur le devis instantané)
+CL = {
+ "PLA": "noir blanc gris argent rouge bleu vert jaune orange violet rose marron beige or cuivre bronze ivoire pastel fluo translucide",
+ "PETG": "noir blanc gris argent rouge bleu vert jaune orange violet rose marron or translucide pastel fluo",
+ "ABS": "noir blanc gris argent rouge bleu vert jaune orange violet rose marron beige ivoire or",
+ "ASA": "noir blanc gris anthracite rouge bleu vert jaune orange marron sable ivoire argent",
+ "TPU": "noir blanc gris rouge bleu vert jaune orange violet rose marron translucide fluo",
+ "Polypropylène (PP)": "naturel noir blanc gris anthracite graphite bleu vert rouge orange jaune rosepastel lilas marron",
+ "PA11 Rilsan (filament)": "naturel noir", "PA12-CF (fibre de carbone)": "noir",
+ "PA12-GF (fibre de verre)": "noir naturel rouge orange jaune vertclair blanc", "PPS-CF": "noir anthrmet",
+ "PEEK": "naturel noir gris", "PEKK": "naturel noir", "ULTEM PEI 9085": "ambre noir grisclair",
+ "Nylon PA12 gris": "gris", "Nylon PA12 (série)": "blanc", "Ultrasint PA11": "blanc blanccasse", "Ultrasint PA11 CF": "noir",
+ "Ultrasint PA11 ESD": "noir", "PA12 chargé verre": "blanc gris", "PA2210 FR": "blanc", "PA12 grade alimentaire": "bleu", "Ultrasint TPU 88A": "blanc",
+ "Résine standard ou Tough (ABS-like)": "blanc noir gris translucide peau bleu rouge vert jaune orange violet rose turquoise marron",
+ "Inox 316L": "acier", "Aluminium": "alu", "Laiton": "laiton", "Cuivre": "cuivrem", "Bronze": "bronzem", "Titane": "titane",
+ "POM": "blanc noir bleu rouge jaune vert gris", "Ertalon": "ivoire noir bleu vert brunroux gris"}
+GRP = {"noir": "noir", "blanc": "blanc", "blanccasse": "blanc", "gris": "gris", "grisclair": "gris", "anthracite": "gris", "graphite": "gris",
+       "naturel": "naturel", "beige": "naturel", "sable": "naturel", "ivoire": "naturel", "peau": "naturel", "ambre": "naturel", "translucide": "translucide",
+       "rouge": "rouge", "bleu": "bleu", "turquoise": "bleu", "vert": "vert", "vertclair": "vert", "jaune": "jaune", "orange": "orange", "violet": "violet", "lilas": "violet",
+       "rose": "rose", "rosepastel": "rose", "marron": "marron", "brunroux": "marron", "pastel": "special", "fluo": "special",
+       "argent": "metal", "or": "metal", "cuivre": "metal", "bronze": "metal", "anthrmet": "metal", "acier": "metal", "alu": "metal", "laiton": "metal", "cuivrem": "metal", "bronzem": "metal", "titane": "metal"}
 import re as _re
 def colors(c):
     c = (c or "").lower(); out = []
@@ -69,7 +90,8 @@ for r in wb["Matières"].iter_rows(min_row=2, values_only=True):
     mats.append({"t": r[0], "n": NAMES.get(r[1], r[1]), "m": machines_for(r[0], r[2]), "auto": show == "Oui", "kg": r[4] or 0, "d": r[5] or 1,
                  "p": r[7] or 0, "k": r[8] or 1, "c": r[9] or "", "j": int(r[10] or 0)})
     _i = INFO.get(mats[-1]["n"], ("tech", [], ""))
-    mats[-1].update({"cat": _i[0], "pr": _i[1], "u": _i[2], "co": colors(r[9])})
+    _cl = CL.get(mats[-1]["n"], "").split()
+    mats[-1].update({"cat": _i[0], "pr": _i[1], "u": _i[2], "cl": _cl, "co": list(dict.fromkeys(GRP[x] for x in _cl))})
 rem = sorted([(int(r[0]), r[1] or 0) for r in wb["Remises quantité"].iter_rows(min_row=2, values_only=True) if r[0]], reverse=True)
 out = {"params": params, "machines": mach, "mats": mats, "remises": rem}
 (ROOT / "content/devis_tarifs.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")

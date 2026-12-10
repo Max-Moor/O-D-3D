@@ -3267,6 +3267,13 @@ Finition: Brillante
 Extérieur: Limité (UV)
 Post-traitement: Usinable, collable
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir Blanc Gris Argent Rouge Bleu Vert Jaune Orange Violet Rose Marron Beige Ivoire Or
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que l'ABS ?
@@ -3469,6 +3476,13 @@ Finition: Satinée
 Extérieur: Excellent
 UV: Haute résistance
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir Blanc Gris Anthracite Rouge Bleu Vert Jaune Orange Marron Sable Ivoire Argent
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que l'ASA ?
@@ -3666,6 +3680,13 @@ Usinabilité: Excellente
 Traitement: Compatible anodisation
 Densité: ≈ 2,7 g/cm³
 
+Couleurs
+
+### Couleurs disponibles
+
+Gris clair argenté
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que l'aluminium ?
@@ -3845,6 +3866,13 @@ Charges: Élevées
 Corrosion: Bonne résistance
 Densité: ≈ 8,8 g/cm³
 
+Couleurs
+
+### Couleurs disponibles
+
+Brun doré
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le Bronze ?
@@ -4008,6 +4036,13 @@ Conductivité électrique: Très élevée
 Conductivité thermique: Très élevée
 Aspect: Cuivré
 Densité: ≈ 8,9 g/cm³
+
+Couleurs
+
+### Couleurs disponibles
+
+Orange-rouge métallisé
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -4174,6 +4209,13 @@ Poids: Léger
 Contact: Doux pour les pièces en contact
 Famille: Polyamide 6
 
+Couleurs
+
+### Couleurs disponibles
+
+Ivoire Noir Bleu Vert Brun-roux Gris
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que l'Ertalon® (PA6) ?
@@ -4337,6 +4379,13 @@ Aspect: Doré
 Corrosion: Bonne résistance
 Conductivité: Électrique et thermique
 Densité: ≈ 8,5 g/cm³
+
+Couleurs
+
+### Couleurs disponibles
+
+Jaune doré
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -4511,6 +4560,13 @@ Humidité: Absorbe peu
 Fatigue: Rigide et résistant
 Densité: ≈ 1,4 g/cm³
 
+Couleurs
+
+### Couleurs disponibles
+
+Blanc Noir Bleu Rouge Jaune Vert Gris
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le POM (Delrin®) ?
@@ -4675,6 +4731,13 @@ Résistance: Très haute
 Corrosion: Remarquable
 Biocompatible: Selon la nuance*
 Densité: ≈ 4,5 g/cm³
+
+Couleurs
+
+### Couleurs disponibles
+
+Gris métallisé
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -4842,6 +4905,13 @@ Corrosion: Très bonne résistance
 Densité: ≈ 8 g/cm³
 Finition: Brut, microbillé ou poli miroir
 
+Couleurs
+
+### Couleurs disponibles
+
+Gris acier
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que l'inox 316L ?
@@ -4997,6 +5067,13 @@ Rigidité: Souple à moyenne
 Finition: Mate
 Origine: Biosourcée
 Chocs: Excellente résistance
+
+Couleurs
+
+### Couleurs disponibles
+
+Naturel Noir
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -5196,6 +5273,13 @@ Finition: Noire mate
 Poids: Léger
 Humidité: Faible absorption
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PA12-CF ?
@@ -5392,6 +5476,13 @@ Rigidité: Élevée
 Finition: Mate
 Résistance chimique: Élevée
 Fatigue: Bonne résistance
+
+Couleurs
+
+### Couleurs disponibles
+
+Noir Naturel Rouge Orange Jaune Vert clair Blanc
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -5590,6 +5681,13 @@ Usure & fatigue: Excellente
 Versions: CF ou GF possibles
 Machine: INTAMSYS Funmat HT
 
+Couleurs
+
+### Couleurs disponibles
+
+Naturel Noir Gris
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PEEK ?
@@ -5782,6 +5880,13 @@ Feu: Ininflammable, peu de fumées
 Versions: CF ou GF possibles
 Machine: INTAMSYS Funmat HT
 
+Couleurs
+
+### Couleurs disponibles
+
+Naturel Noir
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PEKK ?
@@ -5958,6 +6063,13 @@ Rigidité: Moyenne
 Finition: Brillante
 Résistance chimique: Élevée
 Translucide: Possible
+
+Couleurs
+
+### Couleurs disponibles
+
+Noir Blanc Gris Argent Rouge Bleu Vert Jaune Orange Violet Rose Marron Or Translucide Pastel Fluo
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -6160,6 +6272,13 @@ Rigidité: Élevée
 Finition: Brillante
 Extérieur: Déconseillé
 Couleurs: Très large palette
+
+Couleurs
+
+### Couleurs disponibles
+
+Noir Blanc Gris Argent Rouge Bleu Vert Jaune Orange Violet Rose Marron Beige Or Cuivre Bronze Ivoire Pastel Fluo Translucide
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -6375,6 +6494,13 @@ Poids: Très léger
 Résistance chimique: Excellente
 Recyclable: Oui
 
+Couleurs
+
+### Couleurs disponibles
+
+Naturel Noir Blanc Gris Anthracite Graphite Bleu Vert Rouge Orange Jaune Rose pastel Lilas pastel Marron
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PP ?
@@ -6567,6 +6693,13 @@ Finition: Noire mate
 Résistance chimique: Excellente
 Feu: Naturellement ignifugé
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir Anthracite métallisé
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PPS-CF ?
@@ -6754,6 +6887,13 @@ Rigidité: Moyenne
 Finition: Grise, grain fin
 Résistance chimique: Élevée
 Volume max.: 350 × 350 × 430 mm
+
+Couleurs
+
+### Couleurs disponibles
+
+Gris
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -6975,6 +7115,13 @@ Finition: Grise, grain fin
 Répétabilité: Élevée
 Outillage: Aucun
 
+Couleurs
+
+### Couleurs disponibles
+
+Blanc
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le Nylon PA12 série ?
@@ -7178,6 +7325,13 @@ Finition: Grise mate
 Résistance chimique: Élevée
 Stabilité: Très bonne
 
+Couleurs
+
+### Couleurs disponibles
+
+Blanc Gris
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PA12 chargé verre ?
@@ -7372,6 +7526,13 @@ Finition: Mate
 Contact alimentaire: Grade prévu*
 Procédé: SLS sans supports
 
+Couleurs
+
+### Couleurs disponibles
+
+Bleu
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PA12 alimentaire ?
@@ -7558,6 +7719,13 @@ Rigidité: Moyenne
 Finition: Blanche mate
 Feu: Ignifugé*
 Halogènes: Sans
+
+Couleurs
+
+### Couleurs disponibles
+
+Blanc
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -7746,6 +7914,13 @@ Rigidité: Souple à moyenne
 Finition: Mate
 Origine: Biosourcée
 Procédé: SLS sans supports
+
+Couleurs
+
+### Couleurs disponibles
+
+Blanc Blanc cassé
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -7941,6 +8116,13 @@ Finition: Noire mate
 Poids: Léger
 Procédé: SLS sans supports
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PA11 CF ?
@@ -8135,6 +8317,13 @@ Finition: Noire
 Propriété: ESD
 Procédé: SLS sans supports
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le PA11 ESD ?
@@ -8326,6 +8515,13 @@ Dureté: Shore 88A
 Finition: Mate
 Élasticité: Élevée
 Procédé: SLS sans supports
+
+Couleurs
+
+### Couleurs disponibles
+
+Blanc
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 
@@ -8588,6 +8784,13 @@ Finition: Satinée
 Abrasion: Élevée
 Huiles: Bonne tenue
 
+Couleurs
+
+### Couleurs disponibles
+
+Noir Blanc Gris Rouge Bleu Vert Jaune Orange Violet Rose Marron Translucide Fluo
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
+
 Le matériau
 
 ### Qu'est-ce que le TPU ?
@@ -8778,6 +8981,13 @@ Feu: Incombustible
 Normes matière: UL94 V0, FAR 25.853, EN 45545*
 Stabilité: Grande
 Machine: INTAMSYS Funmat HT
+
+Couleurs
+
+### Couleurs disponibles
+
+Ambré Noir Gris clair
+Couleurs brutes disponibles à l'achat chez nos fournisseurs, sans peinture ni teinture. Disponibilité selon stock : précisez votre couleur dans la demande.
 
 Le matériau
 

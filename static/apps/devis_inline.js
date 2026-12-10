@@ -34,13 +34,19 @@ filters:"Filtres",clear:"Effacer les filtres",f_cat:"Catégorie de matériaux",f
 sortBy:"Trier",sortCat:"Par catégorie",sortPrice:"Prix croissant",results:"matières",showAll:"Voir plus",showLess:"Voir moins",
 c_std:"Plastiques standard",c_flex:"Plastiques flexibles",c_tech:"Plastiques techniques",c_hp:"Hautes performances",c_nylon:"Nylons SLS",c_resine:"Résines",c_metal:"Métaux",
 p_chaleur:"Résistant à la chaleur",p_ext:"Extérieur et UV",p_chocs:"Résistant aux chocs",p_renforce:"Renforcé fibres",p_flexible:"Flexible",p_chimique:"Résistance chimique",p_alimentaire:"Contact alimentaire",p_esd:"Antistatique (ESD)",p_ignifuge:"Ignifugé",p_details:"Détails fins",p_conducteur:"Conducteur",p_frottement:"Faible frottement",
-co_noir:"Noir",co_blanc:"Blanc",co_gris:"Gris",co_naturel:"Naturel",co_translucide:"Translucide",co_couleurs:"Autres couleurs",co_brut:"Métal brut",
+co_noir:"Noir",co_blanc:"Blanc",co_gris:"Gris",co_naturel:"Naturel et beige",co_translucide:"Translucide",co_rouge:"Rouge",co_bleu:"Bleu",co_vert:"Vert",co_jaune:"Jaune",co_orange:"Orange",co_violet:"Violet",co_rose:"Rose",co_marron:"Marron",co_metal:"Métallisé",co_special:"Pastel et fluo",
+m_col:"Couleur",colHint:"Couleur brute du matériau, sans peinture ni teinture.",
 t_fdm:"FDM (filament)",t_sls:"SLS (poudre)",t_sla:"Résine SLA",t_metal:"Métal (SLM)",t_cnc:"Usinage CNC",withPrice:"Déposez un fichier pour filtrer par prix."
 };
-var COL={"Noir":"#2b2f33","Gris":"#9aa4b2","Blanc":"#e9ecef","Naturel":"#d8ccb0","Ambre":"#c98a2b","Acier":"#b9bfc5","Brut":"#c3c7cb"};
-var METAL={"Aluminium":"#c9cdd1","Laiton":"#c9a74a","Cuivre":"#b87333","Bronze":"#a97142","Titane":"#8f9499","Inox 316L":"#b9bfc5"};
-function colorOf(m){if(METAL[m.n])return METAL[m.n];if(/gris|grey|grau|grijs/i.test(m.c||""))return COL.Gris;var w=(m.c||"").split(/[ ,/]+/);for(var i=0;i<w.length;i++){var k=w[i].charAt(0).toUpperCase()+w[i].slice(1);if(COL[k])return COL[k];}return "#9aa4b2";}
-var CATS=["std","flex","tech","hp","nylon","resine","metal"],PROPS=["chaleur","ext","chocs","renforce","flexible","chimique","alimentaire","esd","ignifuge","details","conducteur","frottement"],COLS=["noir","blanc","gris","naturel","translucide","couleurs","brut"];
+var CD={noir:["Noir","#1f2326"],blanc:["Blanc","#f5f6f7"],blanccasse:["Blanc cassé","#eee8da"],gris:["Gris","#9aa4b2"],grisclair:["Gris clair","#c9ced6"],anthracite:["Anthracite","#3b4045"],graphite:["Graphite","#4a4f55"],argent:["Argent","#c0c4c8"],
+rouge:["Rouge","#d32f2f"],bleu:["Bleu","#1e63c6"],turquoise:["Turquoise","#1fb5ad"],vert:["Vert","#2e8b4a"],vertclair:["Vert clair","#8bc34a"],jaune:["Jaune","#f4c20d"],orange:["Orange","#f57c00"],violet:["Violet","#7b3fa0"],lilas:["Lilas pastel","#c8a2e0"],
+rose:["Rose","#f48fb1"],rosepastel:["Rose pastel","#f8c8d8"],marron:["Marron","#7b4a2a"],brunroux:["Brun-roux","#9c4a2a"],beige:["Beige","#d8c7a6"],sable:["Sable","#d9c79e"],ivoire:["Ivoire","#f3ecd8"],naturel:["Naturel","#e6dcc4"],ambre:["Ambré","#c98a2b"],peau:["Beige peau","#e8c4a8"],
+or:["Or","#c9a227"],cuivre:["Cuivre","#b87333"],bronze:["Bronze","#a97142"],pastel:["Pastel","linear-gradient(135deg,#f8c8d8,#c8e6f8,#d8f8c8)"],fluo:["Fluo","linear-gradient(135deg,#c6ff00,#ff4fd8)"],translucide:["Translucide","linear-gradient(135deg,#ffffff,#cfe3f0)"],
+anthrmet:["Anthracite métallisé","#4a4f55"],acier:["Gris acier","#b9bfc5"],alu:["Gris clair argenté","#d5d9dd"],laiton:["Jaune doré","#c9a74a"],cuivrem:["Orange-rouge métallisé","#c8643c"],bronzem:["Brun doré","#a97142"],titane:["Gris métallisé","#8f9499"]};
+function hex(c){var v=(CD[c]||["","#9aa4b2"])[1];return v.charAt(0)==="#"?v:"#cfd5dc";}
+function sw(c,cls){var d=CD[c]||[c,"#9aa4b2"];return '<i class="'+(cls||"dq-dot")+'" style="background:'+d[1]+'" title="'+esc(d[0])+'"></i>';}
+function colorOf(m){var l=m.cl||[];if(S.color&&l.indexOf(S.color)>=0)return hex(S.color);return hex(l.indexOf("gris")>=0?"gris":(l[0]||"gris"));}
+var CATS=["std","flex","tech","hp","nylon","resine","metal"],PROPS=["chaleur","ext","chocs","renforce","flexible","chimique","alimentaire","esd","ignifuge","details","conducteur","frottement"],COLS=["noir","blanc","gris","naturel","translucide","rouge","bleu","vert","jaune","orange","violet","rose","marron","metal","special"];
 var TECHS=[["FDM",T.t_fdm],["SLS",T.t_sls],["Résine SLA",T.t_sla],["Métal",T.t_metal],["CNC",T.t_cnc]];
 var FACETS=[["cat",T.f_cat,CATS.map(function(k){return [k,T["c_"+k]];}),function(m){return [m.cat];}],["tech",T.f_tech,TECHS,function(m){return [m.t];}],["prop",T.f_prop,PROPS.map(function(k){return [k,T["p_"+k]];}),function(m){return m.pr||[];}],["col",T.f_col,COLS.map(function(k){return [k,T["co_"+k]];}),function(m){return m.co||[];}]];
 var MACH={};D.machines.forEach(function(m){MACH[m.n]=m;});
@@ -138,7 +144,7 @@ function side(){
   var all=D.mats.map(function(m,i){return {m:m,i:i,p:price(m)};}),h="";
   FACETS.forEach(function(f){var opts=f[2].map(function(o){var n=all.filter(function(x){return match(x.m,f[0])&&f[3](x.m).indexOf(o[0])>=0&&okPrice(x);}).length;return [o[0],o[1],n];}).filter(function(o){return o[2]>0||S.fl[f[0]].indexOf(o[0])>=0;});
     var lim=(S.more[f[0]]||f[0]==="cat"||f[0]==="tech")?99:5;
-    h+='<details class="dq-fac" open><summary>'+f[1]+'</summary><div class="dq-opts">'+opts.map(function(o,j){return '<label class="dq-opt'+(j>=lim?' hide':'')+'"><input type="checkbox" data-fk="'+f[0]+'" value="'+esc(o[0])+'"'+(S.fl[f[0]].indexOf(o[0])>=0?' checked':'')+'>'+(f[0]==="col"?'<i class="dq-dot" style="background:'+({noir:"#2b2f33",blanc:"#f4f5f6",gris:"#9aa4b2",naturel:"#d8ccb0",translucide:"linear-gradient(135deg,#fff,#cfe3f0)",couleurs:"conic-gradient(#e53935,#fbc02d,#43a047,#1e88e5,#8e24aa,#e53935)",brut:"#b9bfc5"}[o[0]])+'"></i>':'')+'<span>'+esc(o[1])+'</span><em>'+o[2]+'</em></label>';}).join("")+(opts.length>5&&f[0]!=="cat"&&f[0]!=="tech"?'<button type="button" class="dq-link" data-more="'+f[0]+'">'+(S.more[f[0]]?T.showLess:T.showAll)+'</button>':'')+'</div></details>';});
+    h+='<details class="dq-fac" open><summary>'+f[1]+'</summary><div class="dq-opts">'+opts.map(function(o,j){return '<label class="dq-opt'+(j>=lim?' hide':'')+'"><input type="checkbox" data-fk="'+f[0]+'" value="'+esc(o[0])+'"'+(S.fl[f[0]].indexOf(o[0])>=0?' checked':'')+'>'+(f[0]==="col"?'<i class="dq-dot" style="background:'+({noir:"#1f2326",blanc:"#f5f6f7",gris:"#9aa4b2",naturel:"#e6dcc4",translucide:"linear-gradient(135deg,#fff,#cfe3f0)",rouge:"#d32f2f",bleu:"#1e63c6",vert:"#2e8b4a",jaune:"#f4c20d",orange:"#f57c00",violet:"#7b3fa0",rose:"#f48fb1",marron:"#7b4a2a",metal:"linear-gradient(135deg,#e6e8ea,#9aa1a8,#c9a227)",special:"linear-gradient(135deg,#c6ff00,#ff4fd8,#c8e6f8)"}[o[0]])+'"></i>':'')+'<span>'+esc(o[1])+'</span><em>'+o[2]+'</em></label>';}).join("")+(opts.length>5&&f[0]!=="cat"&&f[0]!=="tech"?'<button type="button" class="dq-link" data-more="'+f[0]+'">'+(S.more[f[0]]?T.showLess:T.showAll)+'</button>':'')+'</div></details>';});
   var ps=all.map(pval).filter(function(v){return v!=null;});
   h+='<details class="dq-fac" open><summary>'+T.f_price+'</summary><div class="dq-opts">';
   if(ps.length){var lo=Math.floor(Math.min.apply(null,ps)),hi=Math.ceil(Math.max.apply(null,ps));if(S.pmax==null||S.pmax>hi)S.pmax=hi;if(S.pmax<lo)S.pmax=lo;
@@ -154,7 +160,7 @@ function card(o){var m=o.m,p=o.p,pr;
     else if(p.ask)pr='<div class="p ask">'+T.ask+'</div>';
     else pr='<div class="p">'+eur(p.lo)+' – '+eur(p.hi)+'<small>'+(P.htva?T.vat:T.vatInc)+' · '+p.days+' '+T.days+'</small></div>';
     var tl=(TECHS.filter(function(t){return t[0]===m.t;})[0]||[0,m.t])[1];
-    return '<button type="button" class="dq-card'+(p&&p.big?' dim':'')+'" data-i="'+o.i+'" aria-pressed="'+(o.i===S.sel)+'"><span class="t"><span>'+esc(tl)+'</span></span><span class="n">'+esc(m.n)+'</span><span class="u">'+esc(m.u||"")+'</span>'+((m.pr||[]).length?'<span class="tags">'+m.pr.slice(0,3).map(function(k){return '<i>'+T["p_"+k]+'</i>';}).join("")+'</span>':'')+'<span class="c"><i class="dq-dot" style="background:'+colorOf(m)+'"></i>'+esc(m.c)+'</span>'+pr+'</button>';}
+    return '<button type="button" class="dq-card'+(p&&p.big?' dim':'')+'" data-i="'+o.i+'" aria-pressed="'+(o.i===S.sel)+'"><span class="t"><span>'+esc(tl)+'</span></span><span class="n">'+esc(m.n)+'</span><span class="u">'+esc(m.u||"")+'</span>'+((m.pr||[]).length?'<span class="tags">'+m.pr.slice(0,3).map(function(k){return '<i>'+T["p_"+k]+'</i>';}).join("")+'</span>':'')+'<span class="sw" title="'+esc((m.cl||[]).map(function(c){return (CD[c]||[c])[0];}).join(", "))+'">'+(m.cl||[]).slice(0,10).map(function(c){return sw(c);}).join("")+((m.cl||[]).length>10?'<em>+'+((m.cl||[]).length-10)+'</em>':'')+'</span>'+pr+'</button>';}
 function cards(keepSide){
   var list=D.mats.map(function(m,i){return {m:m,i:i,p:price(m)};}).filter(function(o){return match(o.m)&&okPrice(o);});
   var key=function(o){return o.p&&o.p.tot?o.p.tot:(o.p&&o.p.ask?1e9:2e9);};
@@ -171,7 +177,7 @@ function cards(keepSide){
   $("#dqFn").textContent=n?"("+n+")":"";
   if(!keepSide)side();
 }
-$("#dqGrid").onclick=function(e){var b=e.target.closest(".dq-card");if(!b)return;S.sel=+b.dataset.i;if(V3&&S.geo)V3.then(function(l){l.tint(colorOf(cur()));});render();if(innerWidth<900)$("#dqSum").scrollIntoView({behavior:"smooth",block:"start"});};
+$("#dqGrid").onclick=function(e){var b=e.target.closest(".dq-card");if(!b)return;S.sel=+b.dataset.i;render();if(V3&&S.geo)V3.then(function(l){l.tint(colorOf(cur()));});if(innerWidth<900)$("#dqSum").scrollIntoView({behavior:"smooth",block:"start"});};
 function res(){
   var m=cur(),el=$("#dqRes"),h="";
   if(S.qty>P.qmax){h='<div class="hud">'+T.est+'</div><p>'+T.over+'</p>';}
@@ -189,7 +195,10 @@ function res(){
       if(P.express)h+='<label class="dq-chk"><input type="checkbox" id="dqX"'+(S.express?' checked':'')+'><span>'+T.express+'</span></label>';
       h+='<p class="dq-note" style="margin-top:1rem">'+T.estSub+'</p>';}
   }
+  if(m&&S.geo&&S.qty<=P.qmax&&(m.cl||[]).length){var pp=price(m);if(!pp.big){if((m.cl||[]).indexOf(S.color)<0)S.color=m.cl.indexOf("noir")>=0?"noir":m.cl[0];
+    h+='<div style="margin-top:1rem"><span class="dq-lbl">'+T.m_col+' : <b id="dqColN">'+esc(CD[S.color][0])+'</b></span><div class="dq-cols" id="dqCols">'+m.cl.map(function(c){return '<button type="button" data-c="'+c+'" aria-pressed="'+(c===S.color)+'" aria-label="'+esc(CD[c][0])+'" title="'+esc(CD[c][0])+'">'+sw(c,"dq-sw")+'</button>';}).join("")+'</div><p class="dq-note" style="margin-top:.4rem">'+T.colHint+'</p></div>';}}
   el.innerHTML=h;
+  var cc=$("#dqCols");if(cc)cc.onclick=function(e){var b=e.target.closest("button");if(!b)return;S.color=b.dataset.c;[].forEach.call(cc.children,function(x){x.setAttribute("aria-pressed",x===b);});$("#dqColN").textContent=CD[S.color][0];if(V3&&S.geo)V3.then(function(l){l.tint(colorOf(cur()));});};
   var f=$("#dqInf");if(f)f.onclick=function(e){var b=e.target.closest("button");if(!b)return;S.infill=parseFloat(b.dataset.v);render();};
   var x=$("#dqX");if(x)x.onchange=function(){S.express=x.checked;render();};
   var m2=cur(),p2=m2&&S.geo?price(m2):null;
@@ -202,6 +211,7 @@ function summary(){
   if(S.name)L.push(T.file+" : "+S.name+(S.geo?" ("+dims().map(function(v){return num(v,1);}).join(" × ")+" mm, "+num(vol(),1)+" cm³)":""));
   if(m)L.push(T.m_mat+" : "+m.n+" ("+m.t+")"+(p&&p.mc?" · "+T.m_mach+" : "+p.mc.n:""));
   if(m&&m.t==="FDM"&&p&&p.tot)L.push(T.m_infill+" : "+Math.round(S.infill*100)+" %");
+  if(m&&S.color&&(m.cl||[]).indexOf(S.color)>=0)L.push(T.m_col+" : "+CD[S.color][0]);
   L.push(T.m_qty+" : "+S.qty);
   if(p&&p.tot)L.push(T.estim+" : "+eur(p.lo)+" – "+eur(p.hi)+" "+(P.htva?T.vat:T.vatInc));else if(p&&p.ask)L.push(T.estim+" : "+T.ask);
   if(P.express)L.push("Express : "+(S.express?T.yes:T.no));
