@@ -163,7 +163,18 @@
    "p": 0.05,
    "k": 1,
    "c": "Noir, blanc, gris, couleurs standard",
-   "j": 0
+   "j": 0,
+   "cat": "std",
+   "pr": [
+    "details"
+   ],
+   "u": "Prototypes visuels, maquettes et pièces d'aspect",
+   "co": [
+    "noir",
+    "blanc",
+    "gris",
+    "couleurs"
+   ]
   },
   {
    "t": "FDM",
@@ -180,7 +191,19 @@
    "p": 0.06,
    "k": 1.05,
    "c": "Noir, blanc, gris, translucide",
-   "j": 0
+   "j": 0,
+   "cat": "std",
+   "pr": [
+    "chocs",
+    "chimique"
+   ],
+   "u": "Pièces fonctionnelles du quotidien et boîtiers",
+   "co": [
+    "noir",
+    "blanc",
+    "gris",
+    "translucide"
+   ]
   },
   {
    "t": "FDM",
@@ -197,7 +220,18 @@
    "p": 0.1,
    "k": 1.15,
    "c": "Noir, blanc, gris",
-   "j": 0
+   "j": 0,
+   "cat": "std",
+   "pr": [
+    "chaleur",
+    "chocs"
+   ],
+   "u": "Boîtiers et pièces techniques résistantes",
+   "co": [
+    "noir",
+    "blanc",
+    "gris"
+   ]
   },
   {
    "t": "FDM",
@@ -214,7 +248,19 @@
    "p": 0.1,
    "k": 1.15,
    "c": "Noir, blanc, gris",
-   "j": 0
+   "j": 0,
+   "cat": "std",
+   "pr": [
+    "ext",
+    "chaleur",
+    "chocs"
+   ],
+   "u": "Pièces d'extérieur exposées au soleil et à la pluie",
+   "co": [
+    "noir",
+    "blanc",
+    "gris"
+   ]
   },
   {
    "t": "FDM",
@@ -231,7 +277,17 @@
    "p": 0.08,
    "k": 1.3,
    "c": "Noir, blanc",
-   "j": 0
+   "j": 0,
+   "cat": "flex",
+   "pr": [
+    "flexible",
+    "chocs"
+   ],
+   "u": "Joints, amortisseurs et mors doux",
+   "co": [
+    "noir",
+    "blanc"
+   ]
   },
   {
    "t": "FDM",
@@ -248,7 +304,16 @@
    "p": 0.1,
    "k": 1.25,
    "c": "Noir carbone",
-   "j": 6
+   "j": 6,
+   "cat": "tech",
+   "pr": [
+    "renforce",
+    "chaleur"
+   ],
+   "u": "Gabarits, supports et pièces mécaniques rigides",
+   "co": [
+    "noir"
+   ]
   },
   {
    "t": "FDM",
@@ -265,7 +330,18 @@
    "p": 0.1,
    "k": 1.25,
    "c": "Noir / gris naturel",
-   "j": 6
+   "j": 6,
+   "cat": "tech",
+   "pr": [
+    "renforce",
+    "chaleur"
+   ],
+   "u": "Pièces structurelles rigides et stables",
+   "co": [
+    "noir",
+    "gris",
+    "naturel"
+   ]
   },
   {
    "t": "FDM",
@@ -282,7 +358,16 @@
    "p": 0.12,
    "k": 1.35,
    "c": "Naturel / noir",
-   "j": 6
+   "j": 6,
+   "cat": "tech",
+   "pr": [
+    "chimique"
+   ],
+   "u": "Pièces légères résistantes aux produits chimiques",
+   "co": [
+    "noir",
+    "naturel"
+   ]
   },
   {
    "t": "FDM",
@@ -299,7 +384,18 @@
    "p": 0.12,
    "k": 1.4,
    "c": "Noir",
-   "j": 8
+   "j": 8,
+   "cat": "hp",
+   "pr": [
+    "chaleur",
+    "chimique",
+    "renforce",
+    "ignifuge"
+   ],
+   "u": "Pièces techniques en environnement chaud ou chimique",
+   "co": [
+    "noir"
+   ]
   },
   {
    "t": "FDM",
@@ -316,7 +412,17 @@
    "p": 0.1,
    "k": 1.25,
    "c": "Noir / naturel",
-   "j": 7
+   "j": 7,
+   "cat": "tech",
+   "pr": [
+    "chocs",
+    "chimique"
+   ],
+   "u": "Pièces résistantes aux chocs et à la fatigue",
+   "co": [
+    "noir",
+    "naturel"
+   ]
   },
   {
    "t": "FDM",
@@ -330,7 +436,17 @@
    "p": 0.15,
    "k": 1.6,
    "c": "Naturel (beige)",
-   "j": 10
+   "j": 10,
+   "cat": "hp",
+   "pr": [
+    "chaleur",
+    "chimique",
+    "ignifuge"
+   ],
+   "u": "Pièces haute température pour l'industrie",
+   "co": [
+    "naturel"
+   ]
   },
   {
    "t": "FDM",
@@ -344,7 +460,17 @@
    "p": 0.15,
    "k": 1.6,
    "c": "Naturel",
-   "j": 10
+   "j": 10,
+   "cat": "hp",
+   "pr": [
+    "chaleur",
+    "chimique",
+    "ignifuge"
+   ],
+   "u": "Alternative au PEEK, très résistante à la chaleur",
+   "co": [
+    "naturel"
+   ]
   },
   {
    "t": "FDM",
@@ -358,7 +484,17 @@
    "p": 0.12,
    "k": 1.45,
    "c": "Ambre / noir",
-   "j": 8
+   "j": 8,
+   "cat": "hp",
+   "pr": [
+    "chaleur",
+    "ignifuge"
+   ],
+   "u": "Pièces ignifugées pour l'aéronautique et le ferroviaire",
+   "co": [
+    "noir",
+    "couleurs"
+   ]
   },
   {
    "t": "SLS",
@@ -373,7 +509,18 @@
    "p": 0.15,
    "k": 1.15,
    "c": "Gris brut / teinté noir",
-   "j": 6
+   "j": 6,
+   "cat": "nylon",
+   "pr": [
+    "chocs",
+    "chimique"
+   ],
+   "u": "Pièces fonctionnelles aux formes complexes",
+   "co": [
+    "noir",
+    "gris",
+    "brut"
+   ]
   },
   {
    "t": "SLS",
@@ -388,7 +535,17 @@
    "p": 0.12,
    "k": 1.1,
    "c": "Gris / noir",
-   "j": 6
+   "j": 6,
+   "cat": "nylon",
+   "pr": [
+    "chocs",
+    "chimique"
+   ],
+   "u": "Petites et moyennes séries de pièces fonctionnelles",
+   "co": [
+    "noir",
+    "gris"
+   ]
   },
   {
    "t": "SLS",
@@ -403,7 +560,17 @@
    "p": 0.15,
    "k": 1.2,
    "c": "Gris naturel / noir",
-   "j": 7
+   "j": 7,
+   "cat": "nylon",
+   "pr": [
+    "chocs"
+   ],
+   "u": "Clips et pièces soumises aux chocs",
+   "co": [
+    "noir",
+    "gris",
+    "naturel"
+   ]
   },
   {
    "t": "SLS",
@@ -418,7 +585,15 @@
    "p": 0.15,
    "k": 1.35,
    "c": "Noir carbone",
-   "j": 8
+   "j": 8,
+   "cat": "nylon",
+   "pr": [
+    "renforce"
+   ],
+   "u": "Pièces rigides et légères",
+   "co": [
+    "noir"
+   ]
   },
   {
    "t": "SLS",
@@ -433,7 +608,15 @@
    "p": 0.15,
    "k": 1.3,
    "c": "Noir ESD",
-   "j": 8
+   "j": 8,
+   "cat": "nylon",
+   "pr": [
+    "esd"
+   ],
+   "u": "Pièces pour l'électronique, sans décharge statique",
+   "co": [
+    "noir"
+   ]
   },
   {
    "t": "SLS",
@@ -448,7 +631,17 @@
    "p": 0.15,
    "k": 1.3,
    "c": "Blanc / gris",
-   "j": 8
+   "j": 8,
+   "cat": "nylon",
+   "pr": [
+    "renforce",
+    "chaleur"
+   ],
+   "u": "Pièces rigides et stables à la chaleur",
+   "co": [
+    "blanc",
+    "gris"
+   ]
   },
   {
    "t": "SLS",
@@ -463,7 +656,15 @@
    "p": 0.15,
    "k": 1.3,
    "c": "Blanc",
-   "j": 8
+   "j": 8,
+   "cat": "nylon",
+   "pr": [
+    "ignifuge"
+   ],
+   "u": "Pièces ignifugées et boîtiers électriques",
+   "co": [
+    "blanc"
+   ]
   },
   {
    "t": "SLS",
@@ -478,7 +679,15 @@
    "p": 0.15,
    "k": 1.3,
    "c": "Blanc",
-   "j": 8
+   "j": 8,
+   "cat": "nylon",
+   "pr": [
+    "alimentaire"
+   ],
+   "u": "Pièces en contact avec les aliments",
+   "co": [
+    "blanc"
+   ]
   },
   {
    "t": "SLS",
@@ -493,7 +702,16 @@
    "p": 0.15,
    "k": 1.35,
    "c": "Gris / noir",
-   "j": 7
+   "j": 7,
+   "cat": "flex",
+   "pr": [
+    "flexible"
+   ],
+   "u": "Pièces souples aux formes complexes",
+   "co": [
+    "noir",
+    "gris"
+   ]
   },
   {
    "t": "Résine SLA",
@@ -507,7 +725,16 @@
    "p": 0.12,
    "k": 1.25,
    "c": "Gris standard, Blanc, Tough ABS-like",
-   "j": 5
+   "j": 5,
+   "cat": "resine",
+   "pr": [
+    "details"
+   ],
+   "u": "Maquettes, figurines et pièces lisses très détaillées",
+   "co": [
+    "blanc",
+    "gris"
+   ]
   },
   {
    "t": "Métal",
@@ -521,7 +748,16 @@
    "p": 0.2,
    "k": 1.5,
    "c": "Acier brut / microbillé",
-   "j": 12
+   "j": 12,
+   "cat": "metal",
+   "pr": [
+    "chaleur",
+    "chimique"
+   ],
+   "u": "Petites pièces en métal aux formes complexes",
+   "co": [
+    "brut"
+   ]
   },
   {
    "t": "CNC",
@@ -535,7 +771,13 @@
    "p": 0.35,
    "k": 1.3,
    "c": "Brut d'usinage",
-   "j": 8
+   "j": 8,
+   "cat": "metal",
+   "pr": [],
+   "u": "Pièces légères et précises",
+   "co": [
+    "brut"
+   ]
   },
   {
    "t": "CNC",
@@ -549,7 +791,13 @@
    "p": 0.35,
    "k": 1.3,
    "c": "Brut d'usinage",
-   "j": 8
+   "j": 8,
+   "cat": "metal",
+   "pr": [],
+   "u": "Pièces techniques et décoratives, raccords",
+   "co": [
+    "brut"
+   ]
   },
   {
    "t": "CNC",
@@ -563,7 +811,15 @@
    "p": 0.35,
    "k": 1.35,
    "c": "Brut d'usinage",
-   "j": 8
+   "j": 8,
+   "cat": "metal",
+   "pr": [
+    "conducteur"
+   ],
+   "u": "Pièces conductrices",
+   "co": [
+    "brut"
+   ]
   },
   {
    "t": "CNC",
@@ -577,7 +833,15 @@
    "p": 0.35,
    "k": 1.35,
    "c": "Brut d'usinage",
-   "j": 8
+   "j": 8,
+   "cat": "metal",
+   "pr": [
+    "frottement"
+   ],
+   "u": "Bagues et pièces de frottement",
+   "co": [
+    "brut"
+   ]
   },
   {
    "t": "CNC",
@@ -591,7 +855,16 @@
    "p": 0.4,
    "k": 1.6,
    "c": "Brut d'usinage",
-   "j": 10
+   "j": 10,
+   "cat": "metal",
+   "pr": [
+    "chaleur",
+    "chimique"
+   ],
+   "u": "Pièces légères et très résistantes",
+   "co": [
+    "brut"
+   ]
   },
   {
    "t": "CNC",
@@ -605,7 +878,16 @@
    "p": 0.3,
    "k": 1.15,
    "c": "Blanc / noir",
-   "j": 7
+   "j": 7,
+   "cat": "tech",
+   "pr": [
+    "frottement"
+   ],
+   "u": "Engrenages, bagues et pièces de glissement",
+   "co": [
+    "noir",
+    "blanc"
+   ]
   },
   {
    "t": "CNC",
@@ -619,7 +901,16 @@
    "p": 0.3,
    "k": 1.15,
    "c": "Blanc / noir",
-   "j": 7
+   "j": 7,
+   "cat": "tech",
+   "pr": [
+    "frottement"
+   ],
+   "u": "Pièces d'usure, galets et engrenages",
+   "co": [
+    "noir",
+    "blanc"
+   ]
   }
  ],
  "remises": [

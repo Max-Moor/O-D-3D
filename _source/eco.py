@@ -72,7 +72,7 @@ TECH = {
    "ideal": ["Petites pièces en vrai métal", "Formes impossibles à usiner : canaux, treillis, pièces allégées", "Pièces uniques et petites séries sans moule", "Bijoux, objets et prototypes métalliques"],
    "limits": ["Volume max. 80 × 80 × 100 mm", "Une matière pour l'instant : inox 316L", "Supports métalliques à retirer, finition à prévoir"],
    "comp": []},
- "cnc": {"name": "CNC", "long": "Usinage à commande numérique", "url": "services/usinage-cnc",
+ "cnc": {"name": "CNC", "long": "Usinage numérique", "url": "services/usinage-cnc",
    "machines": ["tooldance-x1-cnc"],
    "mats": ["cnc-aluminium", "cnc-laiton", "cnc-cuivre", "cnc-bronze", "cnc-titane", "cnc-pom", "cnc-ertalon"],
    "steps": [("Un bloc de matière", "On part d'un bloc brut : aluminium, laiton, plastique technique…"),
@@ -442,7 +442,7 @@ def gen_parc():
     tiles = "".join(f'<a class="ecot" style="--eco:{ECO_COL[k]}" href="#{k}"><span class="hud">{E(t["long"])}</span><b>{E(t["name"])}</b><p>{E(ECO_TXT[k][1])}</p>'
                     f'<span class="cnt">{len(t["machines"])} machine{"s" if len(t["machines"]) > 1 else ""}{" · " + str(len(t["mats"])) + (" matières" if len(t["mats"]) > 1 else " matière") if t["mats"] else ""}</span><i class="arr">↓</i></a>' for k, t in TECH.items())
     hero = (f'<section class="phero eco-hero"><div class="wrap">{crumbs("machines-materiaux", d)}<div class="hud eyebrow">Parc machines &amp; matières</div>'
-            f'<h1>Nos 4 technologies, un seul atelier</h1>'
+            f'<h1>Nos {len(TECH)} technologies, un seul atelier</h1>'
             f'<p class="lead">Chaque technologie est un écosystème complet : un procédé, ses machines, ses matières. {nm} machines et {nt} matières, rangées pour que vous trouviez la bonne combinaison en un coup d\'œil.</p>'
             f'<div class="ecomap">{tiles}</div></div></section>')
     need = '<div class="needs">' + "".join(f'<a class="need" style="--eco:{ECO_COL[k]}" href="#{k}"><span class="q">Vous avez besoin de…</span><p>{E(txt)}</p><b>{E(TECH[k]["name"])} →</b></a>' for k, txt in ECO_NEED) + "</div>"

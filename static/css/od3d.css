@@ -746,3 +746,5 @@ a.ulink{text-decoration:underline;text-underline-offset:3px;word-break:break-wor
 @media(min-width:1100px) and (max-width:1219px){.mainnav a:nth-child(3){display:none}}
 .gtab{min-width:560px}.gtab th,.gtab td{white-space:normal}
 @media(min-width:900px){.sec-head>p:has(>.btn:only-child),.sec-head>p:has(>a.btn){justify-self:end;text-align:right}}
+@media(min-width:760px) and (max-width:1199px){.ecomap,.needs{grid-template-columns:repeat(6,1fr)}.ecomap>*,.needs>*{grid-column:span 2}.ecomap>:nth-child(n+4),.needs>:nth-child(n+4){grid-column:span 3}}
+@media(min-width:1200px){.ecomap,.needs{grid-template-columns:repeat(5,1fr)}.ecomap>*,.needs>*{grid-column:auto}.ecot{padding:var(--s3) 20px}.need{padding:var(--s3) 20px}}

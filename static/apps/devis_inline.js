@@ -29,12 +29,20 @@ noAuto:"Envoyer ma demande",
 vat:"HTVA",vatInc:"TVAC",excl:"+ 21 % TVA",
 heavy:"Fichier de plus de 15 Mo : il ne pourra pas être joint automatiquement, nous vous recontacterons pour le récupérer.",
 quote:"Devis instantané",file:"Fichier",estim:"Estimation affichée",yes:"oui",no:"non",comment:"Commentaire",none:"aucun",
-merci:"/merci",contact:"/contact",nomat:"Aucune matière dans cette catégorie."
+merci:"/merci",contact:"/contact",nomat:"Aucune matière ne correspond à ces filtres.",
+filters:"Filtres",clear:"Effacer les filtres",f_cat:"Catégorie de matériaux",f_tech:"Technologie",f_prop:"Propriétés",f_col:"Couleurs",f_price:"Prix maximum",
+sortBy:"Trier",sortCat:"Par catégorie",sortPrice:"Prix croissant",results:"matières",showAll:"Voir plus",showLess:"Voir moins",
+c_std:"Plastiques standard",c_flex:"Plastiques flexibles",c_tech:"Plastiques techniques",c_hp:"Hautes performances",c_nylon:"Nylons SLS",c_resine:"Résines",c_metal:"Métaux",
+p_chaleur:"Résistant à la chaleur",p_ext:"Extérieur et UV",p_chocs:"Résistant aux chocs",p_renforce:"Renforcé fibres",p_flexible:"Flexible",p_chimique:"Résistance chimique",p_alimentaire:"Contact alimentaire",p_esd:"Antistatique (ESD)",p_ignifuge:"Ignifugé",p_details:"Détails fins",p_conducteur:"Conducteur",p_frottement:"Faible frottement",
+co_noir:"Noir",co_blanc:"Blanc",co_gris:"Gris",co_naturel:"Naturel",co_translucide:"Translucide",co_couleurs:"Autres couleurs",co_brut:"Métal brut",
+t_fdm:"FDM (filament)",t_sls:"SLS (poudre)",t_sla:"Résine SLA",t_metal:"Métal (SLM)",t_cnc:"Usinage CNC",withPrice:"Déposez un fichier pour filtrer par prix."
 };
 var COL={"Noir":"#2b2f33","Gris":"#9aa4b2","Blanc":"#e9ecef","Naturel":"#d8ccb0","Ambre":"#c98a2b","Acier":"#b9bfc5","Brut":"#c3c7cb"};
 var METAL={"Aluminium":"#c9cdd1","Laiton":"#c9a74a","Cuivre":"#b87333","Bronze":"#a97142","Titane":"#8f9499","Inox 316L":"#b9bfc5"};
 function colorOf(m){if(METAL[m.n])return METAL[m.n];if(/gris|grey|grau|grijs/i.test(m.c||""))return COL.Gris;var w=(m.c||"").split(/[ ,/]+/);for(var i=0;i<w.length;i++){var k=w[i].charAt(0).toUpperCase()+w[i].slice(1);if(COL[k])return COL[k];}return "#9aa4b2";}
-var TECH=[["",T.all],["FDM","FDM"],["SLS","SLS"],["Résine SLA",T.resin],["Métal",T.metal],["CNC","CNC"]];
+var CATS=["std","flex","tech","hp","nylon","resine","metal"],PROPS=["chaleur","ext","chocs","renforce","flexible","chimique","alimentaire","esd","ignifuge","details","conducteur","frottement"],COLS=["noir","blanc","gris","naturel","translucide","couleurs","brut"];
+var TECHS=[["FDM",T.t_fdm],["SLS",T.t_sls],["Résine SLA",T.t_sla],["Métal",T.t_metal],["CNC",T.t_cnc]];
+var FACETS=[["cat",T.f_cat,CATS.map(function(k){return [k,T["c_"+k]];}),function(m){return [m.cat];}],["tech",T.f_tech,TECHS,function(m){return [m.t];}],["prop",T.f_prop,PROPS.map(function(k){return [k,T["p_"+k]];}),function(m){return m.pr||[];}],["col",T.f_col,COLS.map(function(k){return [k,T["co_"+k]];}),function(m){return m.co||[];}]];
 var MACH={};D.machines.forEach(function(m){MACH[m.n]=m;});
 var S={geo:null,file:null,name:"",scale:1,qty:1,infill:P.infill,sel:-1,f:"",express:false,manual:false};
 function $(s,e){return (e||root).querySelector(s);}
@@ -46,7 +54,7 @@ root.innerHTML=
 '<div class="dq-top"><div class="dq-view" id="dqView" tabindex="0" role="button" aria-label="'+T.browse+'"><div class="dq-drop"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 16V4m0 0l-4 4m4-4l4 4M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></svg><strong>'+T.drop+'</strong><span>'+T.dropSub+'</span><span class="btn btn-p">'+T.browse+'</span><span style="margin-top:.9rem;font-size:.8rem">'+T.priv+'</span></div></div>'+
 '<input type="file" id="dqFile" accept=".stl,.3mf,.step,.stp" hidden>'+
 '<div class="panel dq-info" id="dqInfo"><div class="dq-warn">'+T.noFile+'</div><div><span class="dq-lbl">'+T.qty+'</span><div class="dq-qty"><button type="button" data-q="-1" aria-label="-">−</button><input id="dqQty" type="number" min="1" value="1" inputmode="numeric"><button type="button" data-q="1" aria-label="+">+</button></div></div></div></div>'+
-'<div><div class="dq-bar"><h2 class="h3">'+T.mats+'</h2><div class="dq-filters" id="dqFilt">'+TECH.map(function(t){return '<button type="button" data-f="'+t[0]+'" aria-pressed="'+(t[0]===""?"true":"false")+'">'+t[1]+'</button>';}).join("")+'</div></div><div class="dq-grid" id="dqGrid" style="margin-top:14px"></div></div>'+
+'<div class="dq-mwrap"><div class="dq-bar"><h2 class="h3">'+T.mats+'</h2><div class="dq-tools"><button type="button" class="dq-ftog" id="dqFtog" aria-expanded="false">'+T.filters+' <span id="dqFn"></span></button><label class="dq-sort">'+T.sortBy+' <select id="dqSort"><option value="cat">'+T.sortCat+'</option><option value="price">'+T.sortPrice+'</option></select></label></div></div><aside class="dq-side" id="dqSide" aria-label="'+T.filters+'"></aside><div class="dq-act" id="dqAct"></div><div id="dqGrid"></div></div>'+
 '<div class="dq-sum" id="dqSum"><div class="panel dq-res" id="dqRes"></div><form class="panel dq-form" id="dqForm" novalidate>'+
 '<p class="sr" aria-hidden="true"><label>bot <input name="bot" tabindex="-1" autocomplete="off"></label></p>'+
 '<div><label class="dq-lbl" for="dqN">'+T.f_nom+'</label><input id="dqN" name="nom" autocomplete="family-name" required></div>'+
@@ -66,7 +74,12 @@ view.addEventListener("drop",function(e){if(e.dataTransfer.files[0])load(e.dataT
 inp.onchange=function(){if(inp.files[0])load(inp.files[0]);};
 root.addEventListener("click",function(e){var b=e.target.closest("[data-q]");if(b){S.qty=Math.max(1,(parseInt(qty.value)||1)+parseInt(b.dataset.q));qty.value=S.qty;render();}});
 qty.addEventListener("input",function(){S.qty=Math.max(1,parseInt(qty.value)||1);render();});
-$("#dqFilt").onclick=function(e){var b=e.target.closest("button");if(!b)return;S.f=b.dataset.f;[].forEach.call(this.children,function(x){x.setAttribute("aria-pressed",x===b);});cards();};
+S.fl={cat:[],tech:[],prop:[],col:[]};S.pmax=null;S.sort="cat";S.more={};
+$("#dqSort").onchange=function(){S.sort=this.value;cards();};
+$("#dqFtog").onclick=function(){var o=$("#dqSide").classList.toggle("open");this.setAttribute("aria-expanded",o);};
+$("#dqSide").addEventListener("change",function(e){var x=e.target;if(x.dataset.fk){var a=S.fl[x.dataset.fk],v=x.value;if(x.checked){if(a.indexOf(v)<0)a.push(v);}else a.splice(a.indexOf(v),1);}else if(x.id==="dqPmax"){S.pmax=+x.value;}cards();});
+$("#dqSide").addEventListener("input",function(e){if(e.target.id==="dqPmax"){S.pmax=+e.target.value;$("#dqPv").textContent=eur(S.pmax);cards(true);}});
+root.addEventListener("click",function(e){var b=e.target.closest("[data-clear]");if(b){var k=b.dataset.clear;if(k==="all"){S.fl={cat:[],tech:[],prop:[],col:[]};S.pmax=null;}else if(k==="price")S.pmax=null;else{var q=k.split(":");S.fl[q[0]].splice(S.fl[q[0]].indexOf(q[1]),1);}cards();}var mo=e.target.closest("[data-more]");if(mo){S.more[mo.dataset.more]=!S.more[mo.dataset.more];side();}});
 var V3=null;
 function lib(){return V3||(V3=import("/static/js/vendor/devis3d.js"));}
 function load(f){
@@ -119,15 +132,44 @@ function price(m){
   return {tot:tot,lo:Math.floor(tot*(1-P.fourchette)),hi:Math.ceil(tot*(1+P.fourchette)),unit:tot/q,r:r,mc:mc,days:days,hours:hours,w:w};
 }
 function cur(){return S.sel>=0?D.mats[S.sel]:null;}
-function cards(){
-  var list=D.mats.map(function(m,i){return {m:m,i:i,p:price(m)};}).filter(function(o){return !S.f||o.m.t===S.f;});
-  if(S.geo)list.sort(function(a,b){var ka=a.p&&a.p.tot?a.p.tot:(a.p&&a.p.ask?1e9:2e9),kb=b.p&&b.p.tot?b.p.tot:(b.p&&b.p.ask?1e9:2e9);return ka-kb;});
-  $("#dqGrid").innerHTML=list.length?list.map(function(o){var m=o.m,p=o.p,pr;
+function match(m,skip){for(var i=0;i<FACETS.length;i++){var f=FACETS[i],a=S.fl[f[0]];if(f[0]===skip||!a.length)continue;var v=f[3](m);if(!a.some(function(x){return v.indexOf(x)>=0;}))return false;}return true;}
+function pval(o){return o.p&&o.p.tot?o.p.tot:null;}
+function side(){
+  var all=D.mats.map(function(m,i){return {m:m,i:i,p:price(m)};}),h="";
+  FACETS.forEach(function(f){var opts=f[2].map(function(o){var n=all.filter(function(x){return match(x.m,f[0])&&f[3](x.m).indexOf(o[0])>=0&&okPrice(x);}).length;return [o[0],o[1],n];}).filter(function(o){return o[2]>0||S.fl[f[0]].indexOf(o[0])>=0;});
+    var lim=(S.more[f[0]]||f[0]==="cat"||f[0]==="tech")?99:5;
+    h+='<details class="dq-fac" open><summary>'+f[1]+'</summary><div class="dq-opts">'+opts.map(function(o,j){return '<label class="dq-opt'+(j>=lim?' hide':'')+'"><input type="checkbox" data-fk="'+f[0]+'" value="'+esc(o[0])+'"'+(S.fl[f[0]].indexOf(o[0])>=0?' checked':'')+'>'+(f[0]==="col"?'<i class="dq-dot" style="background:'+({noir:"#2b2f33",blanc:"#f4f5f6",gris:"#9aa4b2",naturel:"#d8ccb0",translucide:"linear-gradient(135deg,#fff,#cfe3f0)",couleurs:"conic-gradient(#e53935,#fbc02d,#43a047,#1e88e5,#8e24aa,#e53935)",brut:"#b9bfc5"}[o[0]])+'"></i>':'')+'<span>'+esc(o[1])+'</span><em>'+o[2]+'</em></label>';}).join("")+(opts.length>5&&f[0]!=="cat"&&f[0]!=="tech"?'<button type="button" class="dq-link" data-more="'+f[0]+'">'+(S.more[f[0]]?T.showLess:T.showAll)+'</button>':'')+'</div></details>';});
+  var ps=all.map(pval).filter(function(v){return v!=null;});
+  h+='<details class="dq-fac" open><summary>'+T.f_price+'</summary><div class="dq-opts">';
+  if(ps.length){var lo=Math.floor(Math.min.apply(null,ps)),hi=Math.ceil(Math.max.apply(null,ps));if(S.pmax==null||S.pmax>hi)S.pmax=hi;if(S.pmax<lo)S.pmax=lo;
+    h+='<input type="range" id="dqPmax" min="'+lo+'" max="'+hi+'" step="1" value="'+S.pmax+'"><div class="dq-prow"><span>'+eur(lo)+'</span><b id="dqPv">'+eur(S.pmax)+'</b></div>';}
+  else h+='<p class="dq-note">'+T.withPrice+'</p>';
+  h+='</div></details>';
+  $("#dqSide").innerHTML=h;
+}
+function okPrice(o){var v=pval(o);return S.pmax==null||v==null||v<=S.pmax+0.5;}
+function card(o){var m=o.m,p=o.p,pr;
     if(!S.geo)pr=m.auto?'<div class="p off">'+T.noFile+'</div>':'<div class="p ask">'+T.ask+'</div>';
     else if(p.big)pr='<div class="p off">'+T.big+'</div>';
     else if(p.ask)pr='<div class="p ask">'+T.ask+'</div>';
     else pr='<div class="p">'+eur(p.lo)+' – '+eur(p.hi)+'<small>'+(P.htva?T.vat:T.vatInc)+' · '+p.days+' '+T.days+'</small></div>';
-    return '<button type="button" class="dq-card'+(p&&p.big?' dim':'')+'" data-i="'+o.i+'" aria-pressed="'+(o.i===S.sel)+'"><span class="t"><span>'+esc(m.t)+'</span></span><span class="n">'+esc(m.n)+'</span><span class="c"><i class="dq-dot" style="background:'+colorOf(m)+'"></i>'+esc(m.c)+'</span>'+pr+'</button>';}).join(""):'<div class="dq-empty">'+T.nomat+'</div>';
+    var tl=(TECHS.filter(function(t){return t[0]===m.t;})[0]||[0,m.t])[1];
+    return '<button type="button" class="dq-card'+(p&&p.big?' dim':'')+'" data-i="'+o.i+'" aria-pressed="'+(o.i===S.sel)+'"><span class="t"><span>'+esc(tl)+'</span></span><span class="n">'+esc(m.n)+'</span><span class="u">'+esc(m.u||"")+'</span>'+((m.pr||[]).length?'<span class="tags">'+m.pr.slice(0,3).map(function(k){return '<i>'+T["p_"+k]+'</i>';}).join("")+'</span>':'')+'<span class="c"><i class="dq-dot" style="background:'+colorOf(m)+'"></i>'+esc(m.c)+'</span>'+pr+'</button>';}
+function cards(keepSide){
+  var list=D.mats.map(function(m,i){return {m:m,i:i,p:price(m)};}).filter(function(o){return match(o.m)&&okPrice(o);});
+  var key=function(o){return o.p&&o.p.tot?o.p.tot:(o.p&&o.p.ask?1e9:2e9);};
+  if(S.geo)list.sort(function(a,b){return key(a)-key(b);});
+  var h="";
+  if(!list.length)h='<div class="dq-empty">'+T.nomat+'</div>';
+  else if(S.sort==="price")h='<div class="dq-grid">'+list.map(card).join("")+'</div>';
+  else CATS.forEach(function(c){var g=list.filter(function(o){return o.m.cat===c;});if(g.length)h+='<div class="dq-grp"><h3>'+T["c_"+c]+' <span>'+g.length+'</span></h3><div class="dq-grid">'+g.map(card).join("")+'</div></div>';});
+  $("#dqGrid").innerHTML=h;
+  var act=[],n=0;FACETS.forEach(function(f){S.fl[f[0]].forEach(function(v){n++;var o=f[2].filter(function(x){return x[0]===v;})[0];act.push('<button type="button" class="dq-chip" data-clear="'+f[0]+':'+esc(v)+'">'+esc(o?o[1]:v)+' ×</button>');});});
+  var ps=D.mats.map(function(m){return price(m);}).filter(function(p){return p&&p.tot;}).map(function(p){return p.tot;});
+  if(S.pmax!=null&&ps.length&&S.pmax<Math.ceil(Math.max.apply(null,ps))){n++;act.push('<button type="button" class="dq-chip" data-clear="price">≤ '+eur(S.pmax)+' ×</button>');}
+  $("#dqAct").innerHTML=act.length?'<span class="dq-cnt">'+list.length+' '+T.results+'</span>'+act.join("")+'<button type="button" class="dq-link" data-clear="all">'+T.clear+'</button>':'<span class="dq-cnt">'+list.length+' '+T.results+'</span>';
+  $("#dqFn").textContent=n?"("+n+")":"";
+  if(!keepSide)side();
 }
 $("#dqGrid").onclick=function(e){var b=e.target.closest(".dq-card");if(!b)return;S.sel=+b.dataset.i;if(V3&&S.geo)V3.then(function(l){l.tint(colorOf(cur()));});render();if(innerWidth<900)$("#dqSum").scrollIntoView({behavior:"smooth",block:"start"});};
 function res(){

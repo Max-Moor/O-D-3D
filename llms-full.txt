@@ -2073,7 +2073,7 @@ Devis instantané → Demande personnalisée →
 # Usinage CNC
 URL : https://www.od3d.be/services/usinage-cnc
 
-Écosystème CNC : Usinage à commande numérique
+Écosystème CNC : Usinage numérique
 
 ## Usinage CNC
 Quand la pièce doit être en métal ou d'une grande précision, on l'usine dans la masse. Complément idéal de l'impression 3D.
@@ -3114,7 +3114,7 @@ URL : https://www.od3d.be/machines-materiaux/tooldance-x1-cnc
 
 ## ToolDance X1
 La ToolDance X1 est une fraiseuse CNC de bureau, fermée, avec changement automatique d'outils. Elle complète nos imprimantes 3D quand une pièce doit être en métal ou usinée dans la masse.
-CNC · Usinage à commande numérique
+CNC · Usinage numérique
 
 Présentation
 
@@ -3653,7 +3653,7 @@ Matériau CNC · Aluminium
 
 ## Usinage CNC aluminium sur mesure
 Le métal le plus usiné : léger, rigide et facile à travailler, avec un très bel état de surface. Usiné dans la masse sur notre fraiseuse ToolDance X1.
-CNC · Usinage à commande numérique Léger · Usinable · Polyvalent
+CNC · Usinage numérique Léger · Usinable · Polyvalent
 Devis en Aluminium → Quiz : la bonne matière ? →
 
 Fiche express
@@ -3832,7 +3832,7 @@ Matériau CNC · Bronze
 
 ## Usinage CNC bronze : bagues, paliers et coussinets
 L'alliage des pièces qui frottent : il glisse, s'use peu et supporte de fortes charges.
-CNC · Usinage à commande numérique Anti-usure · Autolubrifiant · Durable
+CNC · Usinage numérique Anti-usure · Autolubrifiant · Durable
 Devis en Bronze → Quiz : la bonne matière ? →
 
 Fiche express
@@ -3997,7 +3997,7 @@ Matériau CNC · Cuivre
 
 ## Usinage CNC cuivre
 Le meilleur conducteur électrique et thermique usinable, pour les pièces électriques et les échangeurs de chaleur.
-CNC · Usinage à commande numérique Conducteur · Usinable · Esthétique
+CNC · Usinage numérique Conducteur · Usinable · Esthétique
 Devis en Cuivre → Quiz : la bonne matière ? →
 
 Fiche express
@@ -4161,7 +4161,7 @@ Matériau CNC · Ertalon® (PA6)
 
 ## Usinage CNC Ertalon® (PA6)
 Un nylon technique usiné dans la masse : tenace et résistant à l'usure, il remplace le métal dans les pièces en mouvement.
-CNC · Usinage à commande numérique Tenace · Anti-usure · Amortissant
+CNC · Usinage numérique Tenace · Anti-usure · Amortissant
 Devis en Ertalon® (PA6) → Quiz : la bonne matière ? →
 
 Fiche express
@@ -4325,7 +4325,7 @@ Matériau CNC · Laiton
 
 ## Usinage CNC laiton sur mesure
 Un alliage cuivre-zinc qui s'usine avec une grande netteté, à l'aspect doré, bon conducteur.
-CNC · Usinage à commande numérique Usinable · Esthétique · Conducteur
+CNC · Usinage numérique Usinable · Esthétique · Conducteur
 Devis en Laiton → Quiz : la bonne matière ? →
 
 Fiche express
@@ -4498,7 +4498,7 @@ Matériau CNC · POM (Delrin®)
 
 ## Usinage CNC POM (Delrin®) : plastique de précision
 Le plastique de la mécanique de précision : faible frottement et grande stabilité dimensionnelle.
-CNC · Usinage à commande numérique Glissant · Stable · Précis
+CNC · Usinage numérique Glissant · Stable · Précis
 Devis en POM (Delrin®) → Quiz : la bonne matière ? →
 
 Fiche express
@@ -4663,7 +4663,7 @@ Matériau CNC · Titane
 
 ## Usinage CNC titane : pièces haut de gamme
 Un rapport résistance / poids exceptionnel et une résistance remarquable à la corrosion.
-CNC · Usinage à commande numérique Ultra-résistant · Léger · Biocompatible
+CNC · Usinage numérique Ultra-résistant · Léger · Biocompatible
 Devis en Titane → Quiz : la bonne matière ? →
 
 Fiche express

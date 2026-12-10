@@ -3759,8 +3759,8 @@
  },
  {
   "path": "machines-materiaux",
-  "title": "Parc Machines & 21 Matériaux à Liège | O&D Impression 3D",
-  "desc": "Un parc d'une dizaine de machines pro (FDM, SLS, résine) et 21 matériaux qualifiés, du PLA à l'Ultem industriel. O&D Impression 3D, Liège.",
+  "title": "Parc Machines & 30 Matériaux à Liège | O&D Impression 3D",
+  "desc": "Un parc de 12 machines pro (FDM, SLS, résine, métal, CNC) et 30 matériaux qualifiés, du PLA à l'Ultem industriel. O&D Impression 3D, Liège.",
   "native": [
    {
     "t": "p",

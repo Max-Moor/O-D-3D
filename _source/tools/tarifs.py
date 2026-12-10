@@ -20,6 +20,47 @@ def machines_for(t, txt):
     if t == "FDM": return ["Bambu Lab H2C", "Bambu Lab X1C", "Prusa Core One", "Modix Big Meter"]
     return [m["n"] for m in mach if m["t"] == t]
 NAMES = {"Résine (type à préciser)": "Résine standard ou Tough (ABS-like)", "Nylon PA12 série": "Nylon PA12 (série)"}
+
+# catégorie, propriétés, couleurs et usage de chaque matière (pour les filtres du devis instantané)
+INFO = {
+ "PLA": ("std", ["details"], "Prototypes visuels, maquettes et pièces d'aspect"),
+ "PETG": ("std", ["chocs", "chimique"], "Pièces fonctionnelles du quotidien et boîtiers"),
+ "ABS": ("std", ["chaleur", "chocs"], "Boîtiers et pièces techniques résistantes"),
+ "ASA": ("std", ["ext", "chaleur", "chocs"], "Pièces d'extérieur exposées au soleil et à la pluie"),
+ "TPU": ("flex", ["flexible", "chocs"], "Joints, amortisseurs et mors doux"),
+ "PA12-CF (fibre de carbone)": ("tech", ["renforce", "chaleur"], "Gabarits, supports et pièces mécaniques rigides"),
+ "PA12-GF (fibre de verre)": ("tech", ["renforce", "chaleur"], "Pièces structurelles rigides et stables"),
+ "Polypropylène (PP)": ("tech", ["chimique"], "Pièces légères résistantes aux produits chimiques"),
+ "PPS-CF": ("hp", ["chaleur", "chimique", "renforce", "ignifuge"], "Pièces techniques en environnement chaud ou chimique"),
+ "PA11 Rilsan (filament)": ("tech", ["chocs", "chimique"], "Pièces résistantes aux chocs et à la fatigue"),
+ "PEEK": ("hp", ["chaleur", "chimique", "ignifuge"], "Pièces haute température pour l'industrie"),
+ "PEKK": ("hp", ["chaleur", "chimique", "ignifuge"], "Alternative au PEEK, très résistante à la chaleur"),
+ "ULTEM PEI 9085": ("hp", ["chaleur", "ignifuge"], "Pièces ignifugées pour l'aéronautique et le ferroviaire"),
+ "Nylon PA12 gris": ("nylon", ["chocs", "chimique"], "Pièces fonctionnelles aux formes complexes"),
+ "Nylon PA12 (série)": ("nylon", ["chocs", "chimique"], "Petites et moyennes séries de pièces fonctionnelles"),
+ "Ultrasint PA11": ("nylon", ["chocs"], "Clips et pièces soumises aux chocs"),
+ "Ultrasint PA11 CF": ("nylon", ["renforce"], "Pièces rigides et légères"),
+ "Ultrasint PA11 ESD": ("nylon", ["esd"], "Pièces pour l'électronique, sans décharge statique"),
+ "PA12 chargé verre": ("nylon", ["renforce", "chaleur"], "Pièces rigides et stables à la chaleur"),
+ "PA2210 FR": ("nylon", ["ignifuge"], "Pièces ignifugées et boîtiers électriques"),
+ "PA12 grade alimentaire": ("nylon", ["alimentaire"], "Pièces en contact avec les aliments"),
+ "Ultrasint TPU 88A": ("flex", ["flexible"], "Pièces souples aux formes complexes"),
+ "Résine standard ou Tough (ABS-like)": ("resine", ["details"], "Maquettes, figurines et pièces lisses très détaillées"),
+ "Inox 316L": ("metal", ["chaleur", "chimique"], "Petites pièces en métal aux formes complexes"),
+ "Aluminium": ("metal", [], "Pièces légères et précises"),
+ "Laiton": ("metal", [], "Pièces techniques et décoratives, raccords"),
+ "Cuivre": ("metal", ["conducteur"], "Pièces conductrices"),
+ "Bronze": ("metal", ["frottement"], "Bagues et pièces de frottement"),
+ "Titane": ("metal", ["chaleur", "chimique"], "Pièces légères et très résistantes"),
+ "POM": ("tech", ["frottement"], "Engrenages, bagues et pièces de glissement"),
+ "Ertalon": ("tech", ["frottement"], "Pièces d'usure, galets et engrenages"),
+}
+import re as _re
+def colors(c):
+    c = (c or "").lower(); out = []
+    for k, rx in (("noir", r"noir"), ("blanc", r"blanc"), ("gris", r"gris"), ("naturel", r"naturel|beige"), ("translucide", r"translucide"), ("couleurs", r"couleurs|ambre"), ("brut", r"brut|acier")):
+        if _re.search(rx, c): out.append(k)
+    return out
 mats = []
 for r in wb["Matières"].iter_rows(min_row=2, values_only=True):
     if not r[1] or str(r[1]).startswith("EXEMPLE"): continue
@@ -27,6 +68,8 @@ for r in wb["Matières"].iter_rows(min_row=2, values_only=True):
     if show == "Non": continue
     mats.append({"t": r[0], "n": NAMES.get(r[1], r[1]), "m": machines_for(r[0], r[2]), "auto": show == "Oui", "kg": r[4] or 0, "d": r[5] or 1,
                  "p": r[7] or 0, "k": r[8] or 1, "c": r[9] or "", "j": int(r[10] or 0)})
+    _i = INFO.get(mats[-1]["n"], ("tech", [], ""))
+    mats[-1].update({"cat": _i[0], "pr": _i[1], "u": _i[2], "co": colors(r[9])})
 rem = sorted([(int(r[0]), r[1] or 0) for r in wb["Remises quantité"].iter_rows(min_row=2, values_only=True) if r[0]], reverse=True)
 out = {"params": params, "machines": mach, "mats": mats, "remises": rem}
 (ROOT / "content/devis_tarifs.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
