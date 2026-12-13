@@ -776,7 +776,8 @@ details>summary::after{transition:transform .2s ease}
 @media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
 .btn:hover .a{translate:4px 0}
 .lcard,.ecot,.need,.dq-card,.rev,.panel.rv,.colchip,.dq-opt{transition:translate .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,border-color .2s,background-color .2s}
-.lcard:hover,.ecot:hover,.need:hover,.dq-card:hover{translate:0 -3px;box-shadow:0 14px 28px -18px rgba(15,23,42,.45)}
+.ecot:hover,.need:hover,.dq-card:hover{translate:0 -3px;box-shadow:0 14px 28px -18px rgba(15,23,42,.45)}
+.lcard:hover{translate:0 -3px;background:var(--bg1);box-shadow:0 0 0 18px var(--bg1),0 22px 34px -14px rgba(15,23,42,.32)}
 .rev:hover{translate:0 -2px}
 .dq-opt:hover span{text-decoration:underline;text-underline-offset:3px}
 .chip-link:hover{background:var(--ink);color:var(--bg1)}
