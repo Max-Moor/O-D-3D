@@ -162,3 +162,24 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   ins.forEach(f => f.addEventListener("change", () => { err.hidden = !tooBig(); }));
   ins[0].form && ins[0].form.addEventListener("submit", e => { const b = tooBig(); if (b) { e.preventDefault(); err.hidden = false; b.focus(); } });
 })();
+
+// boutons principaux « aimantés » au survol (ordinateur uniquement, coupé si animations réduites)
+(() => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  document.addEventListener("pointermove", e => {
+    const b = e.target.closest && e.target.closest(".btn-p");
+    document.querySelectorAll(".btn-p.mag").forEach(x => { if (x !== b) { x.style.translate = ""; x.classList.remove("mag"); } });
+    if (!b) return;
+    const r = b.getBoundingClientRect(), dx = (e.clientX - r.left - r.width / 2) / r.width, dy = (e.clientY - r.top - r.height / 2) / r.height;
+    b.classList.add("mag"); b.style.translate = `${(dx * 8).toFixed(1)}px ${(dy * 6).toFixed(1)}px`;
+  }, { passive: true });
+  document.addEventListener("pointerleave", () => document.querySelectorAll(".btn-p.mag").forEach(x => { x.style.translate = ""; x.classList.remove("mag"); }));
+})();
+
+// bouton d'envoi : indicateur de chargement pendant l'envoi du formulaire
+(() => {
+  document.querySelectorAll("form.form").forEach(f => f.addEventListener("submit", e => {
+    setTimeout(() => { if (!e.defaultPrevented) { const b = f.querySelector("[type=submit]"); b && b.classList.add("is-loading"); } }, 0);
+  }));
+  addEventListener("pageshow", () => document.querySelectorAll(".is-loading").forEach(b => b.classList.remove("is-loading")));
+})();

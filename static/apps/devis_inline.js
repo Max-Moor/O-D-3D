@@ -177,7 +177,7 @@ function cards(keepSide){
   $("#dqFn").textContent=n?"("+n+")":"";
   if(!keepSide)side();
 }
-$("#dqGrid").onclick=function(e){var b=e.target.closest(".dq-card");if(!b)return;S.sel=+b.dataset.i;render();if(V3&&S.geo)V3.then(function(l){l.tint(colorOf(cur()));});if(innerWidth<900)$("#dqSum").scrollIntoView({behavior:"smooth",block:"start"});};
+$("#dqGrid").onclick=function(e){var b=e.target.closest(".dq-card");if(!b)return;S.sel=+b.dataset.i;render();var nb=$('.dq-card[data-i="'+S.sel+'"]');if(nb)nb.classList.add("pop");if(V3&&S.geo)V3.then(function(l){l.tint(colorOf(cur()));});if(innerWidth<900)$("#dqSum").scrollIntoView({behavior:"smooth",block:"start"});};
 function res(){
   var m=cur(),el=$("#dqRes"),h="";
   if(S.qty>P.qmax){h='<div class="hud">'+T.est+'</div><p>'+T.over+'</p>';}
@@ -228,12 +228,12 @@ $("#dqForm").onsubmit=function(e){
   fd.append("message",summary());fd.append("quantite",String(S.qty));
   fd.append("delai",(S.express?"Express":"Standard")+(p&&p.days?" ("+p.days+" "+T.days+")":""));
   if(m)fd.append("techno",m.t);if(S.file)fd.append("fichier",S.file,S.name);
-  go.disabled=true;go.firstChild.nodeValue=T.sending+" ";
+  go.disabled=true;go.classList.add("is-loading");go.firstChild.nodeValue=T.sending+" ";
   fetch("/api/devis",{method:"POST",body:fd,headers:{Accept:"application/json"}}).then(function(r){return r.json().catch(function(){return {ok:false};});}).then(function(j){
     if(!j.ok)throw 0;
     try{sessionStorage.setItem("od3d-demande",JSON.stringify({nom:[fm.prenom.value.trim(),nom].filter(Boolean).join(" "),email:mail,societe:fm.societe.value.trim(),techno:m?m.n+" ("+m.t+")":"",quantite:String(S.qty),delai:p&&p.days?p.days+" "+T.days:"",fichier:S.name,message:summary()}));}catch(x){}
     location.href=(LANG==="fr"?"":"/"+LANG)+T.merci;
-  }).catch(function(){msg.textContent=T.fail;go.disabled=false;render();});
+  }).catch(function(){msg.textContent=T.fail;go.disabled=false;go.classList.remove("is-loading");render();});
 };
 info();render();
 })();
