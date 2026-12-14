@@ -826,20 +826,24 @@ details>summary::after{transition:transform .2s ease}
 .sec-head{margin-bottom:var(--s4)}
 /* intro de section : sous le titre, pas en colonne de droite */
 @media(min-width:900px){.sec-head:not(:has(>p>.btn)){grid-template-columns:1fr;gap:var(--s2)}.sec-head:not(:has(>p>.btn))>p{max-width:62ch}}
-/* ===== Intro « logo tranché » (accueil, 1re visite de la session) ===== */
+/* ===== Intro : le logo s'ouvre depuis sa ligne (accueil, 1re visite de la session) ===== */
 html.is-intro{overflow:hidden}
-.intro{position:fixed;inset:0;z-index:999;background:#0B0E11;color:#F3F5F7;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(18px,2.4vw,36px);cursor:pointer;transition:transform 1s cubic-bezier(.76,0,.24,1)}
-.intro.out{transform:translateY(-100%)}
-.intro-meta,.intro-foot{font:500 .78rem/1.35 var(--fb);letter-spacing:.01em;color:#AEB7C0;transition:opacity .5s}
-.intro-meta{display:grid;grid-template-columns:1fr 1fr auto;gap:1rem}
-.intro-meta span:last-child{text-align:right}.intro-meta b{font-weight:500;color:#F3F5F7;font-variant-numeric:tabular-nums}
-.intro-foot{text-align:center;opacity:0;transform:translateY(8px);transition:opacity .6s .9s,transform .6s .9s}
-.intro.in .intro-meta{opacity:.35}.intro.in .intro-foot{opacity:1;transform:none}
-.intro-logo{position:relative;align-self:center;justify-self:center;width:min(74vw,calc(52vh * 1.863));aspect-ratio:2269/1218}
-.ip{position:absolute;overflow:hidden}
-.ip i{position:absolute;background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat;transform:translateY(105%);transition:transform .9s cubic-bezier(.19,1,.22,1) var(--d)}
-.ip[style*="top:0%"] i{transform:translateY(-105%)}
-.intro.in .ip i{transform:none}
-.intro.out .intro-logo{transform:scale(.9);opacity:.6;transition:transform 1s cubic-bezier(.76,0,.24,1),opacity 1s}
-@media(max-width:760px){.intro-meta{grid-template-columns:1fr auto}.intro-meta span:nth-child(2){display:none}.intro-logo{width:84vw}}
-.intro-logo::after{content:"";position:absolute;inset:0;background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat;opacity:0}.intro.set .intro-logo::after{opacity:1}.intro.set .ip{visibility:hidden}
+.intro{position:fixed;inset:0;z-index:999;background:#0B0E11;display:grid;place-items:center;cursor:pointer;clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.76,0,.24,1)}
+.intro.out{clip-path:inset(0 0 100% 0)}
+.intro-c{display:grid;justify-items:center;gap:clamp(18px,3vh,32px);transition:transform 1s cubic-bezier(.76,0,.24,1),opacity .8s}
+.intro.out .intro-c{transform:translateY(-6vh);opacity:0}
+.intro-logo{position:relative;width:min(56vw,calc(40vh * 1.863));aspect-ratio:2269/1218}
+.lg{position:absolute;left:0;width:100%;overflow:hidden}
+.lg i{position:absolute;left:0;width:100%;background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat}
+.lg-t{top:0;height:64.7%}.lg-t i{top:0;height:154.56%;transform:translateY(66%)}
+.lg-l{top:64.7%;height:3.3%;clip-path:inset(0 50% 0 50%);transition:clip-path .75s cubic-bezier(.65,0,.35,1)}
+.lg-l i{top:-1960.6%;height:3030.3%}
+.lg-b{top:68%;height:32%}.lg-b i{top:-212.5%;height:312.5%;transform:translateY(-100%)}
+.lg-t i,.lg-b i{transition:transform 1s cubic-bezier(.16,1,.3,1) .5s}
+.intro.in .lg-l{clip-path:inset(0 0 0 0)}
+.intro.in .lg-t i,.intro.in .lg-b i{transform:none}
+.intro-logo::after{content:"";position:absolute;inset:0;background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat;opacity:0}
+.intro.set .intro-logo::after{opacity:1}.intro.set .lg{visibility:hidden}
+.intro-tag{margin:0;font:500 clamp(.72rem,1.1vw,.86rem) var(--fb);letter-spacing:.22em;text-transform:uppercase;color:#AEB7C0;opacity:0;transform:translateY(10px);transition:opacity .7s .95s,transform .7s .95s}
+.intro.in .intro-tag{opacity:1;transform:none}
+@media(max-width:760px){.intro-logo{width:76vw}.intro-tag{letter-spacing:.12em;font-size:.68rem}}
