@@ -826,24 +826,56 @@ details>summary::after{transition:transform .2s ease}
 .sec-head{margin-bottom:var(--s4)}
 /* intro de section : sous le titre, pas en colonne de droite */
 @media(min-width:900px){.sec-head:not(:has(>p>.btn)){grid-template-columns:1fr;gap:var(--s2)}.sec-head:not(:has(>p>.btn))>p{max-width:62ch}}
-/* ===== Intro : le logo s'ouvre depuis sa ligne (accueil, 1re visite de la session) ===== */
+/* ===== Intro d'accueil : 4 variantes aléatoires (cnc, fdm, scan, open), 1re visite de la session ===== */
 html.is-intro{overflow:hidden}
-.intro{position:fixed;inset:0;z-index:999;background:#0B0E11;display:grid;place-items:center;cursor:pointer;clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.76,0,.24,1)}
+.intro{position:fixed;inset:0;z-index:999;background:#0B0E11;display:grid;place-items:center;cursor:pointer;overflow:hidden;clip-path:inset(0 0 0 0);transition:clip-path 1s cubic-bezier(.76,0,.24,1)}
 .intro.out{clip-path:inset(0 0 100% 0)}
-.intro-c{display:grid;justify-items:center;gap:clamp(18px,3vh,32px);transition:transform 1s cubic-bezier(.76,0,.24,1),opacity .8s}
+.intro-grid{position:absolute;inset:0;opacity:0;background-image:linear-gradient(rgba(0,193,234,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(0,193,234,.16) 1px,transparent 1px),linear-gradient(rgba(0,193,234,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,193,234,.06) 1px,transparent 1px);background-size:120px 120px,120px 120px,24px 24px,24px 24px;background-position:center;-webkit-mask:radial-gradient(ellipse at center,#000 25%,transparent 75%);mask:radial-gradient(ellipse at center,#000 25%,transparent 75%);transition:opacity .6s}
+.intro.in:not(.v-open) .intro-grid{opacity:1}.intro.open .intro-grid{opacity:.35;transition:opacity 1s}
+.ix,.ihead,.intro-ro{display:none}
+.v-cnc .ix,.v-fdm .ix,.v-cnc .ihead,.v-fdm .ihead,.v-cnc .intro-ro,.v-fdm .intro-ro{display:block}
+.v-cnc .intro-ro,.v-fdm .intro-ro{display:flex}
+.ix{position:absolute;left:0;top:0;background:rgba(0,193,234,.55);opacity:0;transition:opacity .4s}
+.ix-h{width:100%;height:1px}.ix-v{height:100%;width:1px}
+.intro.in .ix{opacity:1}.intro.traced .ix{opacity:0}
+.ihead{position:absolute;left:-7px;top:-7px;width:14px;height:14px;border-radius:50%;background:#E9FBFF;box-shadow:0 0 0 3px rgba(0,193,234,.45),0 0 18px 6px rgba(0,193,234,.75),0 0 60px 14px rgba(0,193,234,.35);opacity:0;transition:opacity .3s}
+.intro.in .ihead{opacity:1}.intro.traced .ihead{opacity:0}
+.intro-ro{position:absolute;left:clamp(16px,2.4vw,36px);bottom:clamp(16px,2.4vw,36px);gap:1.2em;font:500 .72rem var(--fm);letter-spacing:.04em;color:rgba(0,193,234,.85);font-variant-numeric:tabular-nums;opacity:0;transition:opacity .4s}
+.intro.in .intro-ro{opacity:1}.intro.traced .intro-ro{opacity:0}
+.intro-c{position:relative;display:grid;justify-items:center;gap:clamp(18px,3vh,32px);transition:transform 1s cubic-bezier(.76,0,.24,1),opacity .8s}
 .intro.out .intro-c{transform:translateY(-6vh);opacity:0}
 .intro-logo{position:relative;width:min(56vw,calc(40vh * 1.863));aspect-ratio:2269/1218}
+.intro-logo::after,.lg i,.lp,.lw{background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat}
+/* CNC : tracé du contour */
+.bp{position:absolute;inset:0;width:100%;height:100%;overflow:visible;fill:none;stroke:#00C1EA;stroke-width:1.6px;filter:drop-shadow(0 0 6px rgba(0,193,234,.55));transition:opacity .8s .6s}
+.bp path{vector-effect:non-scaling-stroke}
+.intro.open .bp{opacity:0}
+/* ouverture depuis la ligne du logo (cnc + open) */
 .lg{position:absolute;left:0;width:100%;overflow:hidden}
-.lg i{position:absolute;left:0;width:100%;background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat}
+.lg i{position:absolute;left:0;width:100%}
 .lg-t{top:0;height:64.7%}.lg-t i{top:0;height:154.56%;transform:translateY(66%)}
-.lg-l{top:64.7%;height:3.3%;clip-path:inset(0 50% 0 50%);transition:clip-path .75s cubic-bezier(.65,0,.35,1)}
+.lg-l{top:64.7%;height:3.3%;clip-path:inset(0 50% 0 50%);transition:clip-path .6s cubic-bezier(.65,0,.35,1)}
 .lg-l i{top:-1960.6%;height:3030.3%}
 .lg-b{top:68%;height:32%}.lg-b i{top:-212.5%;height:312.5%;transform:translateY(-100%)}
-.lg-t i,.lg-b i{transition:transform 1s cubic-bezier(.16,1,.3,1) .5s}
-.intro.in .lg-l{clip-path:inset(0 0 0 0)}
-.intro.in .lg-t i,.intro.in .lg-b i{transform:none}
-.intro-logo::after{content:"";position:absolute;inset:0;background:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat;opacity:0}
-.intro.set .intro-logo::after{opacity:1}.intro.set .lg{visibility:hidden}
-.intro-tag{margin:0;font:500 clamp(.72rem,1.1vw,.86rem) var(--fb);letter-spacing:.22em;text-transform:uppercase;color:#AEB7C0;opacity:0;transform:translateY(10px);transition:opacity .7s .95s,transform .7s .95s}
-.intro.in .intro-tag{opacity:1;transform:none}
-@media(max-width:760px){.intro-logo{width:76vw}.intro-tag{letter-spacing:.12em;font-size:.68rem}}
+.lg-t i,.lg-b i{transition:transform .95s cubic-bezier(.16,1,.3,1) .4s}
+.intro.open .lg-l{clip-path:inset(0 0 0 0)}
+.intro.open .lg-t i,.intro.open .lg-b i{transform:none}
+/* FDM : couche par couche */
+.lp{position:absolute;inset:0;clip-path:inset(100% 0 0 0);filter:drop-shadow(0 0 10px rgba(0,193,234,.35))}
+.lplate{position:absolute;left:-8%;right:-8%;bottom:-6px;height:2px;background:#00C1EA;box-shadow:0 0 12px rgba(0,193,234,.8);transform:scaleX(0);transition:transform .5s cubic-bezier(.65,0,.35,1)}
+.intro.in .lplate{transform:scaleX(1)}.intro.open .lplate{opacity:0;transition:opacity .6s}
+.llayer{position:absolute;left:0;top:0;width:100%;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent,#00C1EA 15%,#00C1EA 85%,transparent);box-shadow:0 0 10px rgba(0,193,234,.9);opacity:0}
+.intro.in .llayer{opacity:.9}.intro.traced .llayer{opacity:0;transition:opacity .3s}
+/* Scan 3D : faisceau + nuage de points */
+.ld{position:absolute;inset:0;background:#00C1EA;-webkit-mask:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat,radial-gradient(circle,#000 42%,transparent 46%) 0 0/9px 9px;-webkit-mask-composite:source-in;mask:url("../img/logo-od-blanc-intro.webp") 0 0/100% 100% no-repeat,radial-gradient(circle,#000 42%,transparent 46%) 0 0/9px 9px;mask-composite:intersect;clip-path:inset(0 0 100% 0);filter:drop-shadow(0 0 4px rgba(0,193,234,.6));transition:opacity .7s .3s}
+.lw{position:absolute;inset:0;opacity:0;transition:opacity .8s}
+.intro.open .lw{opacity:1}.intro.open .ld{opacity:0}
+.beam{position:absolute;left:-30vw;right:-30vw;top:0;height:2px;margin-top:-1px;background:#7FE4F8;box-shadow:0 0 14px 2px rgba(0,193,234,.9);opacity:0}
+.beam::before{content:"";position:absolute;left:0;right:0;bottom:2px;height:70px;background:linear-gradient(to top,rgba(0,193,234,.22),transparent)}
+.intro.in .beam{opacity:1}.intro.traced .beam{opacity:0;transition:opacity .4s}
+/* fin commune */
+.intro-logo::after{content:"";position:absolute;inset:0;opacity:0}
+.intro.set .intro-logo::after{opacity:1}.intro.set .lg,.intro.set .lp,.intro.set .lw{visibility:hidden}
+.intro-tag{margin:0;font:500 clamp(.72rem,1.1vw,.86rem) var(--fb);letter-spacing:.22em;text-transform:uppercase;color:#AEB7C0;opacity:0;transform:translateY(10px);transition:opacity .7s .7s,transform .7s .7s}
+.intro.open .intro-tag{opacity:1;transform:none}
+@media(max-width:760px){.intro-logo{width:76vw}.intro-tag{letter-spacing:.12em;font-size:.68rem}.intro-grid{background-size:80px 80px,80px 80px,16px 16px,16px 16px}.intro-ro{gap:.8em;font-size:.62rem}.ld{-webkit-mask-size:100% 100%,6px 6px;mask-size:100% 100%,6px 6px}}
