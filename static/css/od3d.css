@@ -1,3 +1,4 @@
+@font-face{font-family:"Archivo Fallback";src:local("Arial Bold"),local("Arial-BoldMT"),local("Liberation Sans Bold"),local("Arial"),local("Liberation Sans");size-adjust:84%;ascent-override:95%;descent-override:24%}
 /* ==========================================================
    O&D Impression 3D — thème « atelier / planche technique »
    Fond noir (marque O&D), carré, sans effets. Cyan #00C1EA en accent.
@@ -17,7 +18,7 @@
   --t:#E6ECF0; --m:#C4CED5; --d:#93A0AA;
   --line:#262F37; --line2:#4A5761;
   --ok:#4FD39A; --warn:#FF9A5A;
-  --fh:"Archivo","Arial Narrow",Arial,sans-serif; --fb:"IBM Plex Sans",Arial,sans-serif; --fm:"IBM Plex Mono",ui-monospace,monospace;
+  --fh:"Archivo","Arial Narrow","Archivo Fallback",Arial,sans-serif; --fb:"IBM Plex Sans",Arial,sans-serif; --fm:"IBM Plex Mono",ui-monospace,monospace;
   --max:1240px; --hdr:68px;
   --s1:8px; --s2:16px; --s3:24px; --s4:32px; --s5:48px; --s6:72px;
 }
@@ -782,3 +783,23 @@ details>summary::after{transition:transform .2s ease}
 .dq-opt:hover span{text-decoration:underline;text-underline-offset:3px}
 .chip-link:hover{background:var(--ink);color:var(--bg1)}
 }
+/* ---- effets premium (scroll natif CSS, coupés si animations réduites) */
+.top{transition:box-shadow .25s ease,background-color .25s ease}
+.top.scrolled{box-shadow:0 8px 24px -18px rgba(15,23,42,.45)}
+@supports (backdrop-filter:blur(8px)){.top.scrolled{background:color-mix(in srgb,var(--bg1) 86%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px)}}
+.panel.cta{position:relative;overflow:hidden;isolation:isolate}
+.panel.cta::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .35s ease;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 16%,transparent),transparent 70%)}
+.panel.cta:hover::before{opacity:1}
+.lcard .thumb{overflow:hidden}
+@media (prefers-reduced-motion:no-preference){
+ .lcard .thumb img{transition:scale .6s cubic-bezier(.2,.8,.2,1)}
+ @media (hover:hover){.lcard:hover .thumb img{scale:1.045}}
+ @supports (animation-timeline:view()){
+  main section:not(:first-of-type) .sec-head,main section:not(:first-of-type) .grid>*,main section:not(:first-of-type) .panel,.ecomap>*,.needs>*,.faq>details,.steps>*{animation:od-reveal linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  @keyframes od-reveal{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+  .scrollbar{position:fixed;left:0;right:0;top:var(--hdr);height:2px;z-index:56;background:var(--c);transform-origin:0 50%;scale:0 1;pointer-events:none;animation:od-progress linear both;animation-timeline:scroll(root block)}
+  @keyframes od-progress{to{scale:1 1}}
+ }
+}
+@media(max-width:600px){.hero .cta-row{flex-direction:column;align-items:stretch}.hero .cta-row .btn{justify-content:center;text-align:center}}
+@media(max-width:600px){.hero .hero-meta{justify-content:center;text-align:center}}

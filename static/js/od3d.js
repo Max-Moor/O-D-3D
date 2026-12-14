@@ -132,7 +132,10 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   v.addEventListener('play', sync); v.addEventListener('pause', sync); sync();
   // la vidéo ne démarre qu'une fois la page chargée : l'affiche (poster) s'affiche d'abord, sans ralentir le chargement
   const go = () => new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !userPaused) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause(); }), { threshold: .2 }).observe(v);
-  if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
+  const c = navigator.connection || {}, slow = c.saveData || /(^|-)2g|3g/.test(c.effectiveType || '');
+  if (slow) userPaused = true;   // connexion lente ou mode économie de données : on garde l'affiche
+  const later = () => setTimeout(() => ('requestIdleCallback' in window ? requestIdleCallback(go, { timeout: 2500 }) : go()), 1200);
+  if (document.readyState === 'complete') later(); else addEventListener('load', later, { once: true });
   const pb = f.querySelector('[data-act="play"]'), sb = f.querySelector('[data-act="sound"]');
   if (pb) pb.addEventListener('click', () => { if (v.paused) { userPaused = false; v.play(); } else { userPaused = true; v.pause(); } });
   if (sb) sb.addEventListener('click', () => { v.muted = !v.muted; f.classList.toggle('sound', !v.muted); if (!v.muted && v.paused) { userPaused = false; v.play(); } });
@@ -182,4 +185,22 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
     setTimeout(() => { if (!e.defaultPrevented) { const b = f.querySelector("[type=submit]"); b && b.classList.add("is-loading"); } }, 0);
   }));
   addEventListener("pageshow", () => document.querySelectorAll(".is-loading").forEach(b => b.classList.remove("is-loading")));
+})();
+
+// en-tête : ombre et flou dès qu'on fait défiler ; barre de lecture sur les longues pages
+(() => {
+  const top = document.querySelector(".top"); if (!top) return;
+  const on = () => top.classList.toggle("scrolled", scrollY > 8);
+  addEventListener("scroll", on, { passive: true }); on();
+  if (document.documentElement.scrollHeight > innerHeight * 3 && !document.querySelector(".scrollbar")) {
+    const b = document.createElement("div"); b.className = "scrollbar"; b.setAttribute("aria-hidden", "true"); document.body.appendChild(b);
+  }
+})();
+
+// lueur qui suit la souris sur le bloc « Prochaine étape » (ordinateur uniquement)
+(() => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  document.querySelectorAll(".panel.cta").forEach(p => p.addEventListener("pointermove", e => {
+    const r = p.getBoundingClientRect(); p.style.setProperty("--mx", (e.clientX - r.left) + "px"); p.style.setProperty("--my", (e.clientY - r.top) + "px");
+  }, { passive: true }));
 })();
