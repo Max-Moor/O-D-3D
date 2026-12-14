@@ -803,3 +803,21 @@ details>summary::after{transition:transform .2s ease}
 }
 @media(max-width:600px){.hero .cta-row{flex-direction:column;align-items:stretch}.hero .cta-row .btn{justify-content:center;text-align:center}}
 @media(max-width:600px){.hero .hero-meta{justify-content:center;text-align:center}}
+/* ---- lumière qui suit la souris (style Linear / Vercel / Stripe) : halo dans la carte + bordure éclairée qui déborde sur les cartes voisines */
+.glhost{position:relative}
+.glx{position:absolute;inset:0;pointer-events:none;z-index:2;border-radius:inherit}
+.lcard>.glx{inset:-18px}
+.glx::before,.glx::after{content:"";position:absolute;inset:0;border-radius:inherit;opacity:0;transition:opacity .35s ease}
+.glx::before{background:radial-gradient(300px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c) 9%,transparent),transparent 70%)}
+.glx::after{border:1.5px solid var(--c);-webkit-mask:radial-gradient(200px circle at var(--mx,50%) var(--my,50%),#000 0%,transparent 75%);mask:radial-gradient(200px circle at var(--mx,50%) var(--my,50%),#000 0%,transparent 75%)}
+.gl-zone:hover .glx::after{opacity:.9}
+.glhost:hover>.glx::before{opacity:1}
+/* grille technique qui s'illumine autour de la souris dans l'en-tête des pages */
+.phero{position:relative;overflow:hidden}
+.phero>.wrap{position:relative;z-index:1}
+.hgrid{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .5s ease;background-image:linear-gradient(var(--line2) 1px,transparent 1px),linear-gradient(90deg,var(--line2) 1px,transparent 1px);background-size:28px 28px;background-position:-1px -1px;-webkit-mask:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(0,0,0,.75),transparent 72%);mask:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(0,0,0,.75),transparent 72%)}
+.phero:hover>.hgrid{opacity:1}
+/* tuiles de l'accueil : légère inclinaison 3D */
+.htiles{perspective:900px}
+.htile{transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+@media (prefers-reduced-motion:reduce),(hover:none){.glx,.hgrid{display:none}.htile{transform:none!important}}
