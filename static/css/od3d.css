@@ -824,3 +824,5 @@ details>summary::after{transition:transform .2s ease}
 /* sur-titre d'en-tête de page : étiquette discrète plutôt que petit titre coloré */
 .phero .eyebrow{display:inline-block;padding:.3em .7em;border:1px solid var(--line2);background:transparent;color:var(--d);font-size:.8rem;font-weight:500;letter-spacing:0}
 .sec-head{margin-bottom:var(--s4)}
+/* intro de section : sous le titre, pas en colonne de droite */
+@media(min-width:900px){.sec-head:not(:has(>p>.btn)){grid-template-columns:1fr;gap:var(--s2)}.sec-head:not(:has(>p>.btn))>p{max-width:62ch}}
