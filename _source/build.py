@@ -518,8 +518,21 @@ def dedash(h):
     parts = re.split(r'(<script.*?</script>|<style.*?</style>)', h, flags=re.S)
     return "".join(p if p.startswith(("<script", "<style")) else re.sub(r'([^<>"]*?) \u2014 ', r, p) for p in parts)
 
+
+_RUN = re.compile(r'(?:<a class="[^"]*\blcard\b[^"]*"[^>]*>(?:(?!</a>).)*?</a>)+', re.S)
+def _strip_k(m):
+    run = m.group(0); ks = set(re.findall(r'<span class="k">([^<]*)</span>', run))
+    return re.sub(r'<span class="k">[^<]*</span>', "", run) if len(ks) == 1 else run
+def declutter(h):
+    """Retire les petits sur-titres décoratifs : sur-titres de section (avec ligne), « Prochaine étape »,
+    et l'étiquette de type des cartes quand toutes les cartes d'une rangée ont la même."""
+    h = re.sub(r'<div class="sec-no">(?:(?!</div>).)*</div>', "", h, flags=re.S)
+    h = re.sub(r'<div class="hud eyebrow">Prochaine étape</div>', "", h)
+    return _RUN.sub(_strip_k, h)
+
 def write(path, html_):
     d = OUT / path if path else OUT
+    html_ = declutter(html_)
     d.mkdir(parents=True, exist_ok=True)
     html_ = html_.replace('href="~/', 'href="' + ("../" * (len(path.split("/")) if path else 0) or "./"))
     if "Nos techniciens vous conseillent</h2>" in html_:

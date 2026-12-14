@@ -821,3 +821,6 @@ details>summary::after{transition:transform .2s ease}
 .htiles{perspective:900px}
 .htile{transition:transform .35s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
 @media (prefers-reduced-motion:reduce),(hover:none){.glx,.hgrid{display:none}.htile{transform:none!important}}
+/* sur-titre d'en-tête de page : étiquette discrète plutôt que petit titre coloré */
+.phero .eyebrow{display:inline-block;padding:.3em .7em;border:1px solid var(--line2);background:transparent;color:var(--d);font-size:.8rem;font-weight:500;letter-spacing:0}
+.sec-head{margin-bottom:var(--s4)}
