@@ -223,7 +223,7 @@ def gen_sector_hub(p):
     d = depth_of(p["path"])
     out = _hero(p, d, TR("L'impression 3D au service de votre secteur", "3D printing for your sector", "3D-printen voor uw sector", "3D-Druck für Ihre Branche"), TR("Secteurs", "Sectors", "Sectoren", "Branchen"),
                 TR("Chaque secteur a ses contraintes : chaleur, usure, extérieur, confidentialité, quantités. Choisissez le vôtre pour voir ce que nous fabriquons, avec des exemples réels.", "Every sector has its constraints: heat, wear, outdoor use, confidentiality, quantities. Choose yours to see what we make, with real examples.", "Elke sector heeft zijn eigen eisen: warmte, slijtage, buitengebruik, vertrouwelijkheid, aantallen. Kies de uwe en ontdek wat wij maken, met echte voorbeelden.", "Jede Branche hat ihre Anforderungen: Hitze, Verschleiß, Außeneinsatz, Vertraulichkeit, Stückzahlen. Wählen Sie Ihre und sehen Sie, was wir fertigen, mit echten Beispielen."))
-    out += f'<section style="padding-top:30px"><div class="wrap">{hub_grid(d, SECTORS, L_SECTOR)}</div></section>'
+    out += f'<section style="padding-top:30px"><div class="wrap">{hub_grid(d, SECTORS, L_SECTOR).replace('class="grid g3"', 'class="grid g2"', 1)}</div></section>'
     _write(p, d, out)
 
 def gen_stock(p):

@@ -139,5 +139,16 @@
  "guide-conception-impression-3d": "ontwerpgids-3d-printen",
  "commander": "bestellen",
  "a-propos/impression-3d-aix-la-chapelle": "over-ons/3d-printen-aken",
- "a-propos/impression-3d-maastricht": "over-ons/3d-printen-maastricht"
+ "a-propos/impression-3d-maastricht": "over-ons/3d-printen-maastricht",
+ "secteurs/agroalimentaire": "sectoren/voedingsindustrie",
+ "secteurs/electronique": "sectoren/elektronica",
+ "secteurs/construction-de-machines": "sectoren/machinebouw",
+ "secteurs/architecture-art-design": "sectoren/architectuur-kunst-design",
+ "services/finitions-post-traitement": "diensten/afwerking-nabewerking",
+ "services/developpement-produit": "diensten/productontwikkeling",
+ "services/gravure-decoupe-laser": "diensten/lasergraveren-lasersnijden",
+ "services/objets-personnalises": "diensten/gepersonaliseerde-objecten",
+ "services/conseil-formation": "diensten/advies-opleiding",
+ "glossaire-impression-3d": "woordenlijst-3d-printen",
+ "envoyer-vos-fichiers-3d": "uw-3d-bestanden-sturen"
 }

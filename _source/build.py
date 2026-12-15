@@ -123,7 +123,7 @@ def chrome(p, depth):
 {col("Matériaux", "machines-materiaux", MATS)}
 <div>{col("Secteurs", "secteurs", SECTORS)[5:-6]}{col("Réalisations", "réalisations", REAL)[5:-6]}</div>
 <div>{col("À propos & zones", "a-propos", ZONES)[5:-6]}<h2 class="h4"><a href="{rel(depth,"technologies-materiaux-impression-3d")}">Guide matériaux →</a></h2><h2 class="h4"><a href="{rel(depth,"quiz-technologie-impression-3d")}">Quiz technologie →</a></h2><h2 class="h4"><a href="{rel(depth,"devis-instantane")}">Devis instantané →</a></h2></div>
-<div><h2 class="h4"><a href="{rel(depth,"actualites")}">Blog →</a></h2><h2 class="h4"><a href="{rel(depth,"faq")}">FAQ →</a></h2><h2 class="h4"><a href="{rel(depth,"commander")}">Commander chez O&amp;D →</a></h2><h2 class="h4"><a href="{rel(depth,"guide-conception-impression-3d")}">Guide de conception →</a></h2><h2 class="h4"><a href="{rel(depth,"contact")}">Contact →</a></h2></div>
+<div><h2 class="h4"><a href="{rel(depth,"actualites")}">Blog →</a></h2><h2 class="h4"><a href="{rel(depth,"faq")}">FAQ →</a></h2><h2 class="h4"><a href="{rel(depth,"commander")}">Commander chez O&amp;D →</a></h2><h2 class="h4"><a href="{rel(depth,"guide-conception-impression-3d")}">Guide de conception →</a></h2><h2 class="h4"><a href="{rel(depth,"envoyer-vos-fichiers-3d")}">Envoyer vos fichiers →</a></h2><h2 class="h4"><a href="{rel(depth,"glossaire-impression-3d")}">Glossaire →</a></h2><h2 class="h4"><a href="{rel(depth,"contact")}">Contact →</a></h2></div>
 </div></div>'''
     pre = "../" * depth
     mock = "" if PROD else '<div class="mock">Maquette · non officielle</div>'
@@ -775,7 +775,7 @@ def gen_home():
 </div></section>'''
     secs = f'''
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Technologies</div><h2>Nos procédés de fabrication</h2></div><p class="lead">Le procédé se choisit selon votre cahier des charges : résistance, précision, état de surface, quantité, budget.</p></div><div class="tech-lay"><div class="grid g2">{tcards}</div><div class="tech-scan">{cloud("flange", "Bride percée Ø80", "", "ink")}</div></div></div></section>
-<section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Votre secteur</div><h2>Des solutions pour votre métier</h2></div><p><a class="btn btn-g" href="secteurs/">Tous les secteurs <span class="a">→</span></a></p></div>{hub_grid(d, SECTORS, "Secteur")}</div></section>
+<section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Votre secteur</div><h2>Des solutions pour votre métier</h2></div><p><a class="btn btn-g" href="secteurs/">Tous les secteurs <span class="a">→</span></a></p></div>{hub_grid(d, SECTORS[:9], "Secteur")}</div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Parc machines</div><h2>Les machines de l'atelier</h2></div><p><a class="btn btn-g" href="machines-materiaux/">Tout le parc <span class="a">→</span></a></p></div>{hub_grid(d, MACH[:6], "Machine")}</div></section>
 <section class="dark"><div class="wrap"><div class="sec-no">Références</div><h2>Ils nous ont confié leurs projets</h2>{hive()}</div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Bibliothèque</div><h2>Matériaux, du PLA au PEEK</h2></div><p class="lead">{len(MATS)} fiches matériaux détaillées : propriétés, avantages, limites et machines compatibles.</p></div>{mat_ring(d)}<p style="margin-top:1.4rem"><a class="btn btn-g" href="machines-materiaux/">Toute la bibliothèque <span class="a">→</span></a></p></div></section>
@@ -870,6 +870,7 @@ exec(open(ROOT / "real.py", encoding="utf-8").read())
 exec(open(ROOT / "comp.py", encoding="utf-8").read())
 exec(open(ROOT / "about.py", encoding="utf-8").read())
 exec(open(ROOT / "b2b.py", encoding="utf-8").read())
+exec(open(ROOT / "b2b2.py", encoding="utf-8").read())
 ECO_URLS = {t["url"]: k for k, t in TECH.items()}
 
 # ---------------------------------------------------------------- build

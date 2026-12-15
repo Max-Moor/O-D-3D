@@ -139,5 +139,16 @@
  "guide-conception-impression-3d": "konstruktionsleitfaden-3d-druck",
  "commander": "bestellen",
  "a-propos/impression-3d-aix-la-chapelle": "ueber-uns/3d-druck-aachen",
- "a-propos/impression-3d-maastricht": "ueber-uns/3d-druck-maastricht"
+ "a-propos/impression-3d-maastricht": "ueber-uns/3d-druck-maastricht",
+ "secteurs/agroalimentaire": "branchen/lebensmittelindustrie",
+ "secteurs/electronique": "branchen/elektronik",
+ "secteurs/construction-de-machines": "branchen/maschinenbau",
+ "secteurs/architecture-art-design": "branchen/architektur-kunst-design",
+ "services/finitions-post-traitement": "leistungen/oberflaechen-nachbearbeitung",
+ "services/developpement-produit": "leistungen/produktentwicklung",
+ "services/gravure-decoupe-laser": "leistungen/lasergravur-laserschneiden",
+ "services/objets-personnalises": "leistungen/individuelle-objekte",
+ "services/conseil-formation": "leistungen/beratung-schulung",
+ "glossaire-impression-3d": "glossar-3d-druck",
+ "envoyer-vos-fichiers-3d": "ihre-3d-dateien-senden"
 }

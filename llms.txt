@@ -13,7 +13,11 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 
 ## Services
 
+- [Conseil et formation en impression 3D](https://www.od3d.be/services/conseil-formation): Quelles pièces imprimer, avec quelle technologie, et comment les concevoir ? Nous conseillons et formons vos équipes à l'impression 3D, dans votre entreprise ou dans notre atelier.
+- [Développement produit, de l'idée à la série](https://www.od3d.be/services/developpement-produit): Vous avez une idée, un croquis ou un produit à améliorer ? Nous le modélisons, nous imprimons des prototypes à tester, puis nous produisons les premières séries.
 - [Fabrication additive en Belgique](https://www.od3d.be/services/fabrication-additive): Fabrication additive en Belgique : FDM, SLA, SLS pour pièces industrielles sans outillage. Atelier à Welkenraedt, province de Liège. Devis sous 24h.
+- [Finitions et post-traitement](https://www.od3d.be/services/finitions-post-traitement): Retrait des supports, ponçage, peinture ou teinture, pose d'inserts filetés et assemblage : nous livrons des pièces prêtes à l'emploi.
+- [Gravure et découpe laser](https://www.od3d.be/services/gravure-decoupe-laser): Gravure laser de logos, textes, QR codes et numéros de série sur métal, bois, cuir ou ardoise, et découpe de matériaux fins, à l'unité ou en série.
 - [Impression 3D FDM](https://www.od3d.be/services/impression-3d-fdm): Impression 3D FDM à Welkenraedt (Liège) : prototypes, pièces techniques et grandes pièces, du PLA au PEEK et à l'ULTEM. Devis sous 24 h.
 - [Impression 3D grand format et grande dimension](https://www.od3d.be/services/impression-3d-grand-format): Impression 3D grand format et grande dimension en Belgique : pièces jusqu'à 1 m, maquettes, prototypes industriels, assemblage multi-sections.
 - [Impression 3D industrielle en Belgique](https://www.od3d.be/services/impression-3d-industrielle-belgique): Impression 3D industrielle en Belgique : pièces techniques, prototypes et séries pour entreprises. Tolérance ±0,1 mm, matériaux d'ingénierie, livraison Europe.
@@ -23,6 +27,7 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 - [Impression 3D SLS](https://www.od3d.be/services/impression-3d-sls): Impression 3D SLS en Belgique : pièces Nylon PA12 sans supports, géométries complexes, résistance mécanique 45–50 MPa. Atelier Welkenraedt, province de Liège.
 - [Fabrication Additive Professionnelle](https://www.od3d.be/services): Services d'impression 3D (SLS, FDM, SLA), usinage CNC, scan 3D et modélisation en Belgique. Atelier à Welkenraedt, province de Liège. Devis sous 24 h.
 - [Modélisation 3D sur-mesure](https://www.od3d.be/services/modelisation-3d): Modélisation 3D et conception CAO sur mesure en Belgique : de l'esquisse au fichier imprimable en 48 h, 3 révisions incluses. Atelier à Welkenraedt (Liège).
+- [Objets personnalisés et objets de marque](https://www.od3d.be/services/objets-personnalises): Trophées, cadeaux d'entreprise, porte-clés, maquettes et objets à votre logo imprimés en 3D en multicolore, gravés au laser si besoin, de l'exemplaire unique à plusieurs centaines.
 - [Production en petite série](https://www.od3d.be/services/production-petite-serie): Production en petite série par impression 3D en Belgique : de 10 à 500 pièces identiques, contrôle qualité et prix dégressifs. Atelier à Welkenraedt (Liège).
 - [Prototypage rapide en Belgique](https://www.od3d.be/services/prototypage-rapide): Prototypage rapide en Belgique : de l'idée au prototype fonctionnel, matériaux d'ingénierie. Atelier à Welkenraedt, province de Liège.
 - [Rétroconception et reverse engineering](https://www.od3d.be/services/retroconception-reverse-engineering): Rétroconception 3D en Belgique : reproduisez des pièces obsolètes ou cassées par scan et modélisation CAO. Sans plan d'origine. Atelier Welkenraedt, Liège.

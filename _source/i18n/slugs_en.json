@@ -128,5 +128,16 @@
  "guide-conception-impression-3d": "3d-printing-design-guide",
  "commander": "how-to-order",
  "a-propos/impression-3d-aix-la-chapelle": "about/3d-printing-aachen",
- "a-propos/impression-3d-maastricht": "about/3d-printing-maastricht"
+ "a-propos/impression-3d-maastricht": "about/3d-printing-maastricht",
+ "secteurs/agroalimentaire": "sectors/food-industry",
+ "secteurs/electronique": "sectors/electronics",
+ "secteurs/construction-de-machines": "sectors/machine-building",
+ "secteurs/architecture-art-design": "sectors/architecture-art-design",
+ "services/finitions-post-traitement": "services/finishing-post-processing",
+ "services/developpement-produit": "services/product-development",
+ "services/gravure-decoupe-laser": "services/laser-engraving-cutting",
+ "services/objets-personnalises": "services/custom-objects",
+ "services/conseil-formation": "services/consulting-training",
+ "glossaire-impression-3d": "3d-printing-glossary",
+ "envoyer-vos-fichiers-3d": "sending-your-3d-files"
 }

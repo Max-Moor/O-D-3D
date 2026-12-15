@@ -12,6 +12,146 @@ O&D Impression 3D est un atelier de fabrication belge fondé en 2021 par Owen Sc
 
 ---
 
+# Conseil et formation en impression 3D
+URL : https://www.od3d.be/services/conseil-formation
+
+Service · Accompagnement des équipes
+
+## Conseil et formation en impression 3D
+Vous voulez savoir si l'impression 3D a sa place dans votre entreprise, ou former vos équipes à concevoir des pièces imprimables ? Nous partageons ce que nous appliquons chaque jour dans notre atelier, avec vos propres pièces comme exemples.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+### Comment nous pouvons vous aider
+
+#### Analyse de vos pièces
+Nous repérons les pièces qui gagneraient à être imprimées : délai, coût, poids ou pièces introuvables.
+
+#### Conception pour l'impression 3D
+Les règles pour dessiner une pièce imprimable du premier coup : épaisseurs, jeux, orientation, filetages.
+
+#### Choix des technologies et matières
+FDM, SLS, résine, métal ou usinage : ce que chaque procédé fait bien, et ses limites.
+
+#### Formation de vos équipes
+Sessions adaptées à vos bureaux d'études et ateliers, dans vos locaux ou chez nous à Welkenraedt.
+
+Le contenu et la durée se définissent avec vous selon vos besoins : contactez-nous pour en parler.
+
+### Services liés
+
+#### Développement produit
+Vous avez une idée, un croquis ou un produit à améliorer ? Nous le modélisons, nous imprimons des prototypes à tester, puis nous produisons les…
+Ouvrir la fiche →
+
+#### Modélisation 3D & CAO sur Mesure Belgique
+Service de modélisation 3D en Belgique : conception CAO sur-mesure, de l'esquisse au fichier imprimable en 48h. 3 révisions incluses. Welkenraedt…
+Ouvrir la fiche →
+
+#### Prototypage Rapide Belgique
+Prototypage rapide en Belgique : de l'idée au prototype fonctionnel, matériaux d'ingénierie. Atelier à Welkenraedt, province de Liège.
+Ouvrir la fiche →
+
+### Vos questions
+
+**La formation peut-elle se faire en néerlandais ou en allemand ?**
+Nous travaillons en français, en anglais et en allemand. Dites-nous la langue de vos équipes et nous en tiendrons compte.
+
+**Faut-il avoir une imprimante 3D ?**
+Non. Le conseil sert justement à savoir s'il vaut mieux investir ou faire imprimer vos pièces par un service comme le nôtre.
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Développement produit, de l'idée à la série
+URL : https://www.od3d.be/services/developpement-produit
+
+Service · Conception et prototypage
+
+## Développement produit, de l'idée à la série
+Une idée sur papier, un croquis ou un produit existant à améliorer : nous l'accompagnons jusqu'à une pièce réelle. Modélisation, prototypes successifs, choix de la matière et premières séries se font dans le même atelier.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+### Ce que nous apportons
+
+#### Modélisation 3D
+De votre croquis, de photos ou de cotes à un fichier 3D propre et fabricable.
+
+#### Prototypes à tester
+Plusieurs versions imprimées rapidement pour tester la forme, le montage et l'usage réel.
+
+#### Choix de la matière et du procédé
+FDM, SLS, résine, métal ou usinage CNC selon la résistance, l'aspect et le budget.
+
+#### Premières séries
+Production des premières dizaines ou centaines de pièces, sans moule, avec la même qualité à chaque commande.
+
+### Comment ça se passe
+
+#### Échange
+Vous nous expliquez l'idée, l'usage et les contraintes. Un NDA peut être signé dès ce moment.
+
+#### Modélisation
+Nous dessinons une première version en 3D et nous vous la montrons.
+
+#### Prototypes
+Nous imprimons, vous testez, nous ajustons jusqu'à la bonne version.
+
+#### Production
+Nous fabriquons la série et gardons le fichier pour vos prochaines commandes.
+
+### Services liés
+
+#### Modélisation 3D & CAO sur Mesure Belgique
+Service de modélisation 3D en Belgique : conception CAO sur-mesure, de l'esquisse au fichier imprimable en 48h. 3 révisions incluses. Welkenraedt…
+Ouvrir la fiche →
+
+#### Prototypage Rapide Belgique
+Prototypage rapide en Belgique : de l'idée au prototype fonctionnel, matériaux d'ingénierie. Atelier à Welkenraedt, province de Liège.
+Ouvrir la fiche →
+
+#### Production Petite Série Impression 3D
+Production en petite série par impression 3D en Belgique : 10 à 500 pièces identiques, contrôle qualité, prix dégressifs. Atelier à Welkenraedt…
+Ouvrir la fiche →
+
+#### Conseil et formation
+Quelles pièces imprimer, avec quelle technologie, et comment les concevoir ? Nous conseillons et formons vos équipes à l'impression 3D, dans votre…
+Ouvrir la fiche →
+
+### Des projets réels, réalisés dans notre atelier
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche →
+
+#### Semelles de tabourets pour des gîtes à Herve
+Semelles de tabourets 40 cm en PLA noir, imprimées sur mesure pour des gîtes Airbnb à Herve : 24 h par pièce, prototype offert.
+Ouvrir la fiche →
+
+#### Pièce en polypropylène pour une logopède
+Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
+Ouvrir la fiche →
+
+### Vos questions
+
+**Je n'ai qu'un croquis : est-ce suffisant ?**
+Oui. Un croquis avec les dimensions principales et quelques photos suffisent pour démarrer. Nous posons les questions utiles avant de modéliser.
+
+**Mon idée reste-t-elle confidentielle ?**
+Oui. Vos fichiers et informations restent confidentiels et nous signons un NDA sur demande.
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
 # Fabrication additive en Belgique
 URL : https://www.od3d.be/services/fabrication-additive
 
@@ -126,6 +266,136 @@ Ouvrir la fiche →
 #### Modélisation 3D & CAO sur Mesure Belgique
 Service de modélisation 3D en Belgique : conception CAO sur-mesure, de l'esquisse au fichier imprimable en 48h. 3 révisions incluses. Welkenraedt…
 Ouvrir la fiche →
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Finitions et post-traitement
+URL : https://www.od3d.be/services/finitions-post-traitement
+
+Service · Après l'impression
+
+## Finitions et post-traitement
+Une pièce imprimée n'est pas toujours prête à monter en sortant de la machine. Nous retirons les supports, nous poncions les surfaces visibles, nous peignons ou teintons la pièce et nous posons les inserts filetés, pour vous livrer une pièce prête à l'emploi.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+### Les finitions que nous proposons
+
+#### Retrait des supports et ébavurage
+Inclus de base : retrait des supports, ébavurage et dépoudrage des pièces SLS.
+
+#### Ponçage
+Ponçage des faces visibles pour atténuer les couches et préparer la peinture.
+
+#### Peinture et teinture
+Mise en couleur de la pièce, teinte spécifique ou RAL sur demande.
+
+#### Inserts filetés et assemblage
+Inserts métalliques posés à chaud et assemblage de plusieurs pièces en un ensemble prêt à monter.
+
+Précisez la finition souhaitée dans votre demande : nous l'incluons dans le devis.
+
+### Services liés
+
+#### Impression 3D FDM
+Impression 3D FDM à Welkenraedt (Liège) : prototypes, pièces techniques et grandes pièces, du PLA au PEEK et à l'ULTEM. Devis sous 24 h.
+Ouvrir la fiche →
+
+#### Impression 3D SLS
+Impression 3D SLS en Belgique : pièces Nylon PA12 sans supports, géométries complexes, résistance mécanique 45–50 MPa. Atelier Welkenraedt, province…
+Ouvrir la fiche →
+
+#### Impression 3D résine SLA
+Impression 3D résine SLA/MSLA en Belgique : finition lisse, précision ±0,025 mm. Bijoux, dentaire, prototypes premium. Atelier à Welkenraedt, Liège.
+Ouvrir la fiche →
+
+#### Production Petite Série Impression 3D
+Production en petite série par impression 3D en Belgique : 10 à 500 pièces identiques, contrôle qualité, prix dégressifs. Atelier à Welkenraedt…
+Ouvrir la fiche →
+
+### Des projets réels, réalisés dans notre atelier
+
+#### Faucon : J-P Craninx
+Un faucon en bas-relief imprimé en 3D pour l'artiste Jean-Pierre Craninx, exposé à Saint-Jean-Cap-Ferrat.
+Ouvrir la fiche →
+
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche →
+
+### Vos questions
+
+**Le post-traitement est-il inclus dans le prix ?**
+Le post-traitement standard (retrait des supports, ébavurage, dépoudrage) est inclus. Le ponçage, la peinture, la teinture et la pose d'inserts sont chiffrés dans le devis.
+
+**Quand utiliser des inserts filetés ?**
+Quand une vis est souvent démontée ou doit être serrée fort : un filetage dans le plastique s'use, un insert métallique tient beaucoup mieux.
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Gravure et découpe laser
+URL : https://www.od3d.be/services/gravure-decoupe-laser
+
+Service · Marquage et personnalisation
+
+## Gravure et découpe laser
+Notre xTool F1 associe un laser bleu et un laser infrarouge. Elle grave les logos, textes, QR codes et numéros de série sur le métal nu comme sur le bois, et découpe des matériaux fins. Idéal pour marquer vos pièces ou personnaliser des objets.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+### Ce que nous gravons et découpons
+
+#### Marquage de pièces
+Références, numéros de série, QR codes et logos sur inox, aluminium, laiton et métal anodisé.
+
+#### Personnalisation d'objets
+Cadeaux d'entreprise, porte-clés, plaques et objets promotionnels à votre logo, en série.
+
+#### Bois, cuir, ardoise, papier
+Gravure détaillée sur les matières naturelles, pour la signalétique et les objets de marque.
+
+#### Découpe fine
+Découpe de bois fin et d'acrylique foncé de quelques millimètres d'épaisseur.
+
+Zone de gravure : 115 × 115 mm, jusqu'à 115 × 400 mm avec extension. Envoyez votre logo en vectoriel (SVG, PDF ou AI) pour un résultat net.
+
+### Services liés
+
+#### Objets personnalisés
+Trophées, cadeaux d'entreprise, porte-clés, maquettes et objets à votre logo imprimés en 3D en multicolore, gravés au laser si besoin, de…
+Ouvrir la fiche →
+
+#### Usinage CNC
+Usinage CNC à Welkenraedt (Liège) : aluminium, laiton, cuivre, bronze, titane, POM, Ertalon. Pièces précises à l'unité ou en petite série.
+Ouvrir la fiche →
+
+#### Finitions et post-traitement
+Retrait des supports, ponçage, peinture ou teinture, pose d'inserts filetés et assemblage : nous livrons des pièces prêtes à l'emploi.
+Ouvrir la fiche →
+
+### Des projets réels, réalisés dans notre atelier
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche →
+
+### Vos questions
+
+**Pouvez-vous graver sur une pièce imprimée en 3D ?**
+Sur certains plastiques, oui. Mais un marquage directement imprimé dans la pièce est souvent plus simple : nous vous conseillons selon la matière.
+
+**Quel fichier faut-il envoyer ?**
+Idéalement un fichier vectoriel (SVG, PDF ou AI). Une image en haute définition peut aussi convenir pour une gravure simple.
 
 ### Une pièce à fabriquer ?
 Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
@@ -1261,6 +1531,77 @@ Ouvrir la fiche →
 
 #### Maquettes Infrabel 3D précision
 Lire →
+
+### Une pièce à fabriquer ?
+Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Objets personnalisés et objets de marque
+URL : https://www.od3d.be/services/objets-personnalises
+
+Service · Personnalisation
+
+## Objets personnalisés et objets de marque
+Un trophée pour un événement, des cadeaux à votre logo, une série de porte-clés ou une maquette de présentation : nous imprimons des objets uniques ou en série, en plusieurs couleurs, et nous les gravons au laser si nécessaire.
+Devis instantané → Demande personnalisée →
+Devis personnalisé sous 24 h · NDA sur demande
+
+### Ce que nous réalisons
+
+#### Trophées et récompenses
+Trophées sur mesure pour vos événements, compétitions et remises de prix.
+
+#### Cadeaux d'entreprise
+Porte-clés, supports et objets utiles à votre logo, en plusieurs couleurs.
+
+#### Maquettes et présentoirs
+Maquettes de produit, objets de salon et présentoirs pour mettre en valeur ce que vous faites.
+
+#### Petites séries
+De l'exemplaire unique à plusieurs centaines, comme les 300 porte-clés bicolores réalisés pour un garage.
+
+### Services liés
+
+#### Gravure et découpe laser
+Gravure laser de logos, textes, QR codes et numéros de série sur métal, bois, cuir ou ardoise, et découpe de matériaux fins, à l'unité ou en série.
+Ouvrir la fiche →
+
+#### Finitions et post-traitement
+Retrait des supports, ponçage, peinture ou teinture, pose d'inserts filetés et assemblage : nous livrons des pièces prêtes à l'emploi.
+Ouvrir la fiche →
+
+#### Impression 3D FDM
+Impression 3D FDM à Welkenraedt (Liège) : prototypes, pièces techniques et grandes pièces, du PLA au PEEK et à l'ULTEM. Devis sous 24 h.
+Ouvrir la fiche →
+
+#### Production Petite Série Impression 3D
+Production en petite série par impression 3D en Belgique : 10 à 500 pièces identiques, contrôle qualité, prix dégressifs. Atelier à Welkenraedt…
+Ouvrir la fiche →
+
+### Des projets réels, réalisés dans notre atelier
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche →
+
+#### Wagons Loup-Garou : Walibi
+200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche →
+
+#### Faucon : J-P Craninx
+Un faucon en bas-relief imprimé en 3D pour l'artiste Jean-Pierre Craninx, exposé à Saint-Jean-Cap-Ferrat.
+Ouvrir la fiche →
+
+### Vos questions
+
+**Pouvez-vous imprimer mon logo en couleur ?**
+Oui. Nos imprimantes multicolores impriment plusieurs couleurs dans la même pièce, sans peinture. Envoyez votre logo en vectoriel si possible.
+
+**Quelle quantité minimale ?**
+Aucune : un seul exemplaire est possible. Des remises s'appliquent à partir de 20 pièces.
 
 ### Une pièce à fabriquer ?
 Envoyez votre fichier 3D ou décrivez votre besoin : devis instantané avec fichier, devis personnalisé sous 24 h.
@@ -10018,6 +10359,22 @@ Ouvrir la fiche →
 Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 200…
 Ouvrir la fiche →
 
+#### Agroalimentaire
+Guides, pièces d'usure, formats et pièces de machines d'emballage imprimés en 3D, dont du PA12 de grade prévu pour le contact alimentaire. Devis sous…
+Ouvrir la fiche →
+
+#### Électronique
+Boîtiers sur mesure, supports et plateaux antistatiques (PA11 ESD), gabarits de test et pièces en nylon ignifugé imprimés en 3D, de la pièce unique à…
+Ouvrir la fiche →
+
+#### Construction de machines
+Prototypes, pièces fonctionnelles, préhenseurs et petites séries pour constructeurs de machines : impression 3D SLS et FDM technique, et usinage CNC.…
+Ouvrir la fiche →
+
+#### Architecture, art et design
+Maquettes d'architecture, sculptures, bas-reliefs et objets de design imprimés en 3D, en grand format si nécessaire, avec peinture ou teinture en…
+Ouvrir la fiche →
+
 ### Conditions de commande
 
 Prix, délais et livraison →
@@ -10482,6 +10839,22 @@ Ouvrir la fiche →
 
 #### Événementiel, loisirs et objets de marque
 Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 200…
+Ouvrir la fiche →
+
+#### Agroalimentaire
+Guides, pièces d'usure, formats et pièces de machines d'emballage imprimés en 3D, dont du PA12 de grade prévu pour le contact alimentaire. Devis sous…
+Ouvrir la fiche →
+
+#### Électronique
+Boîtiers sur mesure, supports et plateaux antistatiques (PA11 ESD), gabarits de test et pièces en nylon ignifugé imprimés en 3D, de la pièce unique à…
+Ouvrir la fiche →
+
+#### Construction de machines
+Prototypes, pièces fonctionnelles, préhenseurs et petites séries pour constructeurs de machines : impression 3D SLS et FDM technique, et usinage CNC.…
+Ouvrir la fiche →
+
+#### Architecture, art et design
+Maquettes d'architecture, sculptures, bas-reliefs et objets de design imprimés en 3D, en grand format si nécessaire, avec peinture ou teinture en…
 Ouvrir la fiche →
 
 ### Conditions de commande

@@ -919,3 +919,5 @@ html.a11y-motion .hero video,html.a11y-simple .hero video{display:none}
 html.a11y-text .top,html.a11y-text2 .top{font-size:16px}
 @media(max-width:1799px){html.a11y-text .mainnav,html.a11y-text2 .mainnav,html.a11y-simple .mainnav{display:none}}
 html.a11y-text .top .btn,html.a11y-text2 .top .btn,html.a11y-text .top .a11y-btn,html.a11y-text2 .top .a11y-btn,html.a11y-text .top .menu-btn,html.a11y-text2 .top .menu-btn{font-size:15px}
+.gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--s2);margin:0}
+.gloss dt{font:700 1.15rem var(--fh);margin-bottom:.4rem}.gloss dd{margin:0;color:var(--m)}
