@@ -345,3 +345,6 @@ def b2b_save():
       for _fr, _tr in _SLUGS.items():
           if _m.get(_fr) != _tr[_i]: _m[_fr] = _tr[_i]; _ch = True
       if _ch: json.dump(_m, open(_f, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+TR("Accessibilité", "Accessibility", "Toegankelijkheid", "Barrierefreiheit")
+TR("Options d'accessibilité", "Accessibility options", "Toegankelijkheidsopties", "Optionen zur Barrierefreiheit")

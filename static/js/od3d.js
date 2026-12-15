@@ -228,3 +228,44 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   }
   document.addEventListener("pointerleave", () => document.querySelectorAll(".htile.tilt").forEach(x => { x.style.transform = ""; x.classList.remove("tilt"); }));
 })();
+
+/* ---------- Options d'accessibilité (taille du texte, contraste, lecture simplifiée, animations, espacement) ---------- */
+(function(){
+  const btn=document.querySelector('.a11y-btn');if(!btn)return;
+  const H=document.documentElement,lang=H.lang||'fr';
+  const T={
+    fr:{t:"Accessibilité",size:"Taille du texte",n:"Normal",contrast:"Contraste renforcé",cd:"Textes et bordures plus foncés, liens soulignés",simple:"Lecture simplifiée",sd:"Masque les petites mentions et agrandit les textes importants",motion:"Arrêter les animations",md:"Supprime les effets, l'intro et la vidéo",spacing:"Texte plus espacé",spd:"Plus d'espace entre lettres, mots et lignes",reset:"Réinitialiser",close:"Fermer"},
+    en:{t:"Accessibility",size:"Text size",n:"Normal",contrast:"Higher contrast",cd:"Darker text and borders, underlined links",simple:"Simplified reading",sd:"Hides small labels and enlarges important text",motion:"Stop animations",md:"Removes effects, intro and video",spacing:"Wider text spacing",spd:"More space between letters, words and lines",reset:"Reset",close:"Close"},
+    nl:{t:"Toegankelijkheid",size:"Tekstgrootte",n:"Normaal",contrast:"Hoger contrast",cd:"Donkerdere tekst en randen, onderstreepte links",simple:"Vereenvoudigd lezen",sd:"Verbergt kleine labels en vergroot belangrijke tekst",motion:"Animaties stoppen",md:"Verwijdert effecten, intro en video",spacing:"Ruimere tekst",spd:"Meer ruimte tussen letters, woorden en regels",reset:"Herstellen",close:"Sluiten"},
+    de:{t:"Barrierefreiheit",size:"Textgröße",n:"Normal",contrast:"Höherer Kontrast",cd:"Dunklerer Text und Rahmen, unterstrichene Links",simple:"Vereinfachtes Lesen",sd:"Blendet kleine Hinweise aus und vergrößert wichtige Texte",motion:"Animationen stoppen",md:"Entfernt Effekte, Intro und Video",spacing:"Größere Abstände",spd:"Mehr Abstand zwischen Buchstaben, Wörtern und Zeilen",reset:"Zurücksetzen",close:"Schließen"}
+  }[lang.slice(0,2)]||null;
+  if(!T)return;
+  let S={};try{S=JSON.parse(localStorage.getItem('odA11y')||'{}')}catch(e){}
+  const p=document.createElement('div');p.id='a11y';p.className='a11y-panel';p.setAttribute('role','dialog');p.setAttribute('aria-label',T.t);p.hidden=true;
+  const tg=(k,l,d)=>`<label class="a11y-opt"><input type="checkbox" data-k="${k}"><span><b>${l}</b><small>${d}</small></span></label>`;
+  p.innerHTML=`<div class="a11y-h"><strong>${T.t}</strong><button type="button" class="a11y-x" aria-label="${T.close}">×</button></div>
+  <fieldset class="a11y-size"><legend>${T.size}</legend><button type="button" data-s="0">${T.n}</button><button type="button" data-s="1">A+</button><button type="button" data-s="2">A++</button></fieldset>
+  ${tg('simple',T.simple,T.sd)}${tg('contrast',T.contrast,T.cd)}${tg('spacing',T.spacing,T.spd)}${tg('motion',T.motion,T.md)}
+  <button type="button" class="a11y-reset">${T.reset}</button>`;
+  document.body.appendChild(p);
+  function apply(){
+    [...H.classList].filter(c=>c.indexOf('a11y-')===0).forEach(c=>H.classList.remove(c));
+    for(const k in S)if(S[k])H.classList.add('a11y-'+k+(S[k]>1?S[k]:''));
+    try{localStorage.setItem('odA11y',JSON.stringify(S))}catch(e){}
+    p.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',String((S.text||0)==+b.dataset.s)));
+    p.querySelectorAll('input[data-k]').forEach(i=>i.checked=!!S[i.dataset.k]);
+    document.querySelectorAll('video').forEach(v=>{if(S.motion||S.simple){v.pause();v.removeAttribute('autoplay')}});
+  }
+  p.addEventListener('click',e=>{
+    const s=e.target.closest('[data-s]');if(s){S.text=+s.dataset.s;apply();}
+    if(e.target.closest('.a11y-reset')){S={};apply();}
+    if(e.target.closest('.a11y-x'))close();
+  });
+  p.addEventListener('change',e=>{const i=e.target.closest('input[data-k]');if(i){S[i.dataset.k]=i.checked?1:0;apply();}});
+  function open(){p.hidden=false;btn.setAttribute('aria-expanded','true');(p.querySelector('[aria-pressed="true"]')||p.querySelector('button')).focus()}
+  function close(){p.hidden=true;btn.setAttribute('aria-expanded','false');btn.focus()}
+  btn.addEventListener('click',()=>p.hidden?open():close());
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!p.hidden)close()});
+  document.addEventListener('click',e=>{if(!p.hidden&&!p.contains(e.target)&&!btn.contains(e.target))p.hidden=true,btn.setAttribute('aria-expanded','false')});
+  apply();
+})();

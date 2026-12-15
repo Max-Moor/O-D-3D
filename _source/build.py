@@ -90,6 +90,7 @@ def head(p, depth, title, desc, extra_ld=()):
 <html lang="fr" class="no-js" data-theme="light">
 <head>
 <meta charset="utf-8">
+<script>try{{(function(h,a){{a=JSON.parse(localStorage.getItem("odA11y")||"{{}}");for(var k in a)if(a[k])h.classList.add("a11y-"+k+(a[k]>1?a[k]:""))}})(document.documentElement)}}catch(e){{}}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <title>{E(title)}</title>
@@ -128,7 +129,7 @@ def chrome(p, depth):
     mock = "" if PROD else '<div class="mock">Maquette · non officielle</div>'
     return f'''<header class="top"><a class="brand" href="{rel(depth, "")}" aria-label="Accueil O&amp;D Impression 3D"><img src="{pre}static/img/logo-od.png" alt="O&amp;D" width="56" height="30"><span>Impression 3D</span></a>
 <nav class="mainnav" aria-label="Navigation principale">{rail}</nav>
-<div class="top-actions"><a class="btn btn-p" href="{rel(depth, "devis-instantane")}">Devis instantané <span class="a">→</span></a><button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><span>Menu</span></button></div></header>
+<div class="top-actions"><button class="a11y-btn" type="button" aria-label="Options d'accessibilité" aria-expanded="false" aria-controls="a11y"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="4.2" r="2.2" fill="currentColor"/><path d="M4 8.2l8 1.6 8-1.6M12 9.8v5.2M12 15l-3.6 6.2M12 15l3.6 6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Accessibilité</span></button><a class="btn btn-p" href="{rel(depth, "devis-instantane")}">Devis instantané <span class="a">→</span></a><button class="menu-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><i></i><span>Menu</span></button></div></header>
 {over}{mock}
 <main id="main">
 '''

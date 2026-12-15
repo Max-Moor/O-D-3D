@@ -879,3 +879,60 @@ html.is-intro{overflow:hidden}
 .intro-tag{margin:0;font:500 clamp(.72rem,1.1vw,.86rem) var(--fb);letter-spacing:.22em;text-transform:uppercase;color:#AEB7C0;opacity:0;transform:translateY(10px);transition:opacity .7s .7s,transform .7s .7s}
 .intro.open .intro-tag{opacity:1;transform:none}
 @media(max-width:760px){.intro-logo{width:76vw}.intro-tag{letter-spacing:.12em;font-size:.68rem}.intro-grid{background-size:80px 80px,80px 80px,16px 16px,16px 16px}.intro-ro{gap:.8em;font-size:.62rem}.ld{-webkit-mask-size:100% 100%,6px 6px;mask-size:100% 100%,6px 6px}}
+/* ---------- Bouton + panneau d'accessibilité ---------- */
+.a11y-btn{display:inline-flex;align-items:center;gap:.45rem;height:42px;padding:0 .75rem;border:1px solid var(--line2);background:var(--bg1);color:var(--ink);font:500 .9rem var(--fb);cursor:pointer}
+.a11y-btn:hover,.a11y-btn[aria-expanded="true"]{border-color:var(--ink)}
+@media(max-width:1439px){.a11y-btn span{display:none}.a11y-btn{width:42px;padding:0;justify-content:center}}
+.a11y-panel{position:fixed;z-index:200;top:calc(var(--hdr) + 8px);right:clamp(12px,2vw,24px);width:min(360px,calc(100vw - 24px));max-height:calc(100vh - var(--hdr) - 24px);overflow:auto;background:var(--bg1);color:var(--t);border:1px solid var(--line2);box-shadow:0 18px 50px rgba(0,0,0,.18);padding:18px;display:grid;gap:12px;font-size:1rem}
+.a11y-panel[hidden]{display:none}
+.a11y-h{display:flex;justify-content:space-between;align-items:center;font:700 1.15rem var(--fh)}
+.a11y-x{width:36px;height:36px;border:1px solid var(--line2);background:none;color:var(--ink);font-size:1.4rem;line-height:1;cursor:pointer}
+.a11y-size{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.a11y-size legend{font-weight:600;margin-bottom:6px;padding:0}
+.a11y-size button{height:44px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:600 1rem var(--fb);cursor:pointer}
+.a11y-size button:nth-of-type(2){font-size:1.15rem}.a11y-size button:nth-of-type(3){font-size:1.3rem}
+.a11y-size button[aria-pressed="true"]{background:var(--ink);color:var(--onink);border-color:var(--ink)}
+.a11y-opt{display:flex;gap:12px;align-items:flex-start;padding:12px;border:1px solid var(--line);cursor:pointer}
+.a11y-opt:hover{border-color:var(--line2)}
+.a11y-opt input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--ink);flex:none}
+.a11y-opt b{display:block;font-weight:600}.a11y-opt small{display:block;color:var(--m);font-size:.88rem;line-height:1.35;margin-top:2px}
+.a11y-reset{justify-self:start;background:none;border:0;padding:4px 0;color:var(--ink);text-decoration:underline;font:500 .95rem var(--fb);cursor:pointer}
+.a11y-panel :focus-visible,.a11y-btn:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+
+/* Taille du texte */
+html.a11y-text{font-size:112.5%}
+html.a11y-text2{font-size:125%}
+
+/* Contraste renforcé */
+html.a11y-contrast{--t:#000;--m:#111820;--d:#1F2933;--ink:#000;--ink2:#000;--line:#6B7680;--line2:#2B343C;--cd:#004E63;--bg:#FFFFFF;--bg1:#FFFFFF;--bg2:#EEF1F3}
+html.a11y-contrast main a:not(.btn):not(.lcard):not(.chip):not(.card){text-decoration:underline;text-underline-offset:3px}
+html.a11y-contrast :focus-visible{outline:3px solid #000!important;outline-offset:3px}
+html.a11y-contrast .hero{--t:#fff;--m:#fff;--d:#fff}
+
+/* Lecture simplifiée : on enlève les petites mentions décoratives et on agrandit l'essentiel */
+html.a11y-simple .eyebrow,html.a11y-simple .k,html.a11y-simple .eb-no,html.a11y-simple .hgrid,html.a11y-simple .scrollbar,html.a11y-simple .tags{display:none!important}
+html.a11y-simple body{font-size:1.06rem;line-height:1.7}
+html.a11y-simple main p,html.a11y-simple main li,html.a11y-simple main td,html.a11y-simple main dd,html.a11y-simple .card p,html.a11y-simple .lcard p{font-size:max(1.06rem,1em);line-height:1.7}
+html.a11y-simple .lead{font-size:clamp(1.18rem,1.7vw,1.35rem)}
+html.a11y-simple .hud,html.a11y-simple .note,html.a11y-simple .form-note,html.a11y-simple small,html.a11y-simple .crumbs{font-size:max(.95rem,1em)!important}
+html.a11y-simple h2{font-size:clamp(2rem,4vw,3.2rem)}
+html.a11y-simple h3,html.a11y-simple .lcard h3{font-size:clamp(1.3rem,2vw,1.55rem)}
+html.a11y-simple main .btn{font-size:1.05rem;min-height:48px}
+html.a11y-simple main p{max-width:68ch}
+
+/* Texte plus espacé (WCAG 1.4.12) */
+html.a11y-spacing body{letter-spacing:.03em;word-spacing:.12em}
+html.a11y-spacing main p,html.a11y-spacing main li{line-height:1.85}
+html.a11y-spacing main p{margin-bottom:1.4em}
+
+/* Arrêter les animations */
+html.a11y-motion,html.a11y-motion *{scroll-behavior:auto!important}
+html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{animation:none!important;transition:none!important}
+html.a11y-motion .od-reveal,html.a11y-motion [class*="reveal"]{opacity:1!important;transform:none!important}
+html.a11y-motion .hero video,html.a11y-simple .hero video{display:none}
+.a11y-btn svg{flex:none;width:20px;height:20px}
+.a11y-btn{flex:none}
+/* texte agrandi : l'en-tête garde sa taille, la navigation passe dans « Menu » si la place manque */
+html.a11y-text .top,html.a11y-text2 .top{font-size:16px}
+@media(max-width:1799px){html.a11y-text .mainnav,html.a11y-text2 .mainnav,html.a11y-simple .mainnav{display:none}}
+html.a11y-text .top .btn,html.a11y-text2 .top .btn,html.a11y-text .top .a11y-btn,html.a11y-text2 .top .a11y-btn,html.a11y-text .top .menu-btn,html.a11y-text2 .top .menu-btn{font-size:15px}
