@@ -134,17 +134,31 @@ def chrome(p, depth):
 <main id="main">
 '''
 
+FTOP = {
+    "s": ["services/impression-3d-fdm", "services/impression-3d-sls", "services/impression-3d-resine", "services/usinage-cnc", "services/scan-3d"],
+    "m": ["machines-materiaux/bambu-lab-x1c", "machines-materiaux/bambu-lab-h2c", "machines-materiaux/prusa-core-one", "machines-materiaux/anycubic-photon-m7-max", "machines-materiaux/supermaker-sls3540-pro"],
+    "c": ["comparateur-materiaux/fdm-sls-resine", "comparateur-materiaux/pla-petg", "comparateur-materiaux/abs-asa", "comparateur-materiaux/pa12cf-pa12gf", "comparateur-materiaux/peek-pekk-ultem"],
+    "t": ["machines-materiaux/pla", "machines-materiaux/petg", "machines-materiaux/abs", "machines-materiaux/asa", "machines-materiaux/tpu"],
+    "z": ["a-propos/impression-3d-ville-liege", "a-propos/impression-3d-belgique", "a-propos/impression-3d-verviers", "a-propos/impression-3d-eupen", "a-propos/impression-3d-aix-la-chapelle"],
+}
+
 def footer(depth):
     pre = "../" * depth
     def ul(items): return "".join(f'<li><a href="{rel(depth, x["path"])}">{E(label(x))}</a></li>' for x in items)
-    def fcol(t, items): return f'<details class="fcol" open><summary><h2 class="h4">{t}</h2></summary><ul>{ul(items)}</ul></details>'
+    def fcol(t, items, top=()):
+        # 5 liens visibles (les plus importants), les autres restent dans le HTML derrière « Voir plus »
+        first = [x for k in top for x in items if x["path"] == k] or list(items[:5])
+        rest = [x for x in items if x not in first]
+        more = (f'<ul class="flist-more" hidden>{ul(rest)}</ul><button type="button" class="fmore-btn" aria-expanded="false">'
+                f'<span class="m">Voir plus</span><span class="l">Voir moins</span></button>') if rest else ""
+        return f'<details class="fcol" open><summary><h2 class="h4">{t}</h2></summary><ul>{ul(first)}</ul>{more}</details>'
     return f'''</main>
 <footer class="foot"><div class="wrap">
 <div class="big"><div><img src="{pre}static/img/logo-od-large.png" alt="O&amp;D Impression 3D" width="180" height="97" loading="lazy"><p style="margin-top:1rem">Fabrication additive et usinage pour l'industrie. Rue Trois Bourdons 52E, 4840 Welkenraedt, Belgique. Depuis 2021.</p>
 <ul class="fcontact"><li><a href="tel:+32471686653">0471 68 66 53</a></li><li><a href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></li><li>Visites uniquement sur rendez-vous</li></ul>
 <p><a class="btn btn-g fbtn" href="{rel(depth, "contact")}">Nous contacter <span class="a">→</span></a></p></div>
-<div class="map"><div>{fcol("Services", SERVICES)}{fcol("Secteurs", SECTORS)}</div><div>{fcol("Machines", MACH)}{fcol("Comparatifs", COMP)}</div>
-<div>{fcol("Matériaux", MATS)}</div><div>{fcol("Réalisations", REAL)}{fcol("Zones", ZONES)}</div></div></div>
+<div class="map"><div>{fcol("Services", SERVICES, FTOP["s"])}{fcol("Secteurs", SECTORS)}</div><div>{fcol("Machines", MACH, FTOP["m"])}{fcol("Comparatifs", COMP, FTOP["c"])}</div>
+<div>{fcol("Matériaux", MATS, FTOP["t"])}</div><div>{fcol("Réalisations", REAL)}{fcol("Zones", ZONES, FTOP["z"])}</div></div></div>
 <div class="base"><span>© <span data-year>2026</span> O&amp;D Impression 3D</span><span><a href="{rel(depth,"mentions-légales")}">Mentions légales</a> · <a href="{rel(depth,"politique-de-confidentialité")}">Confidentialité</a> · <a href="{rel(depth,"politique-de-cookies")}">Cookies</a> · <a href="{rel(depth,"faq")}">FAQ</a></span></div>
 </div></footer>
 <div class="dock"><a class="btn btn-p" href="{rel(depth, "devis-instantane")}">Devis instantané <span class="a">→</span></a></div>

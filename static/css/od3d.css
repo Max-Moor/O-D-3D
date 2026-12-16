@@ -921,3 +921,10 @@ html.a11y-text .top,html.a11y-text2 .top{font-size:16px}
 html.a11y-text .top .btn,html.a11y-text2 .top .btn,html.a11y-text .top .a11y-btn,html.a11y-text2 .top .a11y-btn,html.a11y-text .top .menu-btn,html.a11y-text2 .top .menu-btn{font-size:15px}
 .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--s2);margin:0}
 .gloss dt{font:700 1.15rem var(--fh);margin-bottom:.4rem}.gloss dd{margin:0;color:var(--m)}
+/* pied de page : 5 liens visibles + « Voir plus » discret */
+.foot .flist-more[hidden]{display:none}
+.foot .flist-more{margin-top:0}
+.fmore-btn{margin-top:.45rem;padding:0;background:none;border:0;color:#AEB7C0;font:500 .82rem var(--fb);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.fmore-btn:hover{color:#fff}
+.fmore-btn .l,.fmore-btn[aria-expanded="true"] .m{display:none}
+.fmore-btn[aria-expanded="true"] .l{display:inline}

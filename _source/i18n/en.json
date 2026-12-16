@@ -7676,5 +7676,7 @@
  "Mes fichiers restent-ils confidentiels ?": "Do my files stay confidential?",
  "Oui. Vos fichiers servent uniquement à votre commande et nous signons un accord de confidentialité (NDA) sur demande.": "Yes. Your files are used only for your order and we sign a non-disclosure agreement (NDA) on request.",
  "Mon fichier a un défaut : que se passe-t-il ?": "My file has a defect: what happens?",
- "Chaque demande est contrôlée sous 24 h avant toute facturation. Si le fichier pose problème, nous vous le signalons et nous proposons une correction.": "Every request is checked within 24 h before any invoicing. If the file has a problem, we tell you and suggest a fix."
+ "Chaque demande est contrôlée sous 24 h avant toute facturation. Si le fichier pose problème, nous vous le signalons et nous proposons une correction.": "Every request is checked within 24 h before any invoicing. If the file has a problem, we tell you and suggest a fix.",
+ "Voir plus": "Show more",
+ "Voir moins": "Show less"
 }

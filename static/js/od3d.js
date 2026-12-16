@@ -269,3 +269,6 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   document.addEventListener('click',e=>{if(!p.hidden&&!p.contains(e.target)&&!btn.contains(e.target))p.hidden=true,btn.setAttribute('aria-expanded','false')});
   apply();
 })();
+
+/* pied de page : « Voir plus / Voir moins » */
+document.querySelectorAll('.fmore-btn').forEach(b=>b.addEventListener('click',()=>{const u=b.previousElementSibling,o=b.getAttribute('aria-expanded')==='true';u.hidden=o;b.setAttribute('aria-expanded',String(!o))}));

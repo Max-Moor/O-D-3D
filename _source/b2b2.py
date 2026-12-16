@@ -274,3 +274,5 @@ for _q in (GLOSS_P, FILES_P):
         for _n in (130, 150): _TR[short(_q["desc"], _n)] = tuple(short(x, _n) for x in _t)
 TR("Glossaire →", "Glossary →", "Woordenlijst →", "Glossar →")
 TR("Envoyer vos fichiers →", "Sending your files →", "Uw bestanden sturen →", "Dateien senden →")
+TR("Voir plus", "Show more", "Meer tonen", "Mehr anzeigen")
+TR("Voir moins", "Show less", "Minder tonen", "Weniger anzeigen")

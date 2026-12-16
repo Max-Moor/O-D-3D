@@ -7068,5 +7068,7 @@
  "Mes fichiers restent-ils confidentiels ?": "Bleiben meine Dateien vertraulich?",
  "Oui. Vos fichiers servent uniquement à votre commande et nous signons un accord de confidentialité (NDA) sur demande.": "Ja. Ihre Dateien werden nur für Ihre Bestellung verwendet, und auf Anfrage unterzeichnen wir eine Geheimhaltungsvereinbarung (NDA).",
  "Mon fichier a un défaut : que se passe-t-il ?": "Meine Datei hat einen Fehler: Was passiert?",
- "Chaque demande est contrôlée sous 24 h avant toute facturation. Si le fichier pose problème, nous vous le signalons et nous proposons une correction.": "Jede Anfrage wird innerhalb von 24 Std. vor jeder Rechnungsstellung geprüft. Hat die Datei ein Problem, informieren wir Sie und schlagen eine Korrektur vor."
+ "Chaque demande est contrôlée sous 24 h avant toute facturation. Si le fichier pose problème, nous vous le signalons et nous proposons une correction.": "Jede Anfrage wird innerhalb von 24 Std. vor jeder Rechnungsstellung geprüft. Hat die Datei ein Problem, informieren wir Sie und schlagen eine Korrektur vor.",
+ "Voir plus": "Mehr anzeigen",
+ "Voir moins": "Weniger anzeigen"
 }
