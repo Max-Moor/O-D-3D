@@ -549,6 +549,7 @@ def declutter(h):
 def write(path, html_):
     d = OUT / path if path else OUT
     html_ = declutter(html_)
+    if path.startswith("réalisations/"): html_ = html_.replace("<body>", '<body class="pg-real">', 1)
     if not path and "<body>" in html_:
         html_ = html_.replace("<body>", "<body><script>" + (ROOT / "intro_snippet.js").read_text(encoding="utf-8").strip() + "</script>", 1)
     d.mkdir(parents=True, exist_ok=True)

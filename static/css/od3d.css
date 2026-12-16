@@ -949,5 +949,9 @@ html.a11y-text .top .btn,html.a11y-text2 .top .btn,html.a11y-text .top .a11y-btn
 .v3d-btns button[aria-pressed="true"] .b{display:inline}
 .v3d-cut[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:#06232c}
 .v3d-link{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-.sec .v3d-stage,.wrap>.v3d .v3d-stage{aspect-ratio:16/9}
 @media(max-width:700px){.v3d-stage{aspect-ratio:1/1!important}}
+/* pages Réalisations plus compactes ; visionneuse 3D moins haute */
+@media(min-width:900px){.pg-real section{padding:var(--s5) 0}.pg-real .phero{padding-bottom:var(--s4)}}
+.pg-real .v3d-stage{aspect-ratio:auto;height:clamp(300px,34vw,440px)}
+.pg-real .gallery{margin-top:0}
+.pg-real .sec-head{margin-bottom:var(--s2)}
