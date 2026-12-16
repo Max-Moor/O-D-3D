@@ -10023,7 +10023,7 @@ URL : https://www.od3d.be/r%C3%A9alisations/moteur-bristol-modelisation-3d
 Modélisation 3D · Bureau d'études
 
 ## Moteur Bristol : 44 pièces modélisées, assemblées et mises en plan
-Un moteur complet reconstruit en 3D par Donovan Waucomont, notre dessinateur, à partir d'un dossier de fabrication volontairement incomplet : des cotes manquantes à retrouver et 9 modifications pour qu'il soit fonctionnel et réalisable.
+Un moteur complet reconstruit en 3D par Donovan Waucomont, notre dessinateur, à partir d'un dossier de fabrication incomplet : des cotes manquantes à retrouver et 9 modifications pour qu'il soit fonctionnel et réalisable.
 
 ### Le modèle 3D
 
@@ -10035,8 +10035,8 @@ Rendu du moteur Bristol assemblé Plan d'ensemble : vues d'encombrement (108 × 
 
 ### Un dossier incomplet à rendre fabricable
 
-Ce moteur Bristol est l'examen de fin de la formation SolidWorks suivie par Donovan chez Technifutur. Le point de départ : des plans flous, des cotes manquantes et des erreurs volontaires, comme on en rencontre souvent en entreprise.
-Il a retrouvé les cotes manquantes et apporté les 9 modifications demandées pour que le moteur soit fonctionnel et réalisable. Le dossier demandait aussi de contrôler les interférences et de faire tourner les engrenages avec le bon rapport de transmission.
+Ce moteur Bristol est un projet de modélisation complet mené par Donovan. Le point de départ : des plans peu lisibles, des cotes manquantes et quelques erreurs, comme on en rencontre souvent en entreprise.
+Il a retrouvé les cotes manquantes et apporté 9 modifications pour que le moteur soit fonctionnel et réalisable, en contrôlant les interférences et en faisant tourner les engrenages avec le bon rapport de transmission.
 
 ### 44 pièces, 9 sous-ensembles, 66 planches
 
