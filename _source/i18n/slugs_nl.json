@@ -150,5 +150,6 @@
  "services/objets-personnalises": "diensten/gepersonaliseerde-objecten",
  "services/conseil-formation": "diensten/advies-opleiding",
  "glossaire-impression-3d": "woordenlijst-3d-printen",
- "envoyer-vos-fichiers-3d": "uw-3d-bestanden-sturen"
+ "envoyer-vos-fichiers-3d": "uw-3d-bestanden-sturen",
+ "réalisations/moteur-bristol-modelisation-3d": "realisaties/bristol-motor-3d-modellering"
 }

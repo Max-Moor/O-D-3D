@@ -687,6 +687,15 @@ def cloud(shape, obj, proc, color="#00C1EA", extra="Glisser pour tourner", cls="
     return (f'<div class="scan {cls}" {f' style="--c:{color}"' if color != "ink" else ""}><canvas data-shape="{shape}" data-color="{color}"{f' data-tilt="{tilt}"' if tilt is not None else ""} role="img" aria-label="{E(obj)} : modèle 3D à faire pivoter"></canvas>'
             f'<p class="cap"><b>{E(obj)}</b><span>Glisser pour faire pivoter</span></p></div>')
 
+def v3d(src, title, engine=False, poster=None, link=None, depth=0):
+    """Visionneuse 3D chargée à la demande (three.js) ; moteur : boutons vue en coupe + marche/arrêt."""
+    pst = f'<img class="v3d-poster" src="/{poster}.webp" alt="" loading="lazy" decoding="async">' if poster else ""
+    btns = ('<div class="v3d-btns"><button type="button" class="v3d-cut" hidden aria-pressed="false"><span class="a">Voir l\'intérieur</span><span class="b">Vue extérieure</span></button>'
+            '<button type="button" class="v3d-run" hidden aria-pressed="true"><span class="a">Démarrer le moteur</span><span class="b">Arrêter le moteur</span></button></div>') if engine else ""
+    lk = f'<a class="v3d-link" href="{rel(depth, link)}">Voir le projet →</a>' if link else ""
+    return (f'<div class="v3d" data-src="/{src}" role="img" aria-label="{E(title)}"><div class="v3d-stage">{pst}</div>'
+            f'<div class="v3d-bar"><p class="cap"><b>{E(title)}</b><span>Glisser pour faire pivoter</span></p>{btns}{lk}</div></div>')
+
 ECO_C = {"sls": "#00A6CC", "fdm": "#F07328", "resine": "#35A874", "metal": "#B9853A", "cnc": "#8795A1"}
 def mat_ring(d):
     """Bibliothèque de matières : filtre par technologie + grille de fiches (tous les liens restent accessibles)."""
@@ -789,7 +798,7 @@ def gen_home():
 
 </div></section>'''
     secs = f'''
-<section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Technologies</div><h2>Nos procédés de fabrication</h2></div><p class="lead">Le procédé se choisit selon votre cahier des charges : résistance, précision, état de surface, quantité, budget.</p></div><div class="tech-lay"><div class="grid g2">{tcards}</div><div class="tech-scan">{cloud("flange", "Bride percée Ø80", "", "ink")}</div></div></div></section>
+<section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Technologies</div><h2>Nos procédés de fabrication</h2></div><p class="lead">Le procédé se choisit selon votre cahier des charges : résistance, précision, état de surface, quantité, budget.</p></div><div class="tech-lay"><div class="grid g2">{tcards}</div><div class="tech-scan">{v3d("static/models/moteur-bristol.bin", "Moteur Bristol · 44 pièces modélisées", engine=True, poster="static/img/real/moteur-bristol/1", link="réalisations/moteur-bristol-modelisation-3d")}</div></div></div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Votre secteur</div><h2>Des solutions pour votre métier</h2></div><p><a class="btn btn-g" href="secteurs/">Tous les secteurs <span class="a">→</span></a></p></div>{hub_grid(d, SECTORS[:9], "Secteur")}</div></section>
 <section><div class="wrap"><div class="sec-head"><div><div class="sec-no">Parc machines</div><h2>Les machines de l'atelier</h2></div><p><a class="btn btn-g" href="machines-materiaux/">Tout le parc <span class="a">→</span></a></p></div>{hub_grid(d, MACH[:6], "Machine")}</div></section>
 <section class="dark"><div class="wrap"><div class="sec-no">Références</div><h2>Ils nous ont confié leurs projets</h2>{hive()}</div></section>

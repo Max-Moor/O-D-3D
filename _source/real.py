@@ -3,8 +3,8 @@ REALIMG = MEDIA.get("real", {}); TEAM = MEDIA.get("team", {}); EVENTS = MEDIA.ge
 
 NEW_REAL = {
  "réalisations/walibi-wagons-loup-garou": ("post/200-wagons-miniatures-imprimés-en-3d-pour-l-attraction-loup-garou-de-walibi",
-   "200 wagons miniatures pour Walibi Belgium | O&D Impression 3D", "Wagons Loup-Garou — Walibi",
-   "200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques."),
+   "400 wagons miniatures pour Walibi Belgium | O&D Impression 3D", "Wagons Loup-Garou — Walibi",
+   "400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques."),
  "réalisations/faucon-bas-relief-jean-pierre-craninx": ("post/un-faucon-en-bas-relief-imprimé-en-3d-pour-l-artiste-jean-pierre-craninx",
    "Faucon en bas-relief pour Jean-Pierre Craninx | O&D Impression 3D", "Faucon — J-P Craninx",
    "Un faucon en bas-relief imprimé en 3D pour l'artiste Jean-Pierre Craninx, exposé à Saint-Jean-Cap-Ferrat."),
@@ -59,6 +59,8 @@ def real_section(n, s):
         body += '<blockquote class="comm panel">' + "".join(f"<p>{E(x)}</p>" for x in s["comm"]) + "</blockquote>"
     return sec(f"{n:02d}", E(s["h2"]), f'<div class="rbody prose">{body}</div>', s.get("tag"))
 
+MODEL3D = {"réalisations/walibi-wagons-loup-garou": ("static/models/wagon-walibi.bin", "Wagon Loup-Garou · modèle 3D", False)}
+
 def gen_real(p):
     d = depth_of(p["path"]); name = label(p)
     R = RDATA.get(p["path"])
@@ -73,6 +75,9 @@ def gen_real(p):
            f'<h1>{E(R["h1"])}</h1><p class="lead">{E(R["lead"])}</p></div>{cover}</div></div></section>')
     g = gallery(d, p["path"], name, R.get("captions"))
     n = 1
+    if p["path"] in MODEL3D:
+        src, ttl, eng = MODEL3D[p["path"]]
+        out += sec(f"{n:02d}", "Le modèle 3D", v3d(src, ttl, engine=eng, depth=d)); n += 1
     if g:
         out += sec(f"{n:02d}", E(R.get("photo_title") or "Le projet en images"), g, R.get("photo_tag") or "Photos du projet"); n += 1
     for s_ in R["sections"]:

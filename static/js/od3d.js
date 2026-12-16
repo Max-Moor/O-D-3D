@@ -254,3 +254,14 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
 
 /* pied de page : petit « + » par catégorie */
 document.querySelectorAll('.fplus').forEach(b=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.previousElementSibling.hidden=!o;b.setAttribute('aria-expanded',String(o))}));
+
+/* ---------- Visionneuses 3D (moteur Bristol animé, wagon…) : three.js chargé seulement quand la visionneuse approche ---------- */
+(() => {
+  const els = document.querySelectorAll('.v3d[data-src]'); if (!els.length) return;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; io.unobserve(e.target); const el = e.target;
+    Promise.all([import('/static/js/vendor/od3d-viewer.js'), fetch(el.dataset.src).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); })])
+      .then(([m, buf]) => m.mount(el, buf)).catch(() => el.classList.add('v3d-fail'));
+  }), { rootMargin: '300px' });
+  els.forEach(el => io.observe(el));
+})();

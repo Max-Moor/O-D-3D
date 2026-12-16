@@ -851,6 +851,10 @@
 /en/glossaire-impression-3d/ /en/3d-printing-glossary 301
 /en/envoyer-vos-fichiers-3d /en/sending-your-3d-files 301
 /en/envoyer-vos-fichiers-3d/ /en/sending-your-3d-files 301
+/en/réalisations/moteur-bristol-modelisation-3d /en/projects/bristol-engine-3d-modelling 301
+/en/r%C3%A9alisations/moteur-bristol-modelisation-3d /en/projects/bristol-engine-3d-modelling 301
+/en/réalisations/moteur-bristol-modelisation-3d/ /en/projects/bristol-engine-3d-modelling 301
+/en/r%C3%A9alisations/moteur-bristol-modelisation-3d/ /en/projects/bristol-engine-3d-modelling 301
 /en/impression-3d-spa /en/about/3d-printing-spa 301
 /en/impression-3d-spa/ /en/about/3d-printing-spa 301
 /en/coffrets-electriques-ville-de-spa /en/projects/electrical-enclosures-city-of-spa 301
@@ -1036,6 +1040,7 @@
 /de/quiz-3d-drucktechnologie/ /de/quiz-3d-drucktechnologie 301
 /de/referenzen/ /de/referenzen 301
 /de/referenzen/audi-s3-beschaedigte-teile/ /de/referenzen/audi-s3-beschaedigte-teile 301
+/de/referenzen/bristol-motor-3d-modellierung/ /de/referenzen/bristol-motor-3d-modellierung 301
 /de/referenzen/falke-flachrelief-jean-pierre-craninx/ /de/referenzen/falke-flachrelief-jean-pierre-craninx 301
 /de/referenzen/fleischwolf-gebrochenes-teil/ /de/referenzen/fleischwolf-gebrochenes-teil 301
 /de/referenzen/hockerfuesse-40cm-gites-herve/ /de/referenzen/hockerfuesse-40cm-gites-herve 301
@@ -1170,6 +1175,7 @@
 /en/projects/ /en/projects 301
 /en/projects/audi-s3-damaged-parts/ /en/projects/audi-s3-damaged-parts 301
 /en/projects/barrier-spike-asa-reverse-engineering/ /en/projects/barrier-spike-asa-reverse-engineering 301
+/en/projects/bristol-engine-3d-modelling/ /en/projects/bristol-engine-3d-modelling 301
 /en/projects/electrical-enclosures-city-of-spa/ /en/projects/electrical-enclosures-city-of-spa 301
 /en/projects/infrabel-railway-model/ /en/projects/infrabel-railway-model 301
 /en/projects/meat-grinder-broken-part-repair/ /en/projects/meat-grinder-broken-part-repair 301
@@ -1387,6 +1393,7 @@
 /nl/quiz-3d-printtechnologie/ /nl/quiz-3d-printtechnologie 301
 /nl/realisaties/ /nl/realisaties 301
 /nl/realisaties/audi-s3-beschadigde-onderdelen/ /nl/realisaties/audi-s3-beschadigde-onderdelen 301
+/nl/realisaties/bristol-motor-3d-modellering/ /nl/realisaties/bristol-motor-3d-modellering 301
 /nl/realisaties/elektriciteitskasten-stad-spa/ /nl/realisaties/elektriciteitskasten-stad-spa 301
 /nl/realisaties/infrabel-spoormaquette/ /nl/realisaties/infrabel-spoormaquette 301
 /nl/realisaties/krukvoetjes-40cm-gites-herve/ /nl/realisaties/krukvoetjes-40cm-gites-herve 301
@@ -1478,6 +1485,8 @@
 /r%C3%A9alisations/infrabel-rails-maquette/ /r%C3%A9alisations/infrabel-rails-maquette 301
 /réalisations/logopede-polypropylene/ /r%C3%A9alisations/logopede-polypropylene 301
 /r%C3%A9alisations/logopede-polypropylene/ /r%C3%A9alisations/logopede-polypropylene 301
+/réalisations/moteur-bristol-modelisation-3d/ /r%C3%A9alisations/moteur-bristol-modelisation-3d 301
+/r%C3%A9alisations/moteur-bristol-modelisation-3d/ /r%C3%A9alisations/moteur-bristol-modelisation-3d 301
 /réalisations/pic-barriere-asa-retro-conception/ /r%C3%A9alisations/pic-barriere-asa-retro-conception 301
 /r%C3%A9alisations/pic-barriere-asa-retro-conception/ /r%C3%A9alisations/pic-barriere-asa-retro-conception 301
 /réalisations/porte-cles-bicolores-garage-lx-cars/ /r%C3%A9alisations/porte-cles-bicolores-garage-lx-cars 301

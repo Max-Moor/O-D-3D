@@ -325,7 +325,7 @@ Un faucon en bas-relief imprimé en 3D pour l'artiste Jean-Pierre Craninx, expos
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 ### Vos questions
@@ -548,12 +548,16 @@ Ouvrir la fiche →
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -562,10 +566,6 @@ Ouvrir la fiche →
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
-Ouvrir la fiche →
-
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
 #### Résine vs FDM : quelle technologie d’impression 3D choisir ?
@@ -1588,7 +1588,7 @@ Ouvrir la fiche →
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Faucon : J-P Craninx
@@ -1732,7 +1732,7 @@ Lire →
 #### Simplifiez vos commandes avec un service d’impression 3D SLS
 Lire →
 
-#### 200 wagons miniatures imprimés en 3D pour l'attraction Loup Garou de Walibi
+#### 400 wagons miniatures imprimés en 3D pour l'attraction Loup Garou de Walibi
 Lire →
 
 ### Une pièce à fabriquer ?
@@ -2366,7 +2366,7 @@ Limites
 - Maquettes, logos et signalétique en relief
 - Pièces techniques en ABS, ASA ou polyamide
 Chez O&D
-Notre atelier compte cinq Bambu Lab H2C. C'est sur elles que nous avons produit les 200 wagons miniatures multicolores pour Walibi et les éléments de précision des coffrets électriques de la Ville de Spa. Elles tournent en parallèle, ce qui nous permet de tenir des délais courts sur les petites séries.
+Notre atelier compte cinq Bambu Lab H2C. C'est sur elles que nous avons produit les 400 wagons miniatures multicolores pour Walibi et les éléments de précision des coffrets électriques de la Ville de Spa. Elles tournent en parallèle, ce qui nous permet de tenir des délais courts sur les petites séries.
 
 ### Matériaux compatibles
 
@@ -9624,12 +9624,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### 300 porte-clés bicolores pour Lx Cars
@@ -9638,10 +9642,6 @@ Ouvrir la fiche →
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
-Ouvrir la fiche →
-
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -9709,12 +9709,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 
 ### D'autres projets
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -9727,10 +9731,6 @@ Ouvrir la fiche →
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
-Ouvrir la fiche →
-
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -9780,12 +9780,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -9794,10 +9798,6 @@ Ouvrir la fiche →
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
-Ouvrir la fiche →
-
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -9850,12 +9850,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -9864,10 +9868,6 @@ Ouvrir la fiche →
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
-Ouvrir la fiche →
-
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -9920,8 +9920,12 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -9934,10 +9938,6 @@ Ouvrir la fiche →
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
-Ouvrir la fiche →
-
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -9990,12 +9990,72 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
+Ouvrir la fiche →
+
+#### Pièces d'Audi S3 reproduites en PAHT-CF
+Reproduction de pièces Audi S3 endommagées en PAHT-CF et PLA : grille de pare-chocs et caches logo S3.
+Ouvrir la fiche →
+
+#### 300 porte-clés bicolores pour Lx Cars
+300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
+Ouvrir la fiche →
+
+### Un projet similaire ?
+Envoyez-nous votre pièce, votre fichier ou une simple photo : réponse sous 24 h.
+
+Devis instantané → Demande personnalisée →
+
+---
+
+# Moteur Bristol : 44 pièces modélisées, assemblées et mises en plan
+URL : https://www.od3d.be/r%C3%A9alisations/moteur-bristol-modelisation-3d
+
+Modélisation 3D · Bureau d'études
+
+## Moteur Bristol : 44 pièces modélisées, assemblées et mises en plan
+Un moteur complet reconstruit en 3D par Donovan Waucomont, notre dessinateur, à partir d'un dossier de fabrication volontairement incomplet : des cotes manquantes à retrouver et 9 modifications pour qu'il soit fonctionnel et réalisable.
+
+### Le modèle 3D
+
+Moteur Bristol · modèle animéGlisser pour faire pivoter
+
+### Le dossier en images
+
+Rendu du moteur Bristol assemblé Plan d'ensemble : vues d'encombrement (108 × 107 × 146 mm) Vue éclatée des 9 sous-ensembles avec nomenclature Arborescence de l'assemblage : sous-ensembles et pièces
+
+### Un dossier incomplet à rendre fabricable
+
+Ce moteur Bristol est l'examen de fin de la formation SolidWorks suivie par Donovan chez Technifutur. Le point de départ : des plans flous, des cotes manquantes et des erreurs volontaires, comme on en rencontre souvent en entreprise.
+Il a retrouvé les cotes manquantes et apporté les 9 modifications demandées pour que le moteur soit fonctionnel et réalisable. Le dossier demandait aussi de contrôler les interférences et de faire tourner les engrenages avec le bon rapport de transmission.
+
+### 44 pièces, 9 sous-ensembles, 66 planches
+
+44 pièces modélisées et 9 pièces du commerce (roulements et visserie DIN 84), réunies en 9 sous-ensembles : bloc moteur, vilebrequin, piston, chemise, cylindre, carburateur, transmission, collecteurs d'admission et d'échappement.
+Le dossier compte 66 planches : plan d'ensemble, vues éclatées avec nomenclature et un plan de détail coté pour chaque pièce. Le moteur assemblé mesure 108 × 107 × 146 mm pour 1,125 kg.
+Pour vous : quand vous nous confiez une pièce sans plan ou un plan incomplet, c'est ce travail de bureau d'études que nous faisons avant de l'imprimer ou de l'usiner.
+
+### D'autres projets
+
+#### Coffrets électriques pour la Ville de Spa
+Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
+Ouvrir la fiche →
+
+#### Rails miniatures pour la maquette Infrabel
+Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
+Ouvrir la fiche →
+
+#### Wagons Loup-Garou : Walibi
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -10060,12 +10120,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -10074,10 +10138,6 @@ Ouvrir la fiche →
 
 #### 300 porte-clés bicolores pour Lx Cars
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
-Ouvrir la fiche →
-
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -10130,12 +10190,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -10144,10 +10208,6 @@ Ouvrir la fiche →
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
-Ouvrir la fiche →
-
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -10200,12 +10260,16 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 #### Pièces d'Audi S3 reproduites en PAHT-CF
@@ -10216,10 +10280,6 @@ Ouvrir la fiche →
 300 porte-clés bicolores au logo Lx Cars, en PLA, livrés par lots de 10 après validation d'un prototype. Bambu Lab X1C + AMS.
 Ouvrir la fiche →
 
-#### Pic de barrière reproduit en ASA
-Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
-Ouvrir la fiche →
-
 ### Un projet similaire ?
 Envoyez-nous votre pièce, votre fichier ou une simple photo : réponse sous 24 h.
 
@@ -10227,13 +10287,17 @@ Devis instantané → Demande personnalisée →
 
 ---
 
-# 200 wagons miniatures pour l'attraction Loup-Garou de Walibi
+# 400 wagons miniatures pour l'attraction Loup-Garou de Walibi
 URL : https://www.od3d.be/r%C3%A9alisations/walibi-wagons-loup-garou
 
 Réalisation client · Loisirs
 
-## 200 wagons miniatures pour l'attraction Loup-Garou de Walibi
-Walibi Belgium nous a confié la création d'un objet-souvenir autour de son attraction Loup-Garou : 200 wagons miniatures, en deux coloris, livrés prêts à la vente.
+## 400 wagons miniatures pour l'attraction Loup-Garou de Walibi
+Walibi Belgium nous a confié la création d'un objet-souvenir autour de son attraction Loup-Garou : 400 wagons miniatures, en deux coloris, livrés prêts à la vente.
+
+### Le modèle 3D
+
+Wagon Loup-Garou · modèle 3DGlisser pour faire pivoter
 
 ### Les wagons Loup-Garou, du plateau à la boutique
 
@@ -10242,7 +10306,7 @@ Un wagon numéroté sur son socle, devant l'attraction Les deux versions : rouge
 ### Un produit dérivé pensé pour les visiteurs
 
 Certains projets nous permettent de sortir du cadre purement industriel pour toucher à quelque chose de plus ludique, tout en conservant les mêmes exigences de précision et de fiabilité. Walibi nous a contactés pour concevoir un objet-souvenir autour de l'une de ses attractions emblématiques : le Loup-Garou.
-L'objectif était clair : produire des wagons miniatures reprenant fidèlement le design des véhicules de l'attraction, destinés à être proposés aux visiteurs du parc. Walibi nous a confié l'intégralité du développement, avec une commande de 200 pièces réparties en deux coloris fidèles à l'identité de l'attraction : 100 wagons bleus et 100 wagons rouges.
+L'objectif était clair : produire des wagons miniatures reprenant fidèlement le design des véhicules de l'attraction, destinés à être proposés aux visiteurs du parc. Walibi nous a confié l'intégralité du développement, avec une commande de 400 pièces réparties en deux coloris fidèles à l'identité de l'attraction : 200 wagons bleus et 200 wagons rouges.
 Une chaîne complète chez O&D : conception, impression multi-couleur, numérotation, assemblage sur socle et emballage. Un seul interlocuteur pour Walibi.
 
 ### Une impression multi-couleur pensée pour l'efficacité
@@ -10250,8 +10314,8 @@ Une chaîne complète chez O&D : conception, impression multi-couleur, numérota
 Nous avons choisi le PLA ECO, un matériau qui s'inscrivait parfaitement dans une démarche de production responsable pour ce type de petite série. Les pièces ont été imprimées sur nos imprimantes Bambu Lab H2C, équipées d'une technologie multibuse.
 Cette technologie permet d'imprimer plusieurs couleurs sur une même pièce sans multiplier les changements de filament ni jeter de matière lors des purges de couleur : un atout pour la qualité du rendu et pour limiter le gaspillage sur une série de 200 pièces.
 Chaque wagon a ensuite été numéroté, une attention qui renforce le côté collector de l'objet, puis collé sur une plaque en plexi servant de socle. Les pièces ont enfin été emballées dans les emballages fournis par le fournisseur de Walibi, pour une cohérence parfaite avec les standards du parc.
-Quantité: 200 wagons
-Coloris: 100 bleus · 100 rouges
+Quantité: 400 wagons
+Coloris: 200 bleus · 200 rouges
 Matériau: PLA ECO
 Machine: Bambu Lab H2C multibuse
 
@@ -10268,6 +10332,10 @@ Confidentialité & NDA: Les réalisations que nous partageons ici sont présent�
 Reproduction de portes de coffrets électriques pour la Ville de Spa : rétroconception, impression sur Modix 60 cm et Bambu H2C.
 Ouvrir la fiche →
 
+#### Moteur Bristol : modélisation 3D
+Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec…
+Ouvrir la fiche →
+
 #### Rails miniatures pour la maquette Infrabel
 Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrabel.
 Ouvrir la fiche →
@@ -10282,10 +10350,6 @@ Ouvrir la fiche →
 
 #### Pic de barrière reproduit en ASA
 Pic de barrière décoratif cassé, redessiné à partir de photos et réimprimé en ASA résistant aux UV sur Bambu Lab X1C.
-Ouvrir la fiche →
-
-#### Pièce en polypropylène pour une logopède
-Outil de rééducation sur mesure pour logopède, reproduit en polypropylène par impression 3D et adapté aux besoins des patients.
 Ouvrir la fiche →
 
 ### Un projet similaire ?
@@ -10330,7 +10394,7 @@ Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrab
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 ### Secteurs
@@ -10356,7 +10420,7 @@ Pièces automobiles introuvables, supports sur mesure, prototypes et objets à v
 Ouvrir la fiche →
 
 #### Événementiel, loisirs et objets de marque
-Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 200…
+Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 400…
 Ouvrir la fiche →
 
 #### Agroalimentaire
@@ -10812,7 +10876,7 @@ Rails miniatures en PLA imprimés en 3D pour la maquette d'inauguration d'Infrab
 Ouvrir la fiche →
 
 #### Wagons Loup-Garou : Walibi
-200 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 100 bleus, 100 rouges, numérotés et montés sur plaques.
+400 wagons miniatures imprimés en 3D pour l'attraction Loup-Garou de Walibi Belgium : 200 bleus, 200 rouges, numérotés et montés sur plaques.
 Ouvrir la fiche →
 
 ### Secteurs
@@ -10838,7 +10902,7 @@ Pièces automobiles introuvables, supports sur mesure, prototypes et objets à v
 Ouvrir la fiche →
 
 #### Événementiel, loisirs et objets de marque
-Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 200…
+Objets souvenirs, goodies, maquettes et pièces décoratives imprimés en 3D, de la pièce unique à plusieurs centaines d'exemplaires. Exemple : 400…
 Ouvrir la fiche →
 
 #### Agroalimentaire

@@ -139,5 +139,6 @@
  "services/objets-personnalises": "services/custom-objects",
  "services/conseil-formation": "services/consulting-training",
  "glossaire-impression-3d": "3d-printing-glossary",
- "envoyer-vos-fichiers-3d": "sending-your-3d-files"
+ "envoyer-vos-fichiers-3d": "sending-your-3d-files",
+ "réalisations/moteur-bristol-modelisation-3d": "projects/bristol-engine-3d-modelling"
 }

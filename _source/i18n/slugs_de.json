@@ -150,5 +150,6 @@
  "services/objets-personnalises": "leistungen/individuelle-objekte",
  "services/conseil-formation": "leistungen/beratung-schulung",
  "glossaire-impression-3d": "glossar-3d-druck",
- "envoyer-vos-fichiers-3d": "ihre-3d-dateien-senden"
+ "envoyer-vos-fichiers-3d": "ihre-3d-dateien-senden",
+ "réalisations/moteur-bristol-modelisation-3d": "referenzen/bristol-motor-3d-modellierung"
 }

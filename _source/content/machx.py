@@ -25,7 +25,7 @@ MACHX["bambu-lab-h2c"] = dict(
        "Pièces techniques en ABS, ASA ou polyamide"],
  limits=["Volume limité à environ 33 cm : au-delà, nous passons sur la Modix Big Meter",
          "Pour du PEEK ou de l'Ultem, il faut la Funmat HT et ses 450 °C"],
- ours="Notre atelier compte cinq Bambu Lab H2C. C'est sur elles que nous avons produit les 200 wagons miniatures multicolores pour Walibi et les éléments de précision des coffrets électriques de la Ville de Spa. Elles tournent en parallèle, ce qui nous permet de tenir des délais courts sur les petites séries.",
+ ours="Notre atelier compte cinq Bambu Lab H2C. C'est sur elles que nous avons produit les 400 wagons miniatures multicolores pour Walibi et les éléments de précision des coffrets électriques de la Ville de Spa. Elles tournent en parallèle, ce qui nous permet de tenir des délais courts sur les petites séries.",
 )
 
 MACHX["bambu-lab-x1c"] = dict(

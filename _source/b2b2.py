@@ -278,3 +278,70 @@ TR("Voir plus", "Show more", "Meer tonen", "Mehr anzeigen")
 TR("Voir moins", "Show less", "Minder tonen", "Weniger anzeigen")
 TR("Afficher toutes les pages", "Show all pages", "Alle pagina's tonen", "Alle Seiten anzeigen")
 TR("Zones desservies", "Areas served", "Bediende regio's", "Einzugsgebiet")
+
+# ------------------------------------------------------------------ Moteur Bristol (modélisation 3D) + visionneuses 3D
+BRISTOL = SLUG("réalisations/moteur-bristol-modelisation-3d", "projects/bristol-engine-3d-modelling", "realisaties/bristol-motor-3d-modellering", "referenzen/bristol-motor-3d-modellierung")
+_bp = _reg(BRISTOL,
+  TR("Moteur Bristol : 44 pièces modélisées et mises en plan | O&D Impression 3D", "Bristol engine: 44 parts modelled and drawn | O&D 3D Printing", "Bristol-motor: 44 onderdelen gemodelleerd en getekend | O&D 3D-printen", "Bristol-Motor: 44 Teile modelliert und gezeichnet | O&D 3D-Druck"),
+  TR("Un moteur Bristol complet modélisé dans SolidWorks à partir d'un dossier incomplet : 44 pièces, 9 sous-ensembles, 66 planches. Modèle 3D animé avec vue en coupe.", "A complete Bristol engine modelled in SolidWorks from an incomplete file: 44 parts, 9 subassemblies, 66 drawing sheets. Animated 3D model with section view.", "Een volledige Bristol-motor gemodelleerd in SolidWorks op basis van een onvolledig dossier: 44 onderdelen, 9 subsamenstellingen, 66 tekenbladen. Geanimeerd 3D-model met doorsnede.", "Ein kompletter Bristol-Motor, in SolidWorks nach unvollständigen Unterlagen modelliert: 44 Teile, 9 Baugruppen, 66 Zeichnungsblätter. Animiertes 3D-Modell mit Schnittansicht."),
+  None, label=TR("Moteur Bristol — modélisation 3D", "Bristol engine — 3D modelling", "Bristol-motor — 3D-modellering", "Bristol-Motor — 3D-Modellierung"))
+NICE[BRISTOL] = _bp["label"]
+REAL.insert(1, _bp)
+REALIMG[BRISTOL] = [("static/img/real/moteur-bristol/1", (770, 840)), ("static/img/real/moteur-bristol/2", (1600, 783)),
+                    ("static/img/real/moteur-bristol/3", (1600, 970)), ("static/img/real/moteur-bristol/4", (1600, 733))]
+MODEL3D[BRISTOL] = ("static/models/moteur-bristol.bin", TR("Moteur Bristol · modèle animé", "Bristol engine · animated model", "Bristol-motor · geanimeerd model", "Bristol-Motor · animiertes Modell"), True)
+RDATA[BRISTOL] = {
+ "ey": TR("Modélisation 3D · Bureau d'études", "3D modelling · Design office", "3D-modellering · Studiebureau", "3D-Modellierung · Konstruktionsbüro"),
+ "h1": TR("Moteur Bristol : 44 pièces modélisées, assemblées et mises en plan", "Bristol engine: 44 parts modelled, assembled and drawn", "Bristol-motor: 44 onderdelen gemodelleerd, geassembleerd en getekend", "Bristol-Motor: 44 Teile modelliert, montiert und gezeichnet"),
+ "lead": TR("Un moteur complet reconstruit en 3D par Donovan Waucomont, notre dessinateur, à partir d'un dossier de fabrication volontairement incomplet : des cotes manquantes à retrouver et 9 modifications pour qu'il soit fonctionnel et réalisable.",
+            "A complete engine rebuilt in 3D by Donovan Waucomont, our designer, from a deliberately incomplete manufacturing file: missing dimensions to recover and 9 changes to make it work and be manufacturable.",
+            "Een volledige motor in 3D herbouwd door Donovan Waucomont, onze tekenaar, op basis van een bewust onvolledig productiedossier: ontbrekende maten terugvinden en 9 aanpassingen zodat hij werkt en maakbaar is.",
+            "Ein kompletter Motor, von Donovan Waucomont, unserem Konstrukteur, nach bewusst unvollständigen Fertigungsunterlagen in 3D nachgebaut: fehlende Maße ermitteln und 9 Änderungen, damit er funktioniert und herstellbar ist."),
+ "photo_title": TR("Le dossier en images", "The file in pictures", "Het dossier in beeld", "Die Unterlagen in Bildern"),
+ "photo_tag": TR("Rendu, plans et arborescence", "Render, drawings and tree", "Render, plannen en boomstructuur", "Rendering, Zeichnungen und Struktur"),
+ "captions": [TR("Rendu du moteur Bristol assemblé", "Render of the assembled Bristol engine", "Render van de geassembleerde Bristol-motor", "Rendering des montierten Bristol-Motors"),
+              TR("Plan d'ensemble : vues d'encombrement (108 × 107 × 146 mm)", "General drawing: overall dimensions (108 × 107 × 146 mm)", "Overzichtsplan: buitenafmetingen (108 × 107 × 146 mm)", "Gesamtzeichnung: Außenmaße (108 × 107 × 146 mm)"),
+              TR("Vue éclatée des 9 sous-ensembles avec nomenclature", "Exploded view of the 9 subassemblies with parts list", "Explosietekening van de 9 subsamenstellingen met stuklijst", "Explosionszeichnung der 9 Baugruppen mit Stückliste"),
+              TR("Arborescence de l'assemblage : sous-ensembles et pièces", "Assembly tree: subassemblies and parts", "Boomstructuur van de assemblage: subsamenstellingen en onderdelen", "Baugruppenstruktur: Baugruppen und Teile")],
+ "sections": [
+  {"tag": TR("Le projet", "The project", "Het project", "Das Projekt"),
+   "h2": TR("Un dossier incomplet à rendre fabricable", "An incomplete file to make manufacturable", "Een onvolledig dossier maakbaar maken", "Unvollständige Unterlagen fertigungsreif machen"),
+   "paras": [TR("Ce moteur Bristol est l'examen de fin de la formation SolidWorks suivie par Donovan chez Technifutur. Le point de départ : des plans flous, des cotes manquantes et des erreurs volontaires, comme on en rencontre souvent en entreprise.",
+                "This Bristol engine was the final exam of the SolidWorks training Donovan followed at Technifutur. The starting point: blurry drawings, missing dimensions and deliberate errors, as often found in industry.",
+                "Deze Bristol-motor was het eindexamen van de SolidWorks-opleiding die Donovan bij Technifutur volgde. Het vertrekpunt: onscherpe plannen, ontbrekende maten en bewuste fouten, zoals je die in bedrijven vaak tegenkomt.",
+                "Dieser Bristol-Motor war die Abschlussprüfung der SolidWorks-Ausbildung, die Donovan bei Technifutur absolviert hat. Ausgangspunkt: unscharfe Zeichnungen, fehlende Maße und absichtliche Fehler, wie man sie in Unternehmen oft antrifft."),
+             TR("Il a retrouvé les cotes manquantes et apporté les 9 modifications demandées pour que le moteur soit fonctionnel et réalisable. Le dossier demandait aussi de contrôler les interférences et de faire tourner les engrenages avec le bon rapport de transmission.",
+                "He recovered the missing dimensions and made the 9 required changes so the engine works and can be manufactured. The file also required checking interferences and running the gears with the correct transmission ratio.",
+                "Hij vond de ontbrekende maten terug en bracht de 9 gevraagde aanpassingen aan zodat de motor werkt en maakbaar is. Het dossier vroeg ook om interferenties te controleren en de tandwielen met de juiste overbrengingsverhouding te laten draaien.",
+                "Er ermittelte die fehlenden Maße und nahm die 9 geforderten Änderungen vor, damit der Motor funktioniert und herstellbar ist. Gefordert waren außerdem eine Kollisionsprüfung und laufende Zahnräder mit dem richtigen Übersetzungsverhältnis.")]},
+  {"tag": TR("Le dossier", "The file", "Het dossier", "Die Unterlagen"),
+   "h2": TR("44 pièces, 9 sous-ensembles, 66 planches", "44 parts, 9 subassemblies, 66 sheets", "44 onderdelen, 9 subsamenstellingen, 66 bladen", "44 Teile, 9 Baugruppen, 66 Blätter"),
+   "paras": [TR("44 pièces modélisées et 9 pièces du commerce (roulements et visserie DIN 84), réunies en 9 sous-ensembles : bloc moteur, vilebrequin, piston, chemise, cylindre, carburateur, transmission, collecteurs d'admission et d'échappement.",
+                "44 modelled parts and 9 off-the-shelf parts (bearings and DIN 84 screws), grouped into 9 subassemblies: engine block, crankshaft, piston, liner, cylinder, carburettor, transmission, intake and exhaust manifolds.",
+                "44 gemodelleerde onderdelen en 9 handelsonderdelen (lagers en DIN 84-schroeven), gegroepeerd in 9 subsamenstellingen: motorblok, krukas, zuiger, cilindervoering, cilinder, carburator, transmissie, inlaat- en uitlaatspruitstuk.",
+                "44 modellierte Teile und 9 Normteile (Lager und DIN-84-Schrauben) in 9 Baugruppen: Motorblock, Kurbelwelle, Kolben, Laufbuchse, Zylinder, Vergaser, Getriebe, Ansaug- und Abgaskrümmer."),
+             TR("Le dossier compte 66 planches : plan d'ensemble, vues éclatées avec nomenclature et un plan de détail coté pour chaque pièce. Le moteur assemblé mesure 108 × 107 × 146 mm pour 1,125 kg.",
+                "The file has 66 sheets: general drawing, exploded views with parts lists and a dimensioned detail drawing for each part. The assembled engine measures 108 × 107 × 146 mm and weighs 1.125 kg.",
+                "Het dossier telt 66 bladen: overzichtsplan, explosietekeningen met stuklijst en een gemaatvoerde detailtekening per onderdeel. De geassembleerde motor meet 108 × 107 × 146 mm en weegt 1,125 kg.",
+                "Die Unterlagen umfassen 66 Blätter: Gesamtzeichnung, Explosionsansichten mit Stückliste und eine bemaßte Einzelteilzeichnung pro Teil. Der montierte Motor misst 108 × 107 × 146 mm und wiegt 1,125 kg.")],
+   "hl": [TR("Pour vous : quand vous nous confiez une pièce sans plan ou un plan incomplet, c'est ce travail de bureau d'études que nous faisons avant de l'imprimer ou de l'usiner.",
+             "For you: when you send us a part without a drawing, or an incomplete one, this is the design-office work we do before printing or machining it.",
+             "Voor u: wanneer u ons een onderdeel zonder plan of met een onvolledig plan bezorgt, doen wij dit studiebureauwerk voordat we het printen of frezen.",
+             "Für Sie: Wenn Sie uns ein Teil ohne oder mit unvollständiger Zeichnung anvertrauen, leisten wir diese Konstruktionsarbeit, bevor wir es drucken oder fräsen.")]},
+ ],
+ "nda": "",
+}
+for _x in ("Le modèle 3D", "Glisser pour faire pivoter", "Voir l'intérieur", "Vue extérieure", "Démarrer le moteur", "Arrêter le moteur", "Voir le projet →",
+           "Moteur Bristol · 44 pièces modélisées", "Wagon Loup-Garou · modèle 3D"):
+    pass
+TR("Le modèle 3D", "The 3D model", "Het 3D-model", "Das 3D-Modell")
+TR("Glisser pour faire pivoter", "Drag to rotate", "Sleep om te draaien", "Zum Drehen ziehen")
+TR("Voir l'intérieur", "See inside", "Binnenkant bekijken", "Innenansicht")
+TR("Vue extérieure", "Outside view", "Buitenaanzicht", "Außenansicht")
+TR("Démarrer le moteur", "Start the engine", "Motor starten", "Motor starten")
+TR("Arrêter le moteur", "Stop the engine", "Motor stoppen", "Motor stoppen")
+TR("Voir le projet →", "See the project →", "Project bekijken →", "Projekt ansehen →")
+TR("Moteur Bristol · 44 pièces modélisées", "Bristol engine · 44 modelled parts", "Bristol-motor · 44 gemodelleerde onderdelen", "Bristol-Motor · 44 modellierte Teile")
+TR("Wagon Loup-Garou · modèle 3D", "Loup-Garou car · 3D model", "Loup-Garou-wagentje · 3D-model", "Loup-Garou-Wagen · 3D-Modell")
+for _n in (130, 150):
+    _t = _TR.get(_bp["desc"]); _TR[short(_bp["desc"], _n)] = tuple(short(x, _n) for x in _t)
