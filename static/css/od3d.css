@@ -921,10 +921,11 @@ html.a11y-text .top,html.a11y-text2 .top{font-size:16px}
 html.a11y-text .top .btn,html.a11y-text2 .top .btn,html.a11y-text .top .a11y-btn,html.a11y-text2 .top .a11y-btn,html.a11y-text .top .menu-btn,html.a11y-text2 .top .menu-btn{font-size:15px}
 .gloss{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--s2);margin:0}
 .gloss dt{font:700 1.15rem var(--fh);margin-bottom:.4rem}.gloss dd{margin:0;color:var(--m)}
-/* pied de page : 5 liens visibles + « Voir plus » discret */
+/* pied de page : titre cliquable, liens courants visibles, petit « + » par catégorie pour le reste */
 .foot .flist-more[hidden]{display:none}
-.foot .flist-more{margin-top:0}
-.fmore-btn{margin-top:.45rem;padding:0;background:none;border:0;color:#AEB7C0;font:500 .82rem var(--fb);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-.fmore-btn:hover{color:#fff}
-.fmore-btn .l,.fmore-btn[aria-expanded="true"] .m{display:none}
-.fmore-btn[aria-expanded="true"] .l{display:inline}
+.foot .fcol ul:has(+.flist-more:not([hidden])){padding-bottom:0}
+.foot .fcol h2 a{color:inherit}.foot .fcol h2 a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.fplus{display:block;width:24px;height:22px;margin:-.6rem 0 .6rem -4px;padding:0;background:none;border:0;color:#6F808C;font:400 1.25rem/1 var(--fb);cursor:pointer;text-align:left}
+.fplus:hover,.fplus:focus-visible{color:#fff}
+.fplus[aria-expanded="true"]{font-size:0}.fplus[aria-expanded="true"]::before{content:"−";font-size:1.25rem}
+.foot .fcol>.fplus:first-of-type:only-of-type{margin-top:.2rem}

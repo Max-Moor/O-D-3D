@@ -270,5 +270,5 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   apply();
 })();
 
-/* pied de page : « Voir plus / Voir moins » */
-document.querySelectorAll('.fmore-btn').forEach(b=>b.addEventListener('click',()=>{const u=b.previousElementSibling,o=b.getAttribute('aria-expanded')==='true';u.hidden=o;b.setAttribute('aria-expanded',String(!o))}));
+/* pied de page : petit « + » par catégorie */
+document.querySelectorAll('.fplus').forEach(b=>b.addEventListener('click',()=>{const o=b.getAttribute('aria-expanded')!=='true';b.previousElementSibling.hidden=!o;b.setAttribute('aria-expanded',String(o))}));
