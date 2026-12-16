@@ -260,7 +260,7 @@ document.querySelectorAll('.fplus').forEach(b=>b.addEventListener('click',()=>{c
   const els = document.querySelectorAll('.v3d[data-src]'); if (!els.length) return;
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return; io.unobserve(e.target); const el = e.target;
-    Promise.all([import('/static/js/vendor/od3d-viewer.js'), fetch(el.dataset.src).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); })])
+    Promise.all([import(el.dataset.viewer || '/static/js/vendor/od3d-viewer.js'), fetch(el.dataset.src).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); })])
       .then(([m, buf]) => m.mount(el, buf)).catch(() => el.classList.add('v3d-fail'));
   }), { rootMargin: '300px' });
   els.forEach(el => io.observe(el));
