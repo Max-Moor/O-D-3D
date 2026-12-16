@@ -159,7 +159,7 @@ def footer(depth):
 <ul class="fcontact"><li><a href="tel:+32471686653">0471 68 66 53</a></li><li><a href="mailto:o.d3dindustrie@gmail.com">o.d3dindustrie@gmail.com</a></li><li>Visites uniquement sur rendez-vous</li></ul>
 <p><a class="btn btn-g fbtn" href="{rel(depth, "contact")}">Nous contacter <span class="a">→</span></a></p></div>
 <div class="map"><div>{fcol("Services", SERVICES, FTOP["s"], hub="services")}{fcol("Secteurs", SECTORS, hub="secteurs")}</div><div>{fcol("Machines", MACH, FTOP["m"], hub="machines-materiaux")}{fcol("Comparatifs", COMP, FTOP["c"], hub="comparateur-materiaux")}</div>
-<div>{fcol("Matériaux", MATS, FTOP["t"], hub="technologies-materiaux-impression-3d")}</div><div>{fcol("Réalisations", REAL, n=0, hub="réalisations")}{fcol("Zones", ZONES, FTOP["z"], hub="a-propos/impression-3d-belgique")}</div></div></div>
+<div>{fcol("Matériaux", MATS, FTOP["t"], hub="technologies-materiaux-impression-3d")}</div><div>{fcol("Réalisations", REAL, n=0, hub="réalisations")}{fcol("Zones desservies", ZONES, FTOP["z"], hub="a-propos/impression-3d-belgique")}</div></div></div>
 <div class="base"><span>© <span data-year>2026</span> O&amp;D Impression 3D</span><span><a href="{rel(depth,"mentions-légales")}">Mentions légales</a> · <a href="{rel(depth,"politique-de-confidentialité")}">Confidentialité</a> · <a href="{rel(depth,"politique-de-cookies")}">Cookies</a> · <a href="{rel(depth,"faq")}">FAQ</a></span></div>
 </div></footer>
 <div class="dock"><a class="btn btn-p" href="{rel(depth, "devis-instantane")}">Devis instantané <span class="a">→</span></a></div>

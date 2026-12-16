@@ -929,3 +929,5 @@ html.a11y-text .top .btn,html.a11y-text2 .top .btn,html.a11y-text .top .a11y-btn
 .fplus:hover,.fplus:focus-visible{color:#fff}
 .fplus[aria-expanded="true"]{font-size:0}.fplus[aria-expanded="true"]::before{content:"−";font-size:1.25rem}
 .foot .fcol>.fplus:first-of-type:only-of-type{margin-top:.2rem}
+/* effets retirés : lueur qui suit la souris (cartes, bloc d'appel) et grille d'en-tête */
+.glx,.hgrid,.panel.cta::before{display:none!important}

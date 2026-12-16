@@ -277,3 +277,4 @@ TR("Envoyer vos fichiers →", "Sending your files →", "Uw bestanden sturen �
 TR("Voir plus", "Show more", "Meer tonen", "Mehr anzeigen")
 TR("Voir moins", "Show less", "Minder tonen", "Weniger anzeigen")
 TR("Afficher toutes les pages", "Show all pages", "Alle pagina's tonen", "Alle Seiten anzeigen")
+TR("Zones desservies", "Areas served", "Bediende regio's", "Einzugsgebiet")

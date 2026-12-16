@@ -197,31 +197,13 @@ document.querySelectorAll('.grid.g3, .grid.g4').forEach(g => {
   }
 })();
 
-// lueur qui suit la souris sur le bloc « Prochaine étape » (ordinateur uniquement)
+// légère inclinaison des tuiles de technologies au survol (ordinateur uniquement)
 (() => {
   if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
-  document.querySelectorAll(".panel.cta").forEach(p => p.addEventListener("pointermove", e => {
-    const r = p.getBoundingClientRect(); p.style.setProperty("--mx", (e.clientX - r.left) + "px"); p.style.setProperty("--my", (e.clientY - r.top) + "px");
-  }, { passive: true }));
-})();
-
-// lumière qui suit la souris sur les cartes, grille d'en-tête, inclinaison des tuiles (ordinateur uniquement)
-(() => {
-  if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
-  const ZONES = ".grid,.ecomap,.needs,.dq-grid,.rspecs,.vsl,.faq";
-  const CARDS = ".lcard,.panel,.ecot,.need,.dq-card";
-  const prep = z => {
-    if (z.dataset.gl) return; z.dataset.gl = 1; z.classList.add("gl-zone");
-    [...z.children].filter(c => c.matches(CARDS)).forEach(c => { c.classList.add("glhost"); const s = document.createElement("span"); s.className = "glx"; s.setAttribute("aria-hidden", "true"); c.appendChild(s); });
-  };
   let raf = 0, ev = null;
   document.addEventListener("pointermove", e => { ev = e; if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
   function tick() {
     raf = 0; const e = ev, t = e.target;
-    const z = t.closest && t.closest(ZONES);
-    if (z) { prep(z); z.querySelectorAll(":scope > .glhost > .glx").forEach(g => { const r = g.getBoundingClientRect(); g.style.setProperty("--mx", (e.clientX - r.left) + "px"); g.style.setProperty("--my", (e.clientY - r.top) + "px"); }); }
-    const h = t.closest && t.closest(".phero");
-    if (h) { let g = h.querySelector(":scope > .hgrid"); if (!g) { g = document.createElement("div"); g.className = "hgrid"; g.setAttribute("aria-hidden", "true"); h.prepend(g); } const r = h.getBoundingClientRect(); g.style.setProperty("--mx", (e.clientX - r.left) + "px"); g.style.setProperty("--my", (e.clientY - r.top) + "px"); }
     const tile = t.closest && t.closest(".htile");
     document.querySelectorAll(".htile.tilt").forEach(x => { if (x !== tile) { x.style.transform = ""; x.classList.remove("tilt"); } });
     if (tile) { const r = tile.getBoundingClientRect(), dx = (e.clientX - r.left) / r.width - .5, dy = (e.clientY - r.top) / r.height - .5; tile.classList.add("tilt"); tile.style.transform = `rotateX(${(-dy * 6).toFixed(2)}deg) rotateY(${(dx * 7).toFixed(2)}deg) translateZ(0)`; }
